@@ -1,0 +1,700 @@
+{
+  "schema_version": 1,
+  "feature_version": "16 shared features, 32 grey levels for GLCM",
+  "record_unit": "one distinct raw CT slice; not one ROI or augmented copy",
+  "label_definition": "1 if any expert LiTS label-2 voxel is present in the slice, otherwise 0",
+  "selection_rule": "Preserve every tumour-positive slice; evenly select liver-containing negatives; if fewer than 40 liver slices exist, add nearest nonliver slices with lower-index tie break.",
+  "split_rule": "Within each member/patient, pair consecutive selected indices; seeded label-stratified choice of 6 whole pairs for test, 14 for train. At least 10 liver-containing test images and 5 positive-bearing/5 negative-bearing training groups per patient. No features or model scores used.",
+  "split_ratio": {
+    "train": 112,
+    "test": 48
+  },
+  "annotation_use": "Cohort selection, split stratification, class labels, training-only method selection and evaluation. Feature extraction receives the image and predicted masks only.",
+  "preprocessing": "Each member's own pipeline: per-slice min-max to 8-bit PNG, Otsu body mask and 2nd-98th percentile stretch, then the member's training-selected enhancement and segmentation. No physical intensity unit or fixed attenuation threshold is used.",
+  "feature_units": "Areas and lengths are pixels; no unsupported millimetre conversion for patient 29.",
+  "empty_roi_policy": "Retain the image and set all 16 features to zero. An expert mask never replaces an empty predicted region.",
+  "limitations": [
+    "The 112/48 segmentation split covers the four primary patients. Phase 3 also includes 40 extra slices in training and uses a 160/40 split. Its test patients also have training slices.",
+    "Consecutive selected-slice pairs can have gaps; neighbouring pairs and adjacent anatomical slices can be split across train and test.",
+    "Every positive slice was retained and negative slices were selected; prevalence is artificial, and patient identity/class prevalence can be confounded.",
+    "Patients 0 and 1 each have only 29 liver-containing slices, so 22 of 160 images are nonliver negatives. Report liver-containing-only performance separately.",
+    "Segmentation algorithms were developed using these patients before the image-level classifier split; this is not an untouched end-to-end test cohort."
+  ],
+  "members": {
+    "charvi": {
+      "patient": 1,
+      "available_liver_slices": 29,
+      "available_tumour_slices": 18,
+      "selected_slices": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "selected_positive": 18,
+      "selected_liver_negative": 11,
+      "selected_nonliver_negative": 11,
+      "seed": 20261207,
+      "attempt": 1,
+      "test_group_indices": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        14
+      ],
+      "train_slices": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        51,
+        52,
+        55,
+        56,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "test_slices": [
+        47,
+        48,
+        49,
+        50,
+        53,
+        54,
+        57,
+        58,
+        59,
+        60,
+        67,
+        68
+      ]
+    },
+    "sama": {
+      "patient": 0,
+      "available_liver_slices": 29,
+      "available_tumour_slices": 16,
+      "selected_slices": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "selected_positive": 16,
+      "selected_liver_negative": 13,
+      "selected_nonliver_negative": 11,
+      "seed": 20261206,
+      "attempt": 4,
+      "test_group_indices": [
+        1,
+        6,
+        8,
+        15,
+        17,
+        18
+      ],
+      "train_slices": [
+        35,
+        36,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        49,
+        50,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        67,
+        68,
+        73,
+        74
+      ],
+      "test_slices": [
+        37,
+        38,
+        47,
+        48,
+        51,
+        52,
+        65,
+        66,
+        69,
+        70,
+        71,
+        72
+      ]
+    },
+    "kritikaa": {
+      "patient": 22,
+      "available_liver_slices": 46,
+      "available_tumour_slices": 12,
+      "selected_slices": [
+        103,
+        104,
+        105,
+        107,
+        108,
+        109,
+        110,
+        112,
+        113,
+        114,
+        115,
+        116,
+        118,
+        119,
+        120,
+        121,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        141,
+        142,
+        143,
+        144,
+        146,
+        147,
+        148
+      ],
+      "selected_positive": 12,
+      "selected_liver_negative": 28,
+      "selected_nonliver_negative": 0,
+      "seed": 20261228,
+      "attempt": 3,
+      "test_group_indices": [
+        3,
+        4,
+        6,
+        13,
+        16,
+        18
+      ],
+      "train_slices": [
+        103,
+        104,
+        105,
+        107,
+        108,
+        109,
+        115,
+        116,
+        120,
+        121,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        135,
+        136,
+        137,
+        138,
+        142,
+        143,
+        147,
+        148
+      ],
+      "test_slices": [
+        110,
+        112,
+        113,
+        114,
+        118,
+        119,
+        133,
+        134,
+        139,
+        141,
+        144,
+        146
+      ]
+    },
+    "evangeline": {
+      "patient": 29,
+      "available_liver_slices": 114,
+      "available_tumour_slices": 22,
+      "selected_slices": [
+        44,
+        49,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        82,
+        87,
+        93,
+        98,
+        103,
+        109,
+        114,
+        120,
+        125,
+        130,
+        136,
+        141,
+        146,
+        152,
+        157
+      ],
+      "selected_positive": 22,
+      "selected_liver_negative": 18,
+      "selected_nonliver_negative": 0,
+      "seed": 20261235,
+      "attempt": 1,
+      "test_group_indices": [
+        8,
+        9,
+        10,
+        15,
+        17,
+        18
+      ],
+      "train_slices": [
+        44,
+        49,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        75,
+        76,
+        77,
+        82,
+        87,
+        93,
+        98,
+        103,
+        120,
+        125,
+        152,
+        157
+      ],
+      "test_slices": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        109,
+        114,
+        130,
+        136,
+        141,
+        146
+      ]
+    }
+  },
+  "raw_sources": {
+    "charvi": {
+      "ct_file": "volume-1.nii.gz",
+      "annotation_file": "segmentation-1.nii.gz",
+      "ct_sha256": "4c7c5969b08f9b58ce8e1cfaf287b2501051e89a344db839dbe23c38c2770e01",
+      "annotation_sha256": "85e7bb3eadbdbccff19e9b1d1424105a838cf0a43b945f106c4e81a938173ee3",
+      "shape": [
+        512,
+        512,
+        123
+      ],
+      "voxel_spacing_native": [
+        0.6757810115814209,
+        0.6757810115814209,
+        5.0
+      ],
+      "spatial_units": "mm",
+      "annotation_spatial_units": "mm",
+      "voxel_spacing_mm": [
+        0.6757810115814209,
+        0.6757810115814209,
+        5.0
+      ],
+      "affine": [
+        [
+          -0.6757810115814209,
+          0.0,
+          0.0,
+          177.1999969482422
+        ],
+        [
+          0.0,
+          0.6757810115814209,
+          0.0,
+          -172.3240966796875
+        ],
+        [
+          0.0,
+          0.0,
+          5.0,
+          -560.25
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "slice_transform": "np.rot90(volume[:, :, z]); identical operation for CT and labels",
+      "mask_semantics": {
+        "liver": "label >= 1 (includes tumour)",
+        "tumour": "label == 2"
+      },
+      "labels": [
+        0,
+        1,
+        2
+      ],
+      "intensity_handling": "Stored values read without scaling; each slice mapped from its own min-max to 0-255"
+    },
+    "sama": {
+      "ct_file": "volume-0.nii.gz",
+      "annotation_file": "segmentation-0.nii.gz",
+      "ct_sha256": "6e381f17c1104e7fb126cda4a0d4a5009dcf8c105b36fcf06fe2adb308b93b1e",
+      "annotation_sha256": "cc0442b5b8f6be01db3a760c70d19573e59eb71a89f00552b5894e2ed0fc45e9",
+      "shape": [
+        512,
+        512,
+        75
+      ],
+      "voxel_spacing_native": [
+        0.703125,
+        0.703125,
+        5.0
+      ],
+      "spatial_units": "mm",
+      "annotation_spatial_units": "mm",
+      "voxel_spacing_mm": [
+        0.703125,
+        0.703125,
+        5.0
+      ],
+      "affine": [
+        [
+          -0.703125,
+          0.0,
+          0.0,
+          172.89999389648438
+        ],
+        [
+          0.0,
+          0.703125,
+          0.0,
+          -179.296875
+        ],
+        [
+          0.0,
+          0.0,
+          5.0,
+          -368.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "slice_transform": "np.rot90(volume[:, :, z]); identical operation for CT and labels",
+      "mask_semantics": {
+        "liver": "label >= 1 (includes tumour)",
+        "tumour": "label == 2"
+      },
+      "labels": [
+        0,
+        1,
+        2
+      ],
+      "intensity_handling": "Stored values read without scaling; each slice mapped from its own min-max to 0-255"
+    },
+    "kritikaa": {
+      "ct_file": "volume-22.nii.gz",
+      "annotation_file": "segmentation-22.nii.gz",
+      "ct_sha256": "1df292a991b0f2f4a47f046918314f1279db529ae4c672a98344d44a76664e72",
+      "annotation_sha256": "2ff3f7a77c06b5d97d2092344210690dc72879e702d17d985b3edee1f436298a",
+      "shape": [
+        512,
+        512,
+        247
+      ],
+      "voxel_spacing_native": [
+        0.9765620231628418,
+        0.9765620231628418,
+        3.2699999809265137
+      ],
+      "spatial_units": "mm",
+      "annotation_spatial_units": "mm",
+      "voxel_spacing_mm": [
+        0.9765620231628418,
+        0.9765620231628418,
+        3.2699999809265137
+      ],
+      "affine": [
+        [
+          -0.9765620231628418,
+          0.0,
+          0.0,
+          250.0
+        ],
+        [
+          0.0,
+          0.9765620231628418,
+          0.0,
+          -249.023193359375
+        ],
+        [
+          0.0,
+          0.0,
+          3.2699999809265137,
+          -978.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "slice_transform": "np.rot90(volume[:, :, z]); identical operation for CT and labels",
+      "mask_semantics": {
+        "liver": "label >= 1 (includes tumour)",
+        "tumour": "label == 2"
+      },
+      "labels": [
+        0,
+        1,
+        2
+      ],
+      "intensity_handling": "Stored values read without scaling; each slice mapped from its own min-max to 0-255"
+    },
+    "evangeline": {
+      "ct_file": "volume-29.nii.gz",
+      "annotation_file": "segmentation-29.nii.gz",
+      "ct_sha256": "9fc9086be5df9a3fc95ca9bc9d3668d3229bad13188f9058b682b8d468b30b4e",
+      "annotation_sha256": "dc395621d8ca9ef943f67335183be3cf270961f41942bf18e30e4292cbe84560",
+      "shape": [
+        512,
+        512,
+        172
+      ],
+      "voxel_spacing_native": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "spatial_units": "unknown",
+      "annotation_spatial_units": "unknown",
+      "voxel_spacing_mm": null,
+      "affine": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "slice_transform": "np.rot90(volume[:, :, z]); identical operation for CT and labels",
+      "mask_semantics": {
+        "liver": "label >= 1 (includes tumour)",
+        "tumour": "label == 2"
+      },
+      "labels": [
+        0,
+        1,
+        2
+      ],
+      "intensity_handling": "Stored values read without scaling; each slice mapped from its own min-max to 0-255"
+    }
+  },
+  "source": "Slice selection, labels, split and group_id copied from origin/main (86b1340) data/image_dataset. Images rebuilt as 8-bit PNGs by group_study/prepare.py."
+}

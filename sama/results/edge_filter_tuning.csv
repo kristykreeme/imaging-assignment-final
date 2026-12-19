@@ -1,0 +1,10 @@
+parameters,mean_PSNR_train
+"{""d"": 9, ""sigma_color"": 30, ""sigma_space"": 3}",34.14370393559655
+"{""d"": 9, ""sigma_color"": 30, ""sigma_space"": 5}",34.031121293357984
+"{""d"": 9, ""sigma_color"": 30, ""sigma_space"": 9}",33.9806615945667
+"{""d"": 9, ""sigma_color"": 20, ""sigma_space"": 3}",33.832494288241485
+"{""d"": 9, ""sigma_color"": 20, ""sigma_space"": 5}",33.813703759127115
+"{""d"": 9, ""sigma_color"": 20, ""sigma_space"": 9}",33.79931215178077
+"{""d"": 9, ""sigma_color"": 50, ""sigma_space"": 3}",33.77613068562647
+"{""d"": 9, ""sigma_color"": 50, ""sigma_space"": 5}",33.589038774388634
+"{""d"": 9, ""sigma_color"": 50, ""sigma_space"": 9}",33.511341347980405

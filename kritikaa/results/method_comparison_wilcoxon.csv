@@ -1,0 +1,3 @@
+final,alternative,n,mean_final,mean_alternative,statistic,p_value,set
+Geodesic active contour,Niblack,22,0.21327712825940945,0.1574893927158694,1.0,9.5367431640625e-07,all 50 slices with the target
+Geodesic active contour,Seeded region growing,22,0.21327712825940945,0.18872101686133042,108.0,0.5660676956176758,all 50 slices with the target

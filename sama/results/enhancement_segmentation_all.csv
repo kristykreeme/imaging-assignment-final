@@ -1,0 +1,1001 @@
+id,set,has_target,path,strategy,Dice,IoU,pred_pixels
+p0_s035,train,False,unenhanced,Multi-Otsu,0.0,0.0,6343
+p0_s035,train,False,unenhanced,Marker-controlled watershed,0.0,0.0,2797
+p0_s035,train,False,bilateral,Multi-Otsu,0.0,0.0,6691
+p0_s035,train,False,bilateral,Marker-controlled watershed,0.0,0.0,2757
+p0_s035,train,False,median,Multi-Otsu,0.0,0.0,6407
+p0_s035,train,False,median,Marker-controlled watershed,0.0,0.0,2790
+p0_s035,train,False,HE,Multi-Otsu,0.0,0.0,6089
+p0_s035,train,False,HE,Marker-controlled watershed,0.0,0.0,2538
+p0_s035,train,False,CLAHE,Multi-Otsu,0.0,0.0,6206
+p0_s035,train,False,CLAHE,Marker-controlled watershed,0.0,0.0,2807
+p0_s035,train,False,butterworth,Multi-Otsu,0.0,0.0,6585
+p0_s035,train,False,butterworth,Marker-controlled watershed,0.0,0.0,2740
+p0_s035,train,False,bilateral+HE,Multi-Otsu,0.0,0.0,6181
+p0_s035,train,False,bilateral+HE,Marker-controlled watershed,0.0,0.0,2387
+p0_s035,train,False,bilateral+CLAHE,Multi-Otsu,0.0,0.0,9211
+p0_s035,train,False,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,2783
+p0_s035,train,False,median+HE,Multi-Otsu,0.0,0.0,6602
+p0_s035,train,False,median+HE,Marker-controlled watershed,0.0,0.0,2565
+p0_s035,train,False,median+CLAHE,Multi-Otsu,0.0,0.0,6179
+p0_s035,train,False,median+CLAHE,Marker-controlled watershed,0.0,0.0,2789
+p0_s036,train,False,unenhanced,Multi-Otsu,0.0,0.0,5699
+p0_s036,train,False,unenhanced,Marker-controlled watershed,0.0,0.0,2364
+p0_s036,train,False,bilateral,Multi-Otsu,0.0,0.0,5991
+p0_s036,train,False,bilateral,Marker-controlled watershed,0.0,0.0,2299
+p0_s036,train,False,median,Multi-Otsu,0.0,0.0,5592
+p0_s036,train,False,median,Marker-controlled watershed,0.0,0.0,2361
+p0_s036,train,False,HE,Multi-Otsu,0.0,0.0,5286
+p0_s036,train,False,HE,Marker-controlled watershed,0.0,0.0,2002
+p0_s036,train,False,CLAHE,Multi-Otsu,0.0,0.0,5285
+p0_s036,train,False,CLAHE,Marker-controlled watershed,0.0,0.0,2334
+p0_s036,train,False,butterworth,Multi-Otsu,0.0,0.0,5884
+p0_s036,train,False,butterworth,Marker-controlled watershed,0.0,0.0,2299
+p0_s036,train,False,bilateral+HE,Multi-Otsu,0.0,0.0,5966
+p0_s036,train,False,bilateral+HE,Marker-controlled watershed,0.0,0.0,2067
+p0_s036,train,False,bilateral+CLAHE,Multi-Otsu,0.0,0.0,8615
+p0_s036,train,False,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,2304
+p0_s036,train,False,median+HE,Multi-Otsu,0.0,0.0,5466
+p0_s036,train,False,median+HE,Marker-controlled watershed,0.0,0.0,2017
+p0_s036,train,False,median+CLAHE,Multi-Otsu,0.0,0.0,5086
+p0_s036,train,False,median+CLAHE,Marker-controlled watershed,0.0,0.0,2297
+p0_s037,test,False,unenhanced,Multi-Otsu,0.0,0.0,3480
+p0_s037,test,False,unenhanced,Marker-controlled watershed,0.0,0.0,1666
+p0_s037,test,False,bilateral,Multi-Otsu,0.0,0.0,3978
+p0_s037,test,False,bilateral,Marker-controlled watershed,0.0,0.0,1692
+p0_s037,test,False,median,Multi-Otsu,0.0,0.0,3467
+p0_s037,test,False,median,Marker-controlled watershed,0.0,0.0,1694
+p0_s037,test,False,HE,Multi-Otsu,0.0,0.0,3091
+p0_s037,test,False,HE,Marker-controlled watershed,0.0,0.0,1423
+p0_s037,test,False,CLAHE,Multi-Otsu,0.0,0.0,1977
+p0_s037,test,False,CLAHE,Marker-controlled watershed,0.0,0.0,1543
+p0_s037,test,False,butterworth,Multi-Otsu,0.0,0.0,3898
+p0_s037,test,False,butterworth,Marker-controlled watershed,0.0,0.0,1686
+p0_s037,test,False,bilateral+HE,Multi-Otsu,0.0,0.0,3167
+p0_s037,test,False,bilateral+HE,Marker-controlled watershed,0.0,0.0,1416
+p0_s037,test,False,bilateral+CLAHE,Multi-Otsu,0.0,0.0,3438
+p0_s037,test,False,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,1633
+p0_s037,test,False,median+HE,Multi-Otsu,0.0,0.0,1674
+p0_s037,test,False,median+HE,Marker-controlled watershed,0.0,0.0,1256
+p0_s037,test,False,median+CLAHE,Multi-Otsu,0.0,0.0,1979
+p0_s037,test,False,median+CLAHE,Marker-controlled watershed,0.0,0.0,1569
+p0_s038,test,False,unenhanced,Multi-Otsu,0.0,0.0,5932
+p0_s038,test,False,unenhanced,Marker-controlled watershed,0.0,0.0,2207
+p0_s038,test,False,bilateral,Multi-Otsu,0.0,0.0,6221
+p0_s038,test,False,bilateral,Marker-controlled watershed,0.0,0.0,2141
+p0_s038,test,False,median,Multi-Otsu,0.0,0.0,5798
+p0_s038,test,False,median,Marker-controlled watershed,0.0,0.0,2218
+p0_s038,test,False,HE,Multi-Otsu,0.0,0.0,7202
+p0_s038,test,False,HE,Marker-controlled watershed,0.0,0.0,2013
+p0_s038,test,False,CLAHE,Multi-Otsu,0.0,0.0,5916
+p0_s038,test,False,CLAHE,Marker-controlled watershed,0.0,0.0,2206
+p0_s038,test,False,butterworth,Multi-Otsu,0.0,0.0,6130
+p0_s038,test,False,butterworth,Marker-controlled watershed,0.0,0.0,2145
+p0_s038,test,False,bilateral+HE,Multi-Otsu,0.0,0.0,7107
+p0_s038,test,False,bilateral+HE,Marker-controlled watershed,0.0,0.0,1884
+p0_s038,test,False,bilateral+CLAHE,Multi-Otsu,0.0,0.0,6100
+p0_s038,test,False,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,2141
+p0_s038,test,False,median+HE,Multi-Otsu,0.0,0.0,7064
+p0_s038,test,False,median+HE,Marker-controlled watershed,0.0,0.0,2440
+p0_s038,test,False,median+CLAHE,Multi-Otsu,0.0,0.0,5861
+p0_s038,test,False,median+CLAHE,Marker-controlled watershed,0.0,0.0,2218
+p0_s039,train,False,unenhanced,Multi-Otsu,0.0,0.0,7505
+p0_s039,train,False,unenhanced,Marker-controlled watershed,0.0,0.0,4514
+p0_s039,train,False,bilateral,Multi-Otsu,0.0,0.0,7387
+p0_s039,train,False,bilateral,Marker-controlled watershed,0.0,0.0,3576
+p0_s039,train,False,median,Multi-Otsu,0.0,0.0,7491
+p0_s039,train,False,median,Marker-controlled watershed,0.0,0.0,3407
+p0_s039,train,False,HE,Multi-Otsu,0.0,0.0,7090
+p0_s039,train,False,HE,Marker-controlled watershed,0.0,0.0,3753
+p0_s039,train,False,CLAHE,Multi-Otsu,0.0,0.0,7656
+p0_s039,train,False,CLAHE,Marker-controlled watershed,0.0,0.0,4535
+p0_s039,train,False,butterworth,Multi-Otsu,0.0,0.0,7409
+p0_s039,train,False,butterworth,Marker-controlled watershed,0.0,0.0,4188
+p0_s039,train,False,bilateral+HE,Multi-Otsu,0.0,0.0,7161
+p0_s039,train,False,bilateral+HE,Marker-controlled watershed,0.0,0.0,2736
+p0_s039,train,False,bilateral+CLAHE,Multi-Otsu,0.0,0.0,7092
+p0_s039,train,False,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,4553
+p0_s039,train,False,median+HE,Multi-Otsu,0.0,0.0,6998
+p0_s039,train,False,median+HE,Marker-controlled watershed,0.0,0.0,3548
+p0_s039,train,False,median+CLAHE,Multi-Otsu,0.0,0.0,7574
+p0_s039,train,False,median+CLAHE,Marker-controlled watershed,0.0,0.0,4368
+p0_s040,train,False,unenhanced,Multi-Otsu,0.0,0.0,4271
+p0_s040,train,False,unenhanced,Marker-controlled watershed,0.0,0.0,1660
+p0_s040,train,False,bilateral,Multi-Otsu,0.0,0.0,4421
+p0_s040,train,False,bilateral,Marker-controlled watershed,0.0,0.0,1759
+p0_s040,train,False,median,Multi-Otsu,0.0,0.0,4337
+p0_s040,train,False,median,Marker-controlled watershed,0.0,0.0,1696
+p0_s040,train,False,HE,Multi-Otsu,0.0,0.0,5021
+p0_s040,train,False,HE,Marker-controlled watershed,0.0,0.0,1472
+p0_s040,train,False,CLAHE,Multi-Otsu,0.0,0.0,3124
+p0_s040,train,False,CLAHE,Marker-controlled watershed,0.0,0.0,1518
+p0_s040,train,False,butterworth,Multi-Otsu,0.0,0.0,4388
+p0_s040,train,False,butterworth,Marker-controlled watershed,0.0,0.0,1709
+p0_s040,train,False,bilateral+HE,Multi-Otsu,0.0,0.0,5212
+p0_s040,train,False,bilateral+HE,Marker-controlled watershed,0.0,0.0,1454
+p0_s040,train,False,bilateral+CLAHE,Multi-Otsu,0.0,0.0,4223
+p0_s040,train,False,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,1648
+p0_s040,train,False,median+HE,Multi-Otsu,0.0,0.0,5028
+p0_s040,train,False,median+HE,Marker-controlled watershed,0.0,0.0,1509
+p0_s040,train,False,median+CLAHE,Multi-Otsu,0.0,0.0,4035
+p0_s040,train,False,median+CLAHE,Marker-controlled watershed,0.0,0.0,1625
+p0_s041,train,False,unenhanced,Multi-Otsu,0.0,0.0,5592
+p0_s041,train,False,unenhanced,Marker-controlled watershed,0.0,0.0,2848
+p0_s041,train,False,bilateral,Multi-Otsu,0.0,0.0,5916
+p0_s041,train,False,bilateral,Marker-controlled watershed,0.0,0.0,2815
+p0_s041,train,False,median,Multi-Otsu,0.0,0.0,5642
+p0_s041,train,False,median,Marker-controlled watershed,0.0,0.0,2894
+p0_s041,train,False,HE,Multi-Otsu,0.0,0.0,6731
+p0_s041,train,False,HE,Marker-controlled watershed,0.0,0.0,2898
+p0_s041,train,False,CLAHE,Multi-Otsu,0.0,0.0,7737
+p0_s041,train,False,CLAHE,Marker-controlled watershed,0.0,0.0,3146
+p0_s041,train,False,butterworth,Multi-Otsu,0.0,0.0,5768
+p0_s041,train,False,butterworth,Marker-controlled watershed,0.0,0.0,2803
+p0_s041,train,False,bilateral+HE,Multi-Otsu,0.0,0.0,6998
+p0_s041,train,False,bilateral+HE,Marker-controlled watershed,0.0,0.0,3023
+p0_s041,train,False,bilateral+CLAHE,Multi-Otsu,0.0,0.0,8145
+p0_s041,train,False,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,2811
+p0_s041,train,False,median+HE,Multi-Otsu,0.0,0.0,6698
+p0_s041,train,False,median+HE,Marker-controlled watershed,0.0,0.0,2835
+p0_s041,train,False,median+CLAHE,Multi-Otsu,0.0,0.0,7542
+p0_s041,train,False,median+CLAHE,Marker-controlled watershed,0.0,0.0,3148
+p0_s042,train,False,unenhanced,Multi-Otsu,0.0,0.0,6859
+p0_s042,train,False,unenhanced,Marker-controlled watershed,0.0,0.0,3226
+p0_s042,train,False,bilateral,Multi-Otsu,0.0,0.0,7118
+p0_s042,train,False,bilateral,Marker-controlled watershed,0.0,0.0,3191
+p0_s042,train,False,median,Multi-Otsu,0.0,0.0,6903
+p0_s042,train,False,median,Marker-controlled watershed,0.0,0.0,3225
+p0_s042,train,False,HE,Multi-Otsu,0.0,0.0,7695
+p0_s042,train,False,HE,Marker-controlled watershed,0.0,0.0,3188
+p0_s042,train,False,CLAHE,Multi-Otsu,0.0,0.0,6120
+p0_s042,train,False,CLAHE,Marker-controlled watershed,0.0,0.0,3226
+p0_s042,train,False,butterworth,Multi-Otsu,0.0,0.0,7009
+p0_s042,train,False,butterworth,Marker-controlled watershed,0.0,0.0,3214
+p0_s042,train,False,bilateral+HE,Multi-Otsu,0.0,0.0,7846
+p0_s042,train,False,bilateral+HE,Marker-controlled watershed,0.0,0.0,3067
+p0_s042,train,False,bilateral+CLAHE,Multi-Otsu,0.0,0.0,8639
+p0_s042,train,False,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,3173
+p0_s042,train,False,median+HE,Multi-Otsu,0.0,0.0,7616
+p0_s042,train,False,median+HE,Marker-controlled watershed,0.0,0.0,3053
+p0_s042,train,False,median+CLAHE,Multi-Otsu,0.0,0.0,6338
+p0_s042,train,False,median+CLAHE,Marker-controlled watershed,0.0,0.0,3218
+p0_s043,train,False,unenhanced,Multi-Otsu,0.0,0.0,7193
+p0_s043,train,False,unenhanced,Marker-controlled watershed,0.0,0.0,3791
+p0_s043,train,False,bilateral,Multi-Otsu,0.0,0.0,7485
+p0_s043,train,False,bilateral,Marker-controlled watershed,0.0,0.0,3489
+p0_s043,train,False,median,Multi-Otsu,0.0,0.0,7167
+p0_s043,train,False,median,Marker-controlled watershed,0.0,0.0,3508
+p0_s043,train,False,HE,Multi-Otsu,0.0,0.0,8229
+p0_s043,train,False,HE,Marker-controlled watershed,0.0,0.0,2977
+p0_s043,train,False,CLAHE,Multi-Otsu,0.0,0.0,6519
+p0_s043,train,False,CLAHE,Marker-controlled watershed,0.0,0.0,3223
+p0_s043,train,False,butterworth,Multi-Otsu,0.0,0.0,7339
+p0_s043,train,False,butterworth,Marker-controlled watershed,0.0,0.0,3464
+p0_s043,train,False,bilateral+HE,Multi-Otsu,0.0,0.0,8562
+p0_s043,train,False,bilateral+HE,Marker-controlled watershed,0.0,0.0,2852
+p0_s043,train,False,bilateral+CLAHE,Multi-Otsu,0.0,0.0,8177
+p0_s043,train,False,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,3227
+p0_s043,train,False,median+HE,Multi-Otsu,0.0,0.0,6825
+p0_s043,train,False,median+HE,Marker-controlled watershed,0.0,0.0,2587
+p0_s043,train,False,median+CLAHE,Multi-Otsu,0.0,0.0,6007
+p0_s043,train,False,median+CLAHE,Marker-controlled watershed,0.0,0.0,3217
+p0_s044,train,False,unenhanced,Multi-Otsu,0.0,0.0,5149
+p0_s044,train,False,unenhanced,Marker-controlled watershed,0.0,0.0,3401
+p0_s044,train,False,bilateral,Multi-Otsu,0.0,0.0,5350
+p0_s044,train,False,bilateral,Marker-controlled watershed,0.0,0.0,3413
+p0_s044,train,False,median,Multi-Otsu,0.0,0.0,5226
+p0_s044,train,False,median,Marker-controlled watershed,0.0,0.0,3425
+p0_s044,train,False,HE,Multi-Otsu,0.0,0.0,5475
+p0_s044,train,False,HE,Marker-controlled watershed,0.0,0.0,3426
+p0_s044,train,False,CLAHE,Multi-Otsu,0.0,0.0,4376
+p0_s044,train,False,CLAHE,Marker-controlled watershed,0.0,0.0,3114
+p0_s044,train,False,butterworth,Multi-Otsu,0.0,0.0,5200
+p0_s044,train,False,butterworth,Marker-controlled watershed,0.0,0.0,3366
+p0_s044,train,False,bilateral+HE,Multi-Otsu,0.0,0.0,5901
+p0_s044,train,False,bilateral+HE,Marker-controlled watershed,0.0,0.0,3393
+p0_s044,train,False,bilateral+CLAHE,Multi-Otsu,0.0,0.0,4209
+p0_s044,train,False,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,2955
+p0_s044,train,False,median+HE,Multi-Otsu,0.0,0.0,5662
+p0_s044,train,False,median+HE,Marker-controlled watershed,0.0,0.0,3329
+p0_s044,train,False,median+CLAHE,Multi-Otsu,0.0,0.0,4828
+p0_s044,train,False,median+CLAHE,Marker-controlled watershed,0.0,0.0,3215
+p0_s045,train,True,unenhanced,Multi-Otsu,0.0,0.0,9096
+p0_s045,train,True,unenhanced,Marker-controlled watershed,0.0,0.0,3474
+p0_s045,train,True,bilateral,Multi-Otsu,0.0,0.0,9334
+p0_s045,train,True,bilateral,Marker-controlled watershed,0.0,0.0,3517
+p0_s045,train,True,median,Multi-Otsu,0.0,0.0,9192
+p0_s045,train,True,median,Marker-controlled watershed,0.0,0.0,4507
+p0_s045,train,True,HE,Multi-Otsu,0.0,0.0,9374
+p0_s045,train,True,HE,Marker-controlled watershed,0.0,0.0,2944
+p0_s045,train,True,CLAHE,Multi-Otsu,0.0,0.0,9198
+p0_s045,train,True,CLAHE,Marker-controlled watershed,0.0,0.0,3049
+p0_s045,train,True,butterworth,Multi-Otsu,0.0,0.0,9302
+p0_s045,train,True,butterworth,Marker-controlled watershed,0.0,0.0,4829
+p0_s045,train,True,bilateral+HE,Multi-Otsu,0.0,0.0,9347
+p0_s045,train,True,bilateral+HE,Marker-controlled watershed,0.0,0.0,2902
+p0_s045,train,True,bilateral+CLAHE,Multi-Otsu,0.0,0.0,9366
+p0_s045,train,True,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,3115
+p0_s045,train,True,median+HE,Multi-Otsu,0.0,0.0,8786
+p0_s045,train,True,median+HE,Marker-controlled watershed,0.0,0.0,2919
+p0_s045,train,True,median+CLAHE,Multi-Otsu,0.0,0.0,9243
+p0_s045,train,True,median+CLAHE,Marker-controlled watershed,0.0,0.0,2923
+p0_s046,train,True,unenhanced,Multi-Otsu,0.0,0.0,8450
+p0_s046,train,True,unenhanced,Marker-controlled watershed,0.0,0.0,3018
+p0_s046,train,True,bilateral,Multi-Otsu,0.0,0.0,8316
+p0_s046,train,True,bilateral,Marker-controlled watershed,0.0,0.0,3042
+p0_s046,train,True,median,Multi-Otsu,0.0,0.0,8320
+p0_s046,train,True,median,Marker-controlled watershed,0.0,0.0,2962
+p0_s046,train,True,HE,Multi-Otsu,0.0,0.0,6277
+p0_s046,train,True,HE,Marker-controlled watershed,0.0,0.0,2705
+p0_s046,train,True,CLAHE,Multi-Otsu,0.0,0.0,7658
+p0_s046,train,True,CLAHE,Marker-controlled watershed,0.0,0.0,2837
+p0_s046,train,True,butterworth,Multi-Otsu,0.0,0.0,8412
+p0_s046,train,True,butterworth,Marker-controlled watershed,0.0,0.0,2949
+p0_s046,train,True,bilateral+HE,Multi-Otsu,0.0,0.0,6035
+p0_s046,train,True,bilateral+HE,Marker-controlled watershed,0.0,0.0,2752
+p0_s046,train,True,bilateral+CLAHE,Multi-Otsu,0.0,0.0,8032
+p0_s046,train,True,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,2892
+p0_s046,train,True,median+HE,Multi-Otsu,0.0,0.0,6180
+p0_s046,train,True,median+HE,Marker-controlled watershed,0.0,0.0,3584
+p0_s046,train,True,median+CLAHE,Multi-Otsu,0.0,0.0,7973
+p0_s046,train,True,median+CLAHE,Marker-controlled watershed,0.0,0.0,2955
+p0_s047,test,True,unenhanced,Multi-Otsu,0.5973790322580645,0.42590196923961476,6863
+p0_s047,test,True,unenhanced,Marker-controlled watershed,0.8932406822488945,0.8070776255707762,3275
+p0_s047,test,True,bilateral,Multi-Otsu,0.5965617774203278,0.4250716332378224,6890
+p0_s047,test,True,bilateral,Marker-controlled watershed,0.8862708136977694,0.795768688293371,3309
+p0_s047,test,True,median,Multi-Otsu,0.5922310756972111,0.4206877034102165,6983
+p0_s047,test,True,median,Marker-controlled watershed,0.8882620278953142,0.79898505779532,3324
+p0_s047,test,True,HE,Multi-Otsu,0.8090605047126787,0.6793464386009701,3521
+p0_s047,test,True,HE,Marker-controlled watershed,0.8778072502210433,0.7822250236369367,2598
+p0_s047,test,True,CLAHE,Multi-Otsu,0.5407354001441961,0.3705533596837945,8039
+p0_s047,test,True,CLAHE,Marker-controlled watershed,0.7553659167313163,0.606897984624974,4677
+p0_s047,test,True,butterworth,Multi-Otsu,0.5971745711402624,0.4256941447273774,6853
+p0_s047,test,True,butterworth,Marker-controlled watershed,0.8876599778796018,0.7980113636363636,3272
+p0_s047,test,True,bilateral+HE,Multi-Otsu,0.6583939863978046,0.49075062255425117,5324
+p0_s047,test,True,bilateral+HE,Marker-controlled watershed,0.870480393821083,0.7706642620979862,2834
+p0_s047,test,True,bilateral+CLAHE,Multi-Otsu,0.5050791007493756,0.3378634287623928,8953
+p0_s047,test,True,bilateral+CLAHE,Marker-controlled watershed,0.7483409903011741,0.5978792822185971,4779
+p0_s047,test,True,median+HE,Multi-Otsu,0.6731234866828087,0.5072992700729927,5203
+p0_s047,test,True,median+HE,Marker-controlled watershed,0.8802828759050345,0.7861654135338346,2882
+p0_s047,test,True,median+CLAHE,Multi-Otsu,0.5402630156728517,0.3701098358632605,8045
+p0_s047,test,True,median+CLAHE,Marker-controlled watershed,0.7507966857871256,0.6010204081632653,4788
+p0_s048,test,True,unenhanced,Multi-Otsu,0.6679272039706925,0.5014194464158978,8433
+p0_s048,test,True,unenhanced,Marker-controlled watershed,0.9402550906243008,0.8872466216216216,4678
+p0_s048,test,True,bilateral,Multi-Otsu,0.67488860598345,0.5093070733757655,8308
+p0_s048,test,True,bilateral,Marker-controlled watershed,0.9335115268960908,0.87531328320802,4719
+p0_s048,test,True,median,Multi-Otsu,0.6681370618353683,0.5016560208185474,8435
+p0_s048,test,True,median,Marker-controlled watershed,0.9411896493782905,0.8889123994921709,4667
+p0_s048,test,True,HE,Multi-Otsu,0.7454248958144591,0.5941652224147891,6778
+p0_s048,test,True,HE,Marker-controlled watershed,0.9227722772277228,0.8566176470588235,4325
+p0_s048,test,True,CLAHE,Multi-Otsu,0.6868918145392101,0.5231037489102005,7969
+p0_s048,test,True,CLAHE,Marker-controlled watershed,0.9356617647058824,0.8791018998272885,4444
+p0_s048,test,True,butterworth,Multi-Otsu,0.6707278481012658,0.5045827877633615,8380
+p0_s048,test,True,butterworth,Marker-controlled watershed,0.9353866755942417,0.8786163522012579,4701
+p0_s048,test,True,bilateral+HE,Multi-Otsu,0.7341294783155248,0.579940417080437,6877
+p0_s048,test,True,bilateral+HE,Marker-controlled watershed,0.9112176862790969,0.8369144821658788,4289
+p0_s048,test,True,bilateral+CLAHE,Multi-Otsu,0.6759274128793962,0.5104912067919951,8194
+p0_s048,test,True,bilateral+CLAHE,Marker-controlled watershed,0.9389703375383567,0.8849614395886889,4539
+p0_s048,test,True,median+HE,Multi-Otsu,0.7374864962189414,0.5841414717626925,6848
+p0_s048,test,True,median+HE,Marker-controlled watershed,0.9127112757582774,0.8394378194207837,4378
+p0_s048,test,True,median+CLAHE,Multi-Otsu,0.6892479291396703,0.5258415717682393,7933
+p0_s048,test,True,median+CLAHE,Marker-controlled watershed,0.9365808823529411,0.8807260155574762,4444
+p0_s049,train,True,unenhanced,Multi-Otsu,0.7256285213768288,0.5694010997176401,12949
+p0_s049,train,True,unenhanced,Marker-controlled watershed,0.9152324685332648,0.8437130002367985,7400
+p0_s049,train,True,bilateral,Multi-Otsu,0.7295729097308095,0.5742737346510931,12854
+p0_s049,train,True,bilateral,Marker-controlled watershed,0.9168478956121274,0.8464627376874926,7462
+p0_s049,train,True,median,Multi-Otsu,0.7221934816347646,0.5651821862348179,13091
+p0_s049,train,True,median,Marker-controlled watershed,0.9201404404723906,0.8520926933081107,7493
+p0_s049,train,True,HE,Multi-Otsu,0.7918193252036966,0.6553815515524577,10115
+p0_s049,train,True,HE,Marker-controlled watershed,0.8859096393618447,0.7951865222623345,6746
+p0_s049,train,True,CLAHE,Multi-Otsu,0.7617613094341518,0.6151974697915822,11745
+p0_s049,train,True,CLAHE,Marker-controlled watershed,0.9074253273982323,0.8305384978743505,7329
+p0_s049,train,True,butterworth,Multi-Otsu,0.7287684260580124,0.5732774743771976,12858
+p0_s049,train,True,butterworth,Marker-controlled watershed,0.9181020682589486,0.8486032196969697,7445
+p0_s049,train,True,bilateral+HE,Multi-Otsu,0.788564556685252,0.6509340312246187,10122
+p0_s049,train,True,bilateral+HE,Marker-controlled watershed,0.8927932108996884,0.8063473053892215,6911
+p0_s049,train,True,bilateral+CLAHE,Multi-Otsu,0.7181336956012554,0.5602251132875311,13175
+p0_s049,train,True,bilateral+CLAHE,Marker-controlled watershed,0.9019035532994923,0.8213336415116145,7588
+p0_s049,train,True,median+HE,Multi-Otsu,0.7533940026853647,0.6043561512685496,11937
+p0_s049,train,True,median+HE,Marker-controlled watershed,0.9083660375007787,0.8321159552613558,7881
+p0_s049,train,True,median+CLAHE,Multi-Otsu,0.730591431158557,0.5755368673975071,12811
+p0_s049,train,True,median+CLAHE,Marker-controlled watershed,0.9201924879695019,0.8521819655052668,7829
+p0_s050,train,True,unenhanced,Multi-Otsu,0.7265267931046893,0.5705081105521957,17692
+p0_s050,train,True,unenhanced,Marker-controlled watershed,0.9749339077646137,0.9510937052249498,10331
+p0_s050,train,True,bilateral,Multi-Otsu,0.7289010869957748,0.5734416728223195,17596
+p0_s050,train,True,bilateral,Marker-controlled watershed,0.9723362658846529,0.9461618947969181,10365
+p0_s050,train,True,median,Multi-Otsu,0.7224508786371282,0.5654975347377857,17846
+p0_s050,train,True,median,Marker-controlled watershed,0.9746953159414615,0.9506396792056521,10336
+p0_s050,train,True,HE,Multi-Otsu,0.8287492640255698,0.7075763016157989,13683
+p0_s050,train,True,HE,Marker-controlled watershed,0.9609903991915109,0.9249100282073728,9695
+p0_s050,train,True,CLAHE,Multi-Otsu,0.7356103962381074,0.5817909242922217,17338
+p0_s050,train,True,CLAHE,Marker-controlled watershed,0.9752570219882926,0.9517089093701997,10234
+p0_s050,train,True,butterworth,Multi-Otsu,0.7297375460921119,0.5744777733507883,17567
+p0_s050,train,True,butterworth,Marker-controlled watershed,0.9722574973136661,0.9460127364318981,10379
+p0_s050,train,True,bilateral+HE,Multi-Otsu,0.8148330058939096,0.6875259013675922,14337
+p0_s050,train,True,bilateral+HE,Marker-controlled watershed,0.966576332429991,0.9353146853146853,9831
+p0_s050,train,True,bilateral+CLAHE,Multi-Otsu,0.6942018020496595,0.5316302343955754,18983
+p0_s050,train,True,bilateral+CLAHE,Marker-controlled watershed,0.9743464212278469,0.9499761336515513,10331
+p0_s050,train,True,median+HE,Multi-Otsu,0.8964908203578899,0.8123999663044393,11420
+p0_s050,train,True,median+HE,Marker-controlled watershed,0.9240646213755723,0.8588476963709283,8908
+p0_s050,train,True,median+CLAHE,Multi-Otsu,0.7473114292071498,0.5965660153937241,16871
+p0_s050,train,True,median+CLAHE,Marker-controlled watershed,0.9726635744596862,0.9467819404418828,10171
+p0_s051,test,True,unenhanced,Multi-Otsu,0.7260447713868984,0.5699138832196725,20076
+p0_s051,test,True,unenhanced,Marker-controlled watershed,0.9450723610126371,0.8958646319285206,12515
+p0_s051,test,True,bilateral,Multi-Otsu,0.7284131431482425,0.5728378987430517,19946
+p0_s051,test,True,bilateral,Marker-controlled watershed,0.9423952546054555,0.8910656449956552,12477
+p0_s051,test,True,median,Multi-Otsu,0.7110959286978665,0.5517058596761758,20739
+p0_s051,test,True,median,Marker-controlled watershed,0.9465687093003841,0.8985576161039784,12494
+p0_s051,test,True,HE,Multi-Otsu,0.804532780438979,0.6729860654267089,16512
+p0_s051,test,True,HE,Marker-controlled watershed,0.9512121080706015,0.9069632815084353,11597
+p0_s051,test,True,CLAHE,Multi-Otsu,0.7304742426179215,0.5753914313044354,19830
+p0_s051,test,True,CLAHE,Marker-controlled watershed,0.9463275652574684,0.8981231111818038,12405
+p0_s051,test,True,butterworth,Multi-Otsu,0.7201611126844771,0.5626966955153423,20317
+p0_s051,test,True,butterworth,Marker-controlled watershed,0.9433315210572539,0.8927412332779229,12449
+p0_s051,test,True,bilateral+HE,Multi-Otsu,0.7780483622020237,0.6367259866389715,17693
+p0_s051,test,True,bilateral+HE,Marker-controlled watershed,0.9350528146608408,0.8780274059910771,12111
+p0_s051,test,True,bilateral+CLAHE,Multi-Otsu,0.6933082683969558,0.53058288472248,21519
+p0_s051,test,True,bilateral+CLAHE,Marker-controlled watershed,0.9422399137537837,0.8907879263034104,12655
+p0_s051,test,True,median+HE,Multi-Otsu,0.805448452308025,0.6742684766214178,16289
+p0_s051,test,True,median+HE,Marker-controlled watershed,0.9513155539645606,0.9071513910223588,10886
+p0_s051,test,True,median+CLAHE,Multi-Otsu,0.6864579584982607,0.5226006757373756,21886
+p0_s051,test,True,median+CLAHE,Marker-controlled watershed,0.9435433691458912,0.8931207790168054,12645
+p0_s052,test,True,unenhanced,Multi-Otsu,0.7756341029158519,0.633498617335749,20835
+p0_s052,test,True,unenhanced,Marker-controlled watershed,0.970197808772389,0.9421205519244735,13317
+p0_s052,test,True,bilateral,Multi-Otsu,0.7970831832913216,0.6626253554857058,19898
+p0_s052,test,True,bilateral,Marker-controlled watershed,0.913464940210854,0.8407137275332117,14840
+p0_s052,test,True,median,Multi-Otsu,0.7708363530946514,0.627122641509434,21069
+p0_s052,test,True,median,Marker-controlled watershed,0.9150696556113429,0.843436318602529,14856
+p0_s052,test,True,HE,Multi-Otsu,0.8515250652655233,0.7414398342636819,16835
+p0_s052,test,True,HE,Marker-controlled watershed,0.9558868501529052,0.9155012081716336,12734
+p0_s052,test,True,CLAHE,Multi-Otsu,0.7452343574792555,0.593923145665773,22246
+p0_s052,test,True,CLAHE,Marker-controlled watershed,0.9177041569951466,0.8479235718463638,15008
+p0_s052,test,True,butterworth,Multi-Otsu,0.7899809614469301,0.6528665552168355,20190
+p0_s052,test,True,butterworth,Marker-controlled watershed,0.9134254339355296,0.8406468018517311,14804
+p0_s052,test,True,bilateral+HE,Multi-Otsu,0.8388075111311867,0.722367324256738,17568
+p0_s052,test,True,bilateral+HE,Marker-controlled watershed,0.8948319479580773,0.8096795291039895,14244
+p0_s052,test,True,bilateral+CLAHE,Multi-Otsu,0.7492996009848034,0.5991039913114309,21911
+p0_s052,test,True,bilateral+CLAHE,Marker-controlled watershed,0.9157247810115852,0.8445501335591895,14886
+p0_s052,test,True,median+HE,Multi-Otsu,0.7886730911786508,0.651081954371879,20299
+p0_s052,test,True,median+HE,Marker-controlled watershed,0.9140917768507388,0.8417762729522074,14860
+p0_s052,test,True,median+CLAHE,Multi-Otsu,0.747587836507356,0.5969183774313822,22123
+p0_s052,test,True,median+CLAHE,Marker-controlled watershed,0.9166813457812225,0.8461788617886179,14959
+p0_s053,train,True,unenhanced,Multi-Otsu,0.7509740678622113,0.6012477792009255,24149
+p0_s053,train,True,unenhanced,Marker-controlled watershed,0.9098435771843894,0.8345991071946199,17039
+p0_s053,train,True,bilateral,Multi-Otsu,0.7501804309722652,0.6002309849859759,24190
+p0_s053,train,True,bilateral,Marker-controlled watershed,0.904083690446181,0.8249568717653823,17130
+p0_s053,train,True,median,Multi-Otsu,0.7510838150289018,0.6013884871275672,24146
+p0_s053,train,True,median,Marker-controlled watershed,0.9063305463003709,0.8287060987526585,17208
+p0_s053,train,True,HE,Multi-Otsu,0.8358191461306297,0.7179461364208407,19521
+p0_s053,train,True,HE,Marker-controlled watershed,0.9033116883116883,0.8236722126828113,16194
+p0_s053,train,True,CLAHE,Multi-Otsu,0.785132493483927,0.6462700576587851,22226
+p0_s053,train,True,CLAHE,Marker-controlled watershed,0.9141204819277109,0.8418249600568081,16519
+p0_s053,train,True,butterworth,Multi-Otsu,0.7537425537425537,0.6048048547321169,24004
+p0_s053,train,True,butterworth,Marker-controlled watershed,0.9049525550896882,0.8264048825426071,17115
+p0_s053,train,True,bilateral+HE,Multi-Otsu,0.7777986124132759,0.6363915311445228,22725
+p0_s053,train,True,bilateral+HE,Marker-controlled watershed,0.9032759290431179,0.8236127508854781,16286
+p0_s053,train,True,bilateral+CLAHE,Multi-Otsu,0.7416913794866551,0.5894351889475823,24510
+p0_s053,train,True,bilateral+CLAHE,Marker-controlled watershed,0.9155159709095569,0.8441949778434269,16607
+p0_s053,train,True,median+HE,Multi-Otsu,0.9418394323083344,0.8900723208415516,14142
+p0_s053,train,True,median+HE,Marker-controlled watershed,0.8813146259095498,0.7878127723142039,14117
+p0_s053,train,True,median+CLAHE,Multi-Otsu,0.8086790546230281,0.6788087272041845,21020
+p0_s053,train,True,median+CLAHE,Marker-controlled watershed,0.9145171743357097,0.8424980595856469,16254
+p0_s054,train,True,unenhanced,Multi-Otsu,0.6524524734796765,0.4841777084957132,31545
+p0_s054,train,True,unenhanced,Marker-controlled watershed,0.8188832922516344,0.6933127665366119,21264
+p0_s054,train,True,bilateral,Multi-Otsu,0.653700429401364,0.4855534709193246,31448
+p0_s054,train,True,bilateral,Marker-controlled watershed,0.8061806656101427,0.6752953670516395,21800
+p0_s054,train,True,median,Multi-Otsu,0.6557024025672423,0.4877658070798128,31306
+p0_s054,train,True,median,Marker-controlled watershed,0.8164093798408205,0.6897734452567922,21382
+p0_s054,train,True,HE,Multi-Otsu,0.7107722690426436,0.5513163050835381,27487
+p0_s054,train,True,HE,Marker-controlled watershed,0.862376407384123,0.7580507410198443,18934
+p0_s054,train,True,CLAHE,Multi-Otsu,0.7058447925930994,0.5454096916299559,27791
+p0_s054,train,True,CLAHE,Marker-controlled watershed,0.8720823272392779,0.773179061114226,18728
+p0_s054,train,True,butterworth,Multi-Otsu,0.6560202788339671,0.4881176914371935,31280
+p0_s054,train,True,butterworth,Marker-controlled watershed,0.808820800975377,0.6790084998442437,21669
+p0_s054,train,True,bilateral+HE,Multi-Otsu,0.6672397859399515,0.5006450364445592,30469
+p0_s054,train,True,bilateral+HE,Marker-controlled watershed,0.7705852417302799,0.626790297210034,23240
+p0_s054,train,True,bilateral+CLAHE,Multi-Otsu,0.6725326167049542,0.50662835499249,30082
+p0_s054,train,True,bilateral+CLAHE,Marker-controlled watershed,0.8648172360866352,0.7618308377985878,19122
+p0_s054,train,True,median+HE,Multi-Otsu,0.8078735040883739,0.6776743129684306,20874
+p0_s054,train,True,median+HE,Marker-controlled watershed,0.8071566909526884,0.6766661512293181,16469
+p0_s054,train,True,median+CLAHE,Multi-Otsu,0.7271231073074391,0.5712438582880787,26472
+p0_s054,train,True,median+CLAHE,Marker-controlled watershed,0.8831662330829265,0.7907768006700168,18151
+p0_s055,train,True,unenhanced,Multi-Otsu,0.7982527611805178,0.6642434743304833,26151
+p0_s055,train,True,unenhanced,Marker-controlled watershed,0.8757914484483702,0.7790293422333472,20346
+p0_s055,train,True,bilateral,Multi-Otsu,0.758782402925675,0.6113210163263891,28452
+p0_s055,train,True,bilateral,Marker-controlled watershed,0.8718709341660161,0.7728467961433778,20397
+p0_s055,train,True,median,Multi-Otsu,0.7604777509486029,0.6135248895536926,28351
+p0_s055,train,True,median,Marker-controlled watershed,0.8730537679053353,0.7747075619416045,20503
+p0_s055,train,True,HE,Multi-Otsu,0.8256552632817279,0.7030774162526046,24469
+p0_s055,train,True,HE,Marker-controlled watershed,0.8875419417685897,0.7978205876629695,18923
+p0_s055,train,True,CLAHE,Multi-Otsu,0.8171928030126924,0.6908926535906608,24985
+p0_s055,train,True,CLAHE,Marker-controlled watershed,0.8838410737111205,0.7918595218781315,19519
+p0_s055,train,True,butterworth,Multi-Otsu,0.7823405435385469,0.6424953540064862,27042
+p0_s055,train,True,butterworth,Marker-controlled watershed,0.8740860664299144,0.7763347094021058,20263
+p0_s055,train,True,bilateral+HE,Multi-Otsu,0.7590273294598666,0.6116390372476936,28437
+p0_s055,train,True,bilateral+HE,Marker-controlled watershed,0.8830837846447913,0.7906446092413006,19635
+p0_s055,train,True,bilateral+CLAHE,Multi-Otsu,0.7916638564780468,0.655168564411699,26448
+p0_s055,train,True,bilateral+CLAHE,Marker-controlled watershed,0.8915850640266868,0.8043784282316392,19139
+p0_s055,train,True,median+HE,Multi-Otsu,0.9266740042240533,0.8633667756776232,15584
+p0_s055,train,True,median+HE,Marker-controlled watershed,0.8535024262451252,0.7444432904029913,15558
+p0_s055,train,True,median+CLAHE,Multi-Otsu,0.8573665793916853,0.7503426417680316,22834
+p0_s055,train,True,median+CLAHE,Marker-controlled watershed,0.8839642636761195,0.7920573104476176,19240
+p0_s056,train,True,unenhanced,Multi-Otsu,0.8302903322358576,0.7098259979529171,25789
+p0_s056,train,True,unenhanced,Marker-controlled watershed,0.8842090097012775,0.7924503938363535,20659
+p0_s056,train,True,bilateral,Multi-Otsu,0.8151352259365026,0.6879563337350252,26639
+p0_s056,train,True,bilateral,Marker-controlled watershed,0.8739872271470784,0.7761787860831287,20979
+p0_s056,train,True,median,Multi-Otsu,0.813787323205867,0.6860382957676817,26740
+p0_s056,train,True,median,Marker-controlled watershed,0.8825955326706239,0.7898621837265861,20964
+p0_s056,train,True,HE,Multi-Otsu,0.8593266687586856,0.7533503635291806,23629
+p0_s056,train,True,HE,Marker-controlled watershed,0.8700765999505807,0.7700314905528342,19485
+p0_s056,train,True,CLAHE,Multi-Otsu,0.8114769559658793,0.682760809762291,26728
+p0_s056,train,True,CLAHE,Marker-controlled watershed,0.8812705791206663,0.7877423822714681,20319
+p0_s056,train,True,butterworth,Multi-Otsu,0.8151166943259879,0.6879299340472307,26618
+p0_s056,train,True,butterworth,Marker-controlled watershed,0.8815455980106164,0.7881819736617068,20837
+p0_s056,train,True,bilateral+HE,Multi-Otsu,0.8356436498682903,0.7176872009791195,25329
+p0_s056,train,True,bilateral+HE,Marker-controlled watershed,0.8648715968814606,0.7619152110945318,19162
+p0_s056,train,True,bilateral+CLAHE,Multi-Otsu,0.7930694695352275,0.6570962035651109,27727
+p0_s056,train,True,bilateral+CLAHE,Marker-controlled watershed,0.8803210897591827,0.7862263741038453,20125
+p0_s056,train,True,median+HE,Multi-Otsu,0.866852006801803,0.7649945214615788,16064
+p0_s056,train,True,median+HE,Marker-controlled watershed,0.7745495681924786,0.6320529562750484,15258
+p0_s056,train,True,median+CLAHE,Multi-Otsu,0.8172871383521344,0.691027522279088,26264
+p0_s056,train,True,median+CLAHE,Marker-controlled watershed,0.8770907678489064,0.7810878588723625,20208
+p0_s057,train,True,unenhanced,Multi-Otsu,0.8299659555540349,0.7093519709907592,34106
+p0_s057,train,True,unenhanced,Marker-controlled watershed,0.9520671782715255,0.9085192853308796,25431
+p0_s057,train,True,bilateral,Multi-Otsu,0.8274451659082775,0.7056771605476585,34330
+p0_s057,train,True,bilateral,Marker-controlled watershed,0.9573469305167739,0.9181835823791966,25075
+p0_s057,train,True,median,Multi-Otsu,0.8294809546604663,0.7086437063652031,34145
+p0_s057,train,True,median,Marker-controlled watershed,0.9584721296913169,0.9202558635394457,25186
+p0_s057,train,True,HE,Multi-Otsu,0.8898248478551284,0.8015175318380854,29549
+p0_s057,train,True,HE,Marker-controlled watershed,0.962487681113837,0.9276879547291835,23344
+p0_s057,train,True,CLAHE,Multi-Otsu,0.8818439586572762,0.7886591191675938,30318
+p0_s057,train,True,CLAHE,Marker-controlled watershed,0.9606221454141464,0.9242280285035629,24259
+p0_s057,train,True,butterworth,Multi-Otsu,0.8306707076933614,0.7103821935861766,34054
+p0_s057,train,True,butterworth,Marker-controlled watershed,0.9573050046451509,0.9181064538622453,25167
+p0_s057,train,True,bilateral+HE,Multi-Otsu,0.8412373281488682,0.7259789675525062,33261
+p0_s057,train,True,bilateral+HE,Marker-controlled watershed,0.961918080298332,0.9266302225693088,24994
+p0_s057,train,True,bilateral+CLAHE,Multi-Otsu,0.7998675167674091,0.6664826824893059,36038
+p0_s057,train,True,bilateral+CLAHE,Marker-controlled watershed,0.959220763308897,0.9216371056349082,24624
+p0_s057,train,True,median+HE,Multi-Otsu,0.8712035741685095,0.771798664694359,19971
+p0_s057,train,True,median+HE,Marker-controlled watershed,0.8995060619667714,0.8173657581197976,20193
+p0_s057,train,True,median+CLAHE,Multi-Otsu,0.9010322483423749,0.8198896163998491,28741
+p0_s057,train,True,median+CLAHE,Marker-controlled watershed,0.9581167075656116,0.9196007984031936,23739
+p0_s058,train,True,unenhanced,Multi-Otsu,0.8085366216900486,0.67860803479913,39974
+p0_s058,train,True,unenhanced,Marker-controlled watershed,0.9605837841724033,0.9241570119315234,28465
+p0_s058,train,True,bilateral,Multi-Otsu,0.8075825156110615,0.677264906112067,40088
+p0_s058,train,True,bilateral,Marker-controlled watershed,0.9619422098769885,0.9266750069502363,28270
+p0_s058,train,True,median,Multi-Otsu,0.8047884319070759,0.6733439111463705,40324
+p0_s058,train,True,median,Marker-controlled watershed,0.9608008770826219,0.924558976132826,28467
+p0_s058,train,True,HE,Multi-Otsu,0.9021775656966194,0.8217882396155377,32344
+p0_s058,train,True,HE,Marker-controlled watershed,0.9489898426163634,0.9029311809685642,26582
+p0_s058,train,True,CLAHE,Multi-Otsu,0.8756534546101931,0.7788109975529005,34615
+p0_s058,train,True,CLAHE,Marker-controlled watershed,0.9543947542916084,0.9127677564825254,27120
+p0_s058,train,True,butterworth,Multi-Otsu,0.8088990812026269,0.6791188457980146,39981
+p0_s058,train,True,butterworth,Marker-controlled watershed,0.9601686972820993,0.9233889139251915,28312
+p0_s058,train,True,bilateral+HE,Multi-Otsu,0.8557531347714854,0.7478745721541349,36150
+p0_s058,train,True,bilateral+HE,Marker-controlled watershed,0.9544282346006484,0.9128290053204609,27116
+p0_s058,train,True,bilateral+CLAHE,Multi-Otsu,0.802425676675048,0.6700424859203636,40438
+p0_s058,train,True,bilateral+CLAHE,Marker-controlled watershed,0.959907617913464,0.9229061133856082,28250
+p0_s058,train,True,median+HE,Multi-Otsu,0.8563356059210122,0.7487647690655209,21671
+p0_s058,train,True,median+HE,Marker-controlled watershed,0.8575534841703281,0.7506289986341744,21534
+p0_s058,train,True,median+CLAHE,Multi-Otsu,0.9004270999078804,0.8188880426504189,32533
+p0_s058,train,True,median+CLAHE,Marker-controlled watershed,0.9413742853940141,0.8892418466751376,26354
+p0_s059,train,True,unenhanced,Multi-Otsu,0.840786607040477,0.7253078787279291,40367
+p0_s059,train,True,unenhanced,Marker-controlled watershed,0.9827372144837322,0.9660603223433425,29396
+p0_s059,train,True,bilateral,Multi-Otsu,0.84421358580699,0.730423524139133,40098
+p0_s059,train,True,bilateral,Marker-controlled watershed,0.9808233188442853,0.9623682890115404,29264
+p0_s059,train,True,median,Multi-Otsu,0.8334445690916062,0.7144491783323189,41020
+p0_s059,train,True,median,Marker-controlled watershed,0.9780979924569148,0.9571348184436133,29726
+p0_s059,train,True,HE,Multi-Otsu,0.9478504031005217,0.9008703761268262,31750
+p0_s059,train,True,HE,Marker-controlled watershed,0.9699851929274453,0.9417196590447842,28004
+p0_s059,train,True,CLAHE,Multi-Otsu,0.8754302475232708,0.7784579352194395,37421
+p0_s059,train,True,CLAHE,Marker-controlled watershed,0.98011339305596,0.9610023176917134,28980
+p0_s059,train,True,butterworth,Multi-Otsu,0.8440377532228361,0.7301603106641442,40103
+p0_s059,train,True,butterworth,Marker-controlled watershed,0.9805800412610186,0.9618999832747951,29250
+p0_s059,train,True,bilateral+HE,Multi-Otsu,0.8859496636686569,0.7952510176390774,36754
+p0_s059,train,True,bilateral+HE,Marker-controlled watershed,0.9661817298010485,0.934575986565911,28201
+p0_s059,train,True,bilateral+CLAHE,Multi-Otsu,0.8622177710355391,0.7578056231553876,38496
+p0_s059,train,True,bilateral+CLAHE,Marker-controlled watershed,0.9805101552349039,0.9617654950362222,29091
+p0_s059,train,True,median+HE,Multi-Otsu,0.9336946184075942,0.8756352865941907,26326
+p0_s059,train,True,median+HE,Marker-controlled watershed,0.8553089685488107,0.7471963569632298,22012
+p0_s059,train,True,median+CLAHE,Multi-Otsu,0.8634206725809779,0.7596660010891269,38457
+p0_s059,train,True,median+CLAHE,Marker-controlled watershed,0.981177836988454,0.9630511316010059,29147
+p0_s060,train,True,unenhanced,Multi-Otsu,0.8564435368821506,0.7489298206991023,40808
+p0_s060,train,True,unenhanced,Marker-controlled watershed,0.9507085162560345,0.9060480628927072,33317
+p0_s060,train,True,bilateral,Multi-Otsu,0.8563282647584973,0.7487535438459283,40862
+p0_s060,train,True,bilateral,Marker-controlled watershed,0.9469853661570999,0.8993088374291115,33613
+p0_s060,train,True,median,Multi-Otsu,0.8520295356889575,0.7422051021149793,41223
+p0_s060,train,True,median,Marker-controlled watershed,0.9498572921378106,0.9045030594665241,33427
+p0_s060,train,True,HE,Multi-Otsu,0.8932546522158278,0.8071004355285734,37772
+p0_s060,train,True,HE,Marker-controlled watershed,0.9725738396624473,0.946611909650924,30930
+p0_s060,train,True,CLAHE,Multi-Otsu,0.9211463046757165,0.8538194832792753,35610
+p0_s060,train,True,CLAHE,Marker-controlled watershed,0.9774347183445558,0.9558653475523577,30200
+p0_s060,train,True,butterworth,Multi-Otsu,0.8567152069607061,0.7493454056038175,40797
+p0_s060,train,True,butterworth,Marker-controlled watershed,0.9499140759256366,0.904606046179481,33320
+p0_s060,train,True,bilateral+HE,Multi-Otsu,0.866555344861744,0.7645325609268877,39976
+p0_s060,train,True,bilateral+HE,Marker-controlled watershed,0.9474108207392131,0.9000765345170672,31376
+p0_s060,train,True,bilateral+CLAHE,Multi-Otsu,0.8573910119914827,0.7503800696385661,40694
+p0_s060,train,True,bilateral+CLAHE,Marker-controlled watershed,0.9478763272954404,0.9009172133337291,33350
+p0_s060,train,True,median+HE,Multi-Otsu,0.9389511912167728,0.8849274259998733,28787
+p0_s060,train,True,median+HE,Marker-controlled watershed,0.930822858533702,0.8705974178022049,26829
+p0_s060,train,True,median+CLAHE,Multi-Otsu,0.9182140496364402,0.84879457838018,35874
+p0_s060,train,True,median+CLAHE,Marker-controlled watershed,0.9749375479615328,0.9511006339396643,30557
+p0_s061,train,True,unenhanced,Multi-Otsu,0.8633004926108374,0.7594799566630552,41494
+p0_s061,train,True,unenhanced,Marker-controlled watershed,0.961984793917567,0.9267540478026214,33388
+p0_s061,train,True,bilateral,Multi-Otsu,0.8632540583416529,0.7594080846968239,41535
+p0_s061,train,True,bilateral,Marker-controlled watershed,0.9577304877487457,0.9188894777130071,33591
+p0_s061,train,True,median,Multi-Otsu,0.8600035418000518,0.7543914155294792,41823
+p0_s061,train,True,median,Marker-controlled watershed,0.9595666651321948,0.9222759719190609,33583
+p0_s061,train,True,HE,Multi-Otsu,0.8794813759186296,0.7848877805486284,39988
+p0_s061,train,True,HE,Marker-controlled watershed,0.9707686982788458,0.9431977988382757,31976
+p0_s061,train,True,CLAHE,Multi-Otsu,0.8838904919417271,0.7919388604434131,39459
+p0_s061,train,True,CLAHE,Marker-controlled watershed,0.9638626528098051,0.9302460290844792,31728
+p0_s061,train,True,butterworth,Multi-Otsu,0.863707900535096,0.7601108033240997,41485
+p0_s061,train,True,butterworth,Marker-controlled watershed,0.9626113491354067,0.9279177561207511,33300
+p0_s061,train,True,bilateral+HE,Multi-Otsu,0.8841454851846651,0.7923483513717594,39624
+p0_s061,train,True,bilateral+HE,Marker-controlled watershed,0.9636695758067789,0.9298864081472777,32465
+p0_s061,train,True,bilateral+CLAHE,Multi-Otsu,0.8671957744735286,0.7655301374520375,41115
+p0_s061,train,True,bilateral+CLAHE,Marker-controlled watershed,0.9451984247197819,0.8960912145667596,34434
+p0_s061,train,True,median+HE,Multi-Otsu,0.8712945176135657,0.7719414242335194,40773
+p0_s061,train,True,median+HE,Marker-controlled watershed,0.9705380826070481,0.9427624919480998,31750
+p0_s061,train,True,median+CLAHE,Multi-Otsu,0.8678777528337488,0.7665936739659367,41021
+p0_s061,train,True,median+CLAHE,Marker-controlled watershed,0.9641119127439015,0.930710493348446,33143
+p0_s062,train,True,unenhanced,Multi-Otsu,0.8871184827679968,0.7971365046788341,40818
+p0_s062,train,True,unenhanced,Marker-controlled watershed,0.9732968881412952,0.9479827974605776,33847
+p0_s062,train,True,bilateral,Multi-Otsu,0.8895919703251145,0.8011397131067007,40591
+p0_s062,train,True,bilateral,Marker-controlled watershed,0.9735690109063557,0.9484992378942432,33738
+p0_s062,train,True,median,Multi-Otsu,0.8852623582397309,0.7941441331808115,40979
+p0_s062,train,True,median,Marker-controlled watershed,0.9748083571321209,0.9508547635105415,33793
+p0_s062,train,True,HE,Multi-Otsu,0.901654983616077,0.8209214501510574,39590
+p0_s062,train,True,HE,Marker-controlled watershed,0.9833956573257622,0.9673337168114802,32246
+p0_s062,train,True,CLAHE,Multi-Otsu,0.8914799677406127,0.8042073591792444,40420
+p0_s062,train,True,CLAHE,Marker-controlled watershed,0.9769861430114233,0.9550077316521945,33006
+p0_s062,train,True,butterworth,Multi-Otsu,0.8862778124915103,0.7957799731674594,40881
+p0_s062,train,True,butterworth,Marker-controlled watershed,0.9751540628908074,0.951512834837837,33632
+p0_s062,train,True,bilateral+HE,Multi-Otsu,0.9138185342829449,0.8413129510359276,38450
+p0_s062,train,True,bilateral+HE,Marker-controlled watershed,0.9748080873607957,0.9508542501581945,32006
+p0_s062,train,True,bilateral+CLAHE,Multi-Otsu,0.8707531955162808,0.7710920164298192,42290
+p0_s062,train,True,bilateral+CLAHE,Marker-controlled watershed,0.9671801142209564,0.9364460614460615,34326
+p0_s062,train,True,median+HE,Multi-Otsu,0.9335635291626627,0.8754047284501191,28660
+p0_s062,train,True,median+HE,Marker-controlled watershed,0.9028236279849183,0.8228609829856126,26938
+p0_s062,train,True,median+CLAHE,Multi-Otsu,0.899315522190329,0.8170511534603812,39727
+p0_s062,train,True,median+CLAHE,Marker-controlled watershed,0.9738077814367606,0.948952607339177,32855
+p0_s063,train,True,unenhanced,Multi-Otsu,0.8956636287872678,0.811042407127903,41010
+p0_s063,train,True,unenhanced,Marker-controlled watershed,0.9792239264710229,0.9592935726693689,34290
+p0_s063,train,True,bilateral,Multi-Otsu,0.8930323583818128,0.8067375457121406,41218
+p0_s063,train,True,bilateral,Marker-controlled watershed,0.9852391378822408,0.9709077031470174,33753
+p0_s063,train,True,median,Multi-Otsu,0.8915978643400998,0.8043992659841607,41347
+p0_s063,train,True,median,Marker-controlled watershed,0.9791638978720891,0.9591783596123246,34335
+p0_s063,train,True,HE,Multi-Otsu,0.9075279949867858,0.8307105269720927,40022
+p0_s063,train,True,HE,Marker-controlled watershed,0.988747753326587,0.9777459151058936,32825
+p0_s063,train,True,CLAHE,Multi-Otsu,0.9040340970789446,0.8248742909514255,40288
+p0_s063,train,True,CLAHE,Marker-controlled watershed,0.9819598317435867,0.9645590246457357,34132
+p0_s063,train,True,butterworth,Multi-Otsu,0.8931132948131862,0.8068696557905191,41209
+p0_s063,train,True,butterworth,Marker-controlled watershed,0.9770634077222813,0.9551553978010562,34368
+p0_s063,train,True,bilateral+HE,Multi-Otsu,0.9248522766770942,0.8602094917884392,38541
+p0_s063,train,True,bilateral+HE,Marker-controlled watershed,0.9689695637319707,0.9398069442443452,33937
+p0_s063,train,True,bilateral+CLAHE,Multi-Otsu,0.8736566186107471,0.7756574354200605,42916
+p0_s063,train,True,bilateral+CLAHE,Marker-controlled watershed,0.9524572802473023,0.9092300125689928,36490
+p0_s063,train,True,median+HE,Multi-Otsu,0.9562146451229803,0.9161027606443499,30610
+p0_s063,train,True,median+HE,Marker-controlled watershed,0.9412324379182392,0.8889887371195783,29678
+p0_s063,train,True,median+CLAHE,Multi-Otsu,0.8935941962908828,0.8076550152712464,41189
+p0_s063,train,True,median+CLAHE,Marker-controlled watershed,0.9771802582699451,0.9553787616741611,34452
+p0_s064,train,True,unenhanced,Multi-Otsu,0.9026503499321629,0.8225731423674868,40589
+p0_s064,train,True,unenhanced,Marker-controlled watershed,0.9815602419390443,0.9637882203340847,34097
+p0_s064,train,True,bilateral,Multi-Otsu,0.9040016140964423,0.8248202056896001,40491
+p0_s064,train,True,bilateral,Marker-controlled watershed,0.9801301109770097,0.9610344628528545,34088
+p0_s064,train,True,median,Multi-Otsu,0.9007514969658812,0.8194248111138192,40797
+p0_s064,train,True,median,Marker-controlled watershed,0.9777517392896375,0.9564719030289136,34421
+p0_s064,train,True,HE,Multi-Otsu,0.9163489265166114,0.8456125305823896,39319
+p0_s064,train,True,HE,Marker-controlled watershed,0.975103361495596,0.9514162939577304,32902
+p0_s064,train,True,CLAHE,Multi-Otsu,0.9030962839203428,0.8233140891782337,40364
+p0_s064,train,True,CLAHE,Marker-controlled watershed,0.9808851487775043,0.9624873463485177,33999
+p0_s064,train,True,butterworth,Multi-Otsu,0.9016756328901648,0.8209556847608345,40685
+p0_s064,train,True,butterworth,Marker-controlled watershed,0.9813466922056874,0.9633765332099051,34016
+p0_s064,train,True,bilateral+HE,Multi-Otsu,0.9287261217236784,0.8669362154316668,38178
+p0_s064,train,True,bilateral+HE,Marker-controlled watershed,0.973551112697846,0.9484652618764674,33370
+p0_s064,train,True,bilateral+CLAHE,Multi-Otsu,0.8843814989338458,0.7927275301446471,42120
+p0_s064,train,True,bilateral+CLAHE,Marker-controlled watershed,0.9684336087513092,0.9387991087796486,34890
+p0_s064,train,True,median+HE,Multi-Otsu,0.9579093502570596,0.919218832347602,31695
+p0_s064,train,True,median+HE,Marker-controlled watershed,0.9079071855807316,0.831346176436039,28507
+p0_s064,train,True,median+CLAHE,Multi-Otsu,0.8944329128745543,0.80902635696233,41302
+p0_s064,train,True,median+CLAHE,Marker-controlled watershed,0.9718689451218624,0.945277297588347,34789
+p0_s065,test,True,unenhanced,Multi-Otsu,0.9052119902781528,0.8268376911692156,39734
+p0_s065,test,True,unenhanced,Marker-controlled watershed,0.9744869498840316,0.9502433438305182,33796
+p0_s065,test,True,bilateral,Multi-Otsu,0.9057684256020313,0.8277666691352539,39715
+p0_s065,test,True,bilateral,Marker-controlled watershed,0.9699206279471634,0.9415979528006824,33960
+p0_s065,test,True,median,Multi-Otsu,0.9045120388480474,0.825670450907479,39809
+p0_s065,test,True,median,Marker-controlled watershed,0.9688202493212273,0.9395260609835508,34180
+p0_s065,test,True,HE,Multi-Otsu,0.9141684340151878,0.8419062980417853,38759
+p0_s065,test,True,HE,Marker-controlled watershed,0.9625975423804826,0.927892097527235,32568
+p0_s065,test,True,CLAHE,Multi-Otsu,0.9057926870541093,0.8278071955263028,39543
+p0_s065,test,True,CLAHE,Marker-controlled watershed,0.9736397183140005,0.9486334727554002,33693
+p0_s065,test,True,butterworth,Multi-Otsu,0.9054738462785138,0.8272747464277782,39717
+p0_s065,test,True,butterworth,Marker-controlled watershed,0.9696508531124703,0.9410895870022156,34012
+p0_s065,test,True,bilateral+HE,Multi-Otsu,0.9246534391902226,0.8598655288337212,37595
+p0_s065,test,True,bilateral+HE,Marker-controlled watershed,0.9678275094689992,0.9376606316751385,33527
+p0_s065,test,True,bilateral+CLAHE,Multi-Otsu,0.8919109902270576,0.8049091565395259,40677
+p0_s065,test,True,bilateral+CLAHE,Marker-controlled watershed,0.9600371073649422,0.9231455412148413,34663
+p0_s065,test,True,median+HE,Multi-Otsu,0.9347621035703793,0.8775148787922775,30345
+p0_s065,test,True,median+HE,Marker-controlled watershed,0.8455543985757953,0.7324332974482819,25216
+p0_s065,test,True,median+CLAHE,Multi-Otsu,0.8976671267201758,0.8143339897405976,40303
+p0_s065,test,True,median+CLAHE,Marker-controlled watershed,0.9728866221127916,0.9472047030621272,33906
+p0_s066,test,True,unenhanced,Multi-Otsu,0.9009403688924854,0.8197374768324575,38766
+p0_s066,test,True,unenhanced,Marker-controlled watershed,0.9680732508056986,0.9381220629870698,33494
+p0_s066,test,True,bilateral,Multi-Otsu,0.9032348332214014,0.8235444200642955,38564
+p0_s066,test,True,bilateral,Marker-controlled watershed,0.9609524952015355,0.924839808347284,33780
+p0_s066,test,True,median,Multi-Otsu,0.8992619412338114,0.8169627043165831,38902
+p0_s066,test,True,median,Marker-controlled watershed,0.9623875224955009,0.9275018789385443,33772
+p0_s066,test,True,HE,Multi-Otsu,0.9151579694710685,0.8435863874345549,37517
+p0_s066,test,True,HE,Marker-controlled watershed,0.9685836076515829,0.9390810683609836,33013
+p0_s066,test,True,CLAHE,Multi-Otsu,0.9172821060120954,0.8472032383555883,37367
+p0_s066,test,True,CLAHE,Marker-controlled watershed,0.9679074953793514,0.9378107980108927,32559
+p0_s066,test,True,butterworth,Multi-Otsu,0.9024383423745875,0.8222210899085374,38616
+p0_s066,test,True,butterworth,Marker-controlled watershed,0.9602312727490601,0.9235046675118128,33853
+p0_s066,test,True,bilateral+HE,Multi-Otsu,0.9200417446997098,0.8519234333218607,37041
+p0_s066,test,True,bilateral+HE,Marker-controlled watershed,0.9583960814737066,0.9201156643397493,32831
+p0_s066,test,True,bilateral+CLAHE,Multi-Otsu,0.9173443275518908,0.8473093993749508,37432
+p0_s066,test,True,bilateral+CLAHE,Marker-controlled watershed,0.9655464600765634,0.9333879413743674,33181
+p0_s066,test,True,median+HE,Multi-Otsu,0.9133525946068434,0.8405234210046139,37700
+p0_s066,test,True,median+HE,Marker-controlled watershed,0.9542216158860088,0.9124510798666473,33062
+p0_s066,test,True,median+CLAHE,Multi-Otsu,0.902618005954461,0.8225194242771622,38635
+p0_s066,test,True,median+CLAHE,Marker-controlled watershed,0.968559531712027,0.9390358062251346,33376
+p0_s067,train,True,unenhanced,Multi-Otsu,0.21827060622502836,0.12250491403892473,9311
+p0_s067,train,True,unenhanced,Marker-controlled watershed,0.03656193490054249,0.018621384371852064,4157
+p0_s067,train,True,bilateral,Multi-Otsu,0.22240204011573733,0.125113802521588,9547
+p0_s067,train,True,bilateral,Marker-controlled watershed,0.012246766624699553,0.006161110151436632,3713
+p0_s067,train,True,median,Multi-Otsu,0.22457492742663382,0.12649079417422368,9758
+p0_s067,train,True,median,Marker-controlled watershed,0.023878560463926318,0.012083549110996029,3943
+p0_s067,train,True,HE,Multi-Otsu,0.16595,0.09048281126468743,8765
+p0_s067,train,True,HE,Marker-controlled watershed,0.040218963610063246,0.02052217205048049,4022
+p0_s067,train,True,CLAHE,Multi-Otsu,0.20962396272022726,0.11708376249199677,8894
+p0_s067,train,True,CLAHE,Marker-controlled watershed,0.035328310618245436,0.01798178841237469,4204
+p0_s067,train,True,butterworth,Multi-Otsu,0.22171355435772477,0.12467820069204152,9394
+p0_s067,train,True,butterworth,Marker-controlled watershed,0.011789280911093943,0.005929593275956363,3712
+p0_s067,train,True,bilateral+HE,Multi-Otsu,0.1802787611714901,0.09906943839791031,9158
+p0_s067,train,True,bilateral+HE,Marker-controlled watershed,0.08846624099986415,0.04628023992949939,5570
+p0_s067,train,True,bilateral+CLAHE,Multi-Otsu,0.17380467955239065,0.09517310531153385,8085
+p0_s067,train,True,bilateral+CLAHE,Marker-controlled watershed,0.02165634059000739,0.010946703059905185,3951
+p0_s067,train,True,median+HE,Multi-Otsu,0.1483490028129039,0.08011715114687688,8226
+p0_s067,train,True,median+HE,Marker-controlled watershed,0.02504899037232683,0.01268334771354616,3976
+p0_s067,train,True,median+CLAHE,Multi-Otsu,0.1998698242627547,0.1110307615286199,8711
+p0_s067,train,True,median+CLAHE,Marker-controlled watershed,0.030895459046541236,0.015690106037529815,4110
+p0_s068,train,True,unenhanced,Multi-Otsu,0.9195751138088012,0.851123595505618,32563
+p0_s068,train,True,unenhanced,Marker-controlled watershed,0.9679954105314396,0.9379758776362779,28799
+p0_s068,train,True,bilateral,Multi-Otsu,0.9195748160261652,0.8511230853060483,32426
+p0_s068,train,True,bilateral,Marker-controlled watershed,0.965335658238884,0.9329940341770872,28626
+p0_s068,train,True,median,Multi-Otsu,0.9187284915107726,0.8496741884879933,32589
+p0_s068,train,True,median,Marker-controlled watershed,0.9664366537465454,0.9350531413964752,28809
+p0_s068,train,True,HE,Multi-Otsu,0.9282614077069065,0.866126697668689,31871
+p0_s068,train,True,HE,Marker-controlled watershed,0.9738345019066196,0.9490033563942736,28183
+p0_s068,train,True,CLAHE,Multi-Otsu,0.9504469292730177,0.9055730060555034,30122
+p0_s068,train,True,CLAHE,Marker-controlled watershed,0.9593806342135963,0.9219323277619241,27850
+p0_s068,train,True,butterworth,Multi-Otsu,0.9192252417036844,0.8505243434373961,32508
+p0_s068,train,True,butterworth,Marker-controlled watershed,0.9667188859878155,0.9355816852531923,28726
+p0_s068,train,True,bilateral+HE,Multi-Otsu,0.9330268658705175,0.8744614423977521,31315
+p0_s068,train,True,bilateral+HE,Marker-controlled watershed,0.9129417921920743,0.839827881924593,32419
+p0_s068,train,True,bilateral+CLAHE,Multi-Otsu,0.948890966261579,0.902752174897319,30111
+p0_s068,train,True,bilateral+CLAHE,Marker-controlled watershed,0.9620369227513974,0.9268508137124996,27989
+p0_s068,train,True,median+HE,Multi-Otsu,0.9328944962515999,0.8742289239204935,31435
+p0_s068,train,True,median+HE,Marker-controlled watershed,0.971029533341542,0.9436903825771821,28127
+p0_s068,train,True,median+CLAHE,Multi-Otsu,0.9504552804016679,0.9055881685207408,30031
+p0_s068,train,True,median+CLAHE,Marker-controlled watershed,0.9647112659943327,0.9318282275339159,28093
+p0_s069,test,True,unenhanced,Multi-Otsu,0.2577267107846702,0.14792553635528843,4880
+p0_s069,test,True,unenhanced,Marker-controlled watershed,0.01828092243186583,0.009224779959377117,1228
+p0_s069,test,True,bilateral,Multi-Otsu,0.25814418013437446,0.1482006588549268,4913
+p0_s069,test,True,bilateral,Marker-controlled watershed,0.018516180616925473,0.009344603491483668,1141
+p0_s069,test,True,median,Multi-Otsu,0.2575696993929701,0.1478220961281709,4889
+p0_s069,test,True,median,Marker-controlled watershed,0.022323863874784945,0.011287927010396775,1209
+p0_s069,test,True,HE,Multi-Otsu,0.24599356075679196,0.14024666914160788,5021
+p0_s069,test,True,HE,Marker-controlled watershed,0.04682575416479064,0.0239741816505302,1809
+p0_s069,test,True,CLAHE,Multi-Otsu,0.2561662247084892,0.14689830437861934,4907
+p0_s069,test,True,CLAHE,Marker-controlled watershed,0.017270868966668056,0.008710654771923919,1349
+p0_s069,test,True,butterworth,Multi-Otsu,0.2584890569330328,0.14842804058285666,4884
+p0_s069,test,True,butterworth,Marker-controlled watershed,0.017937597372520948,0.009049966009517334,1127
+p0_s069,test,True,bilateral+HE,Multi-Otsu,0.22606588079762036,0.12743758539311886,4609
+p0_s069,test,True,bilateral+HE,Marker-controlled watershed,0.041813581117517734,0.021353217811295174,1485
+p0_s069,test,True,bilateral+CLAHE,Multi-Otsu,0.23680070249899382,0.13430172234903506,4709
+p0_s069,test,True,bilateral+CLAHE,Marker-controlled watershed,0.019713111316164753,0.009954674460964968,1220
+p0_s069,test,True,median+HE,Multi-Otsu,0.24379134584101508,0.13881684574533779,5041
+p0_s069,test,True,median+HE,Marker-controlled watershed,0.06882853668423186,0.035640821124218125,2048
+p0_s069,test,True,median+CLAHE,Multi-Otsu,0.2560546094913039,0.14682490110347698,4919
+p0_s069,test,True,median+CLAHE,Marker-controlled watershed,0.019543973941368076,0.009868421052631578,1324
+p0_s070,test,True,unenhanced,Multi-Otsu,0.9054249638169387,0.82719314244027,21848
+p0_s070,test,True,unenhanced,Marker-controlled watershed,0.9680281803759176,0.9380374172703111,18963
+p0_s070,test,True,bilateral,Multi-Otsu,0.9133687684207875,0.8405508160237388,21471
+p0_s070,test,True,bilateral,Marker-controlled watershed,0.9648352240575571,0.9320595585172845,18885
+p0_s070,test,True,median,Multi-Otsu,0.9043096787058501,0.8253332726693662,21893
+p0_s070,test,True,median,Marker-controlled watershed,0.9655209481067426,0.933340260819868,18985
+p0_s070,test,True,HE,Multi-Otsu,0.9102123711857182,0.8352199521443033,21657
+p0_s070,test,True,HE,Marker-controlled watershed,0.9632710004560943,0.9291444542207961,19047
+p0_s070,test,True,CLAHE,Multi-Otsu,0.9400500886987373,0.8868816145705144,20106
+p0_s070,test,True,CLAHE,Marker-controlled watershed,0.9656826668847276,0.9336425446687397,18461
+p0_s070,test,True,butterworth,Multi-Otsu,0.9073031599489605,0.830333837065531,21743
+p0_s070,test,True,butterworth,Marker-controlled watershed,0.9640782964078296,0.9306478405315615,18966
+p0_s070,test,True,bilateral+HE,Multi-Otsu,0.9223567721583392,0.8559017941454202,21082
+p0_s070,test,True,bilateral+HE,Marker-controlled watershed,0.9147747294236094,0.8429353372297986,21504
+p0_s070,test,True,bilateral+CLAHE,Multi-Otsu,0.9343875567077122,0.8768549603464214,20349
+p0_s070,test,True,bilateral+CLAHE,Marker-controlled watershed,0.9612742549057172,0.9254360541708384,18313
+p0_s070,test,True,median+HE,Multi-Otsu,0.9691207404291123,0.9400914136467515,17429
+p0_s070,test,True,median+HE,Marker-controlled watershed,0.8217901333761851,0.6974904528096018,12889
+p0_s070,test,True,median+CLAHE,Multi-Otsu,0.9399280387964749,0.8866643710954794,20128
+p0_s070,test,True,median+CLAHE,Marker-controlled watershed,0.965308460153821,0.9329432231535664,18440
+p0_s071,test,True,unenhanced,Multi-Otsu,0.8819101811502863,0.7887650583005862,15322
+p0_s071,test,True,unenhanced,Marker-controlled watershed,0.9503551890258839,0.9054064566316609,12049
+p0_s071,test,True,bilateral,Multi-Otsu,0.8675611569370199,0.7660997874202826,15802
+p0_s071,test,True,bilateral,Marker-controlled watershed,0.9491305054444986,0.9031858954531395,12167
+p0_s071,test,True,median,Multi-Otsu,0.8428429116141665,0.7283738051416019,16666
+p0_s071,test,True,median,Marker-controlled watershed,0.9454851779052509,0.8966068167985393,12484
+p0_s071,test,True,HE,Multi-Otsu,0.8850018070112035,0.7937248800726047,15225
+p0_s071,test,True,HE,Marker-controlled watershed,0.9216122361387491,0.854620450104928,13184
+p0_s071,test,True,CLAHE,Multi-Otsu,0.8446234338427647,0.7310373592325567,16607
+p0_s071,test,True,CLAHE,Marker-controlled watershed,0.9431983217685977,0.8925026721636891,12343
+p0_s071,test,True,butterworth,Multi-Otsu,0.8689728579031399,0.7683041596085074,15740
+p0_s071,test,True,butterworth,Marker-controlled watershed,0.9487492870528803,0.9024957370950241,12101
+p0_s071,test,True,bilateral+HE,Multi-Otsu,0.8687147868608484,0.7679007705318549,15776
+p0_s071,test,True,bilateral+HE,Marker-controlled watershed,0.9021451660299735,0.8217344753747323,14779
+p0_s071,test,True,bilateral+CLAHE,Multi-Otsu,0.8725629713960439,0.7739349952666457,15663
+p0_s071,test,True,bilateral+CLAHE,Marker-controlled watershed,0.9418742586002372,0.8901345291479821,12845
+p0_s071,test,True,median+HE,Multi-Otsu,0.8820331905396163,0.788961875321999,15334
+p0_s071,test,True,median+HE,Marker-controlled watershed,0.8800229004902136,0.7857507987220447,15502
+p0_s071,test,True,median+CLAHE,Multi-Otsu,0.8439735828288387,0.7300642704118067,16627
+p0_s071,test,True,median+CLAHE,Marker-controlled watershed,0.9460071128354348,0.8975460122699387,12299
+p0_s072,test,True,unenhanced,Multi-Otsu,0.5019487292089806,0.3350677903994137,13576
+p0_s072,test,True,unenhanced,Marker-controlled watershed,0.5696748954539322,0.39828350466849005,10185
+p0_s072,test,True,bilateral,Multi-Otsu,0.5036971636684693,0.33662782121256823,13481
+p0_s072,test,True,bilateral,Marker-controlled watershed,0.5786725298886904,0.4071352605626994,9913
+p0_s072,test,True,median,Multi-Otsu,0.5119107957425241,0.34400544959128065,13116
+p0_s072,test,True,median,Marker-controlled watershed,0.5673779812449236,0.3960416451912174,8902
+p0_s072,test,True,HE,Multi-Otsu,0.5086621213814686,0.34107771865397585,13253
+p0_s072,test,True,HE,Marker-controlled watershed,0.5637209302325581,0.39248704663212436,10409
+p0_s072,test,True,CLAHE,Multi-Otsu,0.4967241755841887,0.33042783467712644,13675
+p0_s072,test,True,CLAHE,Marker-controlled watershed,0.5476927043052333,0.3771190201473329,10875
+p0_s072,test,True,butterworth,Multi-Otsu,0.5046739310802588,0.3375009247614116,13438
+p0_s072,test,True,butterworth,Marker-controlled watershed,0.5707149125767906,0.39930096353674666,10172
+p0_s072,test,True,bilateral+HE,Multi-Otsu,0.5089485458612976,0.3413353338334584,13239
+p0_s072,test,True,bilateral+HE,Marker-controlled watershed,0.5474331071565741,0.376872906751278,10981
+p0_s072,test,True,bilateral+CLAHE,Multi-Otsu,0.500992720052945,0.33421633554083885,13491
+p0_s072,test,True,bilateral+CLAHE,Marker-controlled watershed,0.5563306133192946,0.38535873826237577,10555
+p0_s072,test,True,median+HE,Multi-Otsu,0.511186059584036,0.34335120440987693,13149
+p0_s072,test,True,median+HE,Marker-controlled watershed,0.5624500665778961,0.39125602074842536,10379
+p0_s072,test,True,median+CLAHE,Multi-Otsu,0.4963479777608198,0.33009497571231783,13705
+p0_s072,test,True,median+CLAHE,Marker-controlled watershed,0.5485156149595167,0.37789976978926865,10921
+p0_s073,train,True,unenhanced,Multi-Otsu,0.09504761904761905,0.04989501049895011,9730
+p0_s073,train,True,unenhanced,Marker-controlled watershed,0.0,0.0,6966
+p0_s073,train,True,bilateral,Multi-Otsu,0.09581413210445469,0.05031763638197036,9646
+p0_s073,train,True,bilateral,Marker-controlled watershed,0.0,0.0,6909
+p0_s073,train,True,median,Multi-Otsu,0.09509290138161029,0.04991996798719488,9725
+p0_s073,train,True,median,Marker-controlled watershed,0.0,0.0,6934
+p0_s073,train,True,HE,Multi-Otsu,0.09522900763358778,0.04999499048191564,9710
+p0_s073,train,True,HE,Marker-controlled watershed,0.0,0.0,7888
+p0_s073,train,True,CLAHE,Multi-Otsu,0.09446284902981543,0.04957281939201272,9795
+p0_s073,train,True,CLAHE,Marker-controlled watershed,0.03098427489807804,0.015735920492191198,7815
+p0_s073,train,True,butterworth,Multi-Otsu,0.09559386973180077,0.050196157328236596,9670
+p0_s073,train,True,butterworth,Marker-controlled watershed,0.0,0.0,6922
+p0_s073,train,True,bilateral+HE,Multi-Otsu,0.09559386973180077,0.050196157328236596,9670
+p0_s073,train,True,bilateral+HE,Marker-controlled watershed,0.0,0.0,7614
+p0_s073,train,True,bilateral+CLAHE,Multi-Otsu,0.09452547831028604,0.049607316830698876,9788
+p0_s073,train,True,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,6885
+p0_s073,train,True,median+HE,Multi-Otsu,0.0957589714066398,0.05028721152877154,9652
+p0_s073,train,True,median+HE,Marker-controlled watershed,0.0,0.0,7471
+p0_s073,train,True,median+CLAHE,Multi-Otsu,0.09425765017000377,0.04945980771136882,9818
+p0_s073,train,True,median+CLAHE,Marker-controlled watershed,0.0,0.0,6936
+p0_s074,train,False,unenhanced,Multi-Otsu,0.0,0.0,11400
+p0_s074,train,False,unenhanced,Marker-controlled watershed,0.0,0.0,10178
+p0_s074,train,False,bilateral,Multi-Otsu,0.0,0.0,11385
+p0_s074,train,False,bilateral,Marker-controlled watershed,0.0,0.0,10142
+p0_s074,train,False,median,Multi-Otsu,0.0,0.0,11404
+p0_s074,train,False,median,Marker-controlled watershed,0.0,0.0,10142
+p0_s074,train,False,HE,Multi-Otsu,0.0,0.0,11552
+p0_s074,train,False,HE,Marker-controlled watershed,0.0,0.0,10518
+p0_s074,train,False,CLAHE,Multi-Otsu,0.0,0.0,11695
+p0_s074,train,False,CLAHE,Marker-controlled watershed,0.0,0.0,10213
+p0_s074,train,False,butterworth,Multi-Otsu,0.0,0.0,11378
+p0_s074,train,False,butterworth,Marker-controlled watershed,0.0,0.0,10152
+p0_s074,train,False,bilateral+HE,Multi-Otsu,0.0,0.0,11462
+p0_s074,train,False,bilateral+HE,Marker-controlled watershed,0.0,0.0,10714
+p0_s074,train,False,bilateral+CLAHE,Multi-Otsu,0.0,0.0,11717
+p0_s074,train,False,bilateral+CLAHE,Marker-controlled watershed,0.0,0.0,10198
+p0_s074,train,False,median+HE,Multi-Otsu,0.0,0.0,11549
+p0_s074,train,False,median+HE,Marker-controlled watershed,0.0,0.0,10493
+p0_s074,train,False,median+CLAHE,Multi-Otsu,0.0,0.0,11697
+p0_s074,train,False,median+CLAHE,Marker-controlled watershed,0.0,0.0,10185
+p10_s402,extra,True,unenhanced,Multi-Otsu,0.8972081496589688,0.8135788720070002,24816
+p10_s402,extra,True,unenhanced,Marker-controlled watershed,0.9596799460149905,0.922485289348098,20712
+p10_s402,extra,True,bilateral,Multi-Otsu,0.9036744999889256,0.824275728312255,24368
+p10_s402,extra,True,bilateral,Marker-controlled watershed,0.959280649170261,0.9217476819331273,20256
+p10_s402,extra,True,median,Multi-Otsu,0.8980632680428235,0.8149862346885848,24708
+p10_s402,extra,True,median,Marker-controlled watershed,0.9559103277227962,0.9155442804428044,20748
+p10_s402,extra,True,HE,Multi-Otsu,0.9027986227597775,0.8228194399742517,24527
+p10_s402,extra,True,HE,Marker-controlled watershed,0.9390746039500314,0.8851466912248388,22206
+p10_s402,extra,True,CLAHE,Multi-Otsu,0.8951540302571196,0.8102070829524226,24762
+p10_s402,extra,True,CLAHE,Marker-controlled watershed,0.9030129755883,0.8231756214915797,24689
+p10_s402,extra,True,butterworth,Multi-Otsu,0.9004623996106108,0.8189464364763169,24418
+p10_s402,extra,True,butterworth,Marker-controlled watershed,0.9600802309084683,0.9232252904925436,20101
+p10_s402,extra,True,bilateral+HE,Multi-Otsu,0.9041879016175493,0.8251304242326202,24349
+p10_s402,extra,True,bilateral+HE,Marker-controlled watershed,0.9352124429197284,0.8783089515848137,22360
+p10_s402,extra,True,bilateral+CLAHE,Multi-Otsu,0.8927679695958636,0.8063061265216523,24476
+p10_s402,extra,True,bilateral+CLAHE,Marker-controlled watershed,0.9001028063958703,0.8183517619918861,24936
+p10_s402,extra,True,median+HE,Multi-Otsu,0.9065272990103413,0.8290351448096323,24184
+p10_s402,extra,True,median+HE,Marker-controlled watershed,0.937431801824809,0.8822321272504807,22292
+p10_s402,extra,True,median+CLAHE,Multi-Otsu,0.8899124626165164,0.8016597183984897,25028
+p10_s402,extra,True,median+CLAHE,Marker-controlled watershed,0.907787610619469,0.8311456814130611,24419
+p10_s403,extra,True,unenhanced,Multi-Otsu,0.9017011173792773,0.8209979374900841,24821
+p10_s403,extra,True,unenhanced,Marker-controlled watershed,0.9468458081366621,0.8990571517940926,21409
+p10_s403,extra,True,bilateral,Multi-Otsu,0.907350352112676,0.8304128902316213,24350
+p10_s403,extra,True,bilateral,Marker-controlled watershed,0.9516152189519024,0.9076965215009586,20700
+p10_s403,extra,True,median,Multi-Otsu,0.9071679859278804,0.8301074403444529,24390
+p10_s403,extra,True,median,Marker-controlled watershed,0.9540326250988095,0.9121055283286768,20657
+p10_s403,extra,True,HE,Multi-Otsu,0.9078266210406247,0.831211086563567,24498
+p10_s403,extra,True,HE,Marker-controlled watershed,0.9376963470843175,0.8827008591287829,22519
+p10_s403,extra,True,CLAHE,Multi-Otsu,0.9006026727225085,0.8191785175180742,24706
+p10_s403,extra,True,CLAHE,Marker-controlled watershed,0.9064028651292803,0.8288270298334598,24702
+p10_s403,extra,True,butterworth,Multi-Otsu,0.903675371493889,0.8242771784897943,24402
+p10_s403,extra,True,butterworth,Marker-controlled watershed,0.9515382586384673,0.9075564907144817,20613
+p10_s403,extra,True,bilateral+HE,Multi-Otsu,0.9085547021150164,0.8324326504274883,24347
+p10_s403,extra,True,bilateral+HE,Marker-controlled watershed,0.9368180780643689,0.8811456052213491,22720
+p10_s403,extra,True,bilateral+CLAHE,Multi-Otsu,0.9045033956790259,0.8256560468662226,24409
+p10_s403,extra,True,bilateral+CLAHE,Marker-controlled watershed,0.9074404632330533,0.8305638573421,24848
+p10_s403,extra,True,median+HE,Multi-Otsu,0.9108390062770754,0.8362758228824222,24154
+p10_s403,extra,True,median+HE,Marker-controlled watershed,0.9407803708145005,0.8881825306975529,22274
+p10_s403,extra,True,median+CLAHE,Multi-Otsu,0.902800297997283,0.8228222231097975,24548
+p10_s403,extra,True,median+CLAHE,Marker-controlled watershed,0.9106401669045789,0.8359406499475849,24445
+p10_s404,extra,True,unenhanced,Multi-Otsu,0.9063407707037889,0.8287231949636041,25034
+p10_s404,extra,True,unenhanced,Marker-controlled watershed,0.9510131994794572,0.906601683650864,21589
+p10_s404,extra,True,bilateral,Multi-Otsu,0.9103379419616695,0.8354314397259183,24630
+p10_s404,extra,True,bilateral,Marker-controlled watershed,0.9500862211513477,0.904918327858525,20890
+p10_s404,extra,True,median,Multi-Otsu,0.9084375947010693,0.8322360593321171,24755
+p10_s404,extra,True,median,Marker-controlled watershed,0.9568258619467354,0.9172254440014498,20874
+p10_s404,extra,True,HE,Multi-Otsu,0.9115920365676653,0.8375462760240436,24718
+p10_s404,extra,True,HE,Marker-controlled watershed,0.9444457108988533,0.8947391154111956,22424
+p10_s404,extra,True,CLAHE,Multi-Otsu,0.9103664647697067,0.8354794849236183,24455
+p10_s404,extra,True,CLAHE,Marker-controlled watershed,0.9163186254355024,0.845560924957067,24768
+p10_s404,extra,True,butterworth,Multi-Otsu,0.9058204723045954,0.8278536102868447,24756
+p10_s404,extra,True,butterworth,Marker-controlled watershed,0.9498971460998274,0.9045753399981987,20850
+p10_s404,extra,True,bilateral+HE,Multi-Otsu,0.9125562977306847,0.8391756702681072,24518
+p10_s404,extra,True,bilateral+HE,Marker-controlled watershed,0.9376014226964544,0.8825326414462672,23542
+p10_s404,extra,True,bilateral+CLAHE,Multi-Otsu,0.9057903515802699,0.827803294266709,24720
+p10_s404,extra,True,bilateral+CLAHE,Marker-controlled watershed,0.9130584636594719,0.8400253676324865,24979
+p10_s404,extra,True,median+HE,Multi-Otsu,0.9136282258416663,0.8409903935045621,24359
+p10_s404,extra,True,median+HE,Marker-controlled watershed,0.9384476940382452,0.8840333997372102,23007
+p10_s404,extra,True,median+CLAHE,Multi-Otsu,0.9032244149681872,0.82352709824589,24922
+p10_s404,extra,True,median+CLAHE,Marker-controlled watershed,0.9460943124550036,0.8977030142600974,23005
+p10_s405,extra,True,unenhanced,Multi-Otsu,0.9118596550845298,0.8379982043174454,25198
+p10_s405,extra,True,unenhanced,Marker-controlled watershed,0.9586631088598435,0.9206080347448425,22336
+p10_s405,extra,True,bilateral,Multi-Otsu,0.915203426124197,0.8436636399526254,24814
+p10_s405,extra,True,bilateral,Marker-controlled watershed,0.9537839266426126,0.9116509972761621,21627
+p10_s405,extra,True,median,Multi-Otsu,0.9127911937878659,0.8395730319441174,24990
+p10_s405,extra,True,median,Marker-controlled watershed,0.9526916802610114,0.9096573208722741,21637
+p10_s405,extra,True,HE,Multi-Otsu,0.9172861659403572,0.8472101649435719,24926
+p10_s405,extra,True,HE,Marker-controlled watershed,0.9537712895377128,0.9116279069767442,22913
+p10_s405,extra,True,CLAHE,Multi-Otsu,0.9163368891947694,0.8455920295320128,24610
+p10_s405,extra,True,CLAHE,Marker-controlled watershed,0.9555887001625075,0.9149543865632194,23035
+p10_s405,extra,True,butterworth,Multi-Otsu,0.910856850104598,0.8363059072556936,24960
+p10_s405,extra,True,butterworth,Marker-controlled watershed,0.9589984061352244,0.9212266453645764,21405
+p10_s405,extra,True,bilateral+HE,Multi-Otsu,0.9180864583108966,0.8485765478797531,24541
+p10_s405,extra,True,bilateral+HE,Marker-controlled watershed,0.9516389632810253,0.9077397289194781,23295
+p10_s405,extra,True,bilateral+CLAHE,Multi-Otsu,0.9073303321158583,0.8303793532338308,25206
+p10_s405,extra,True,bilateral+CLAHE,Marker-controlled watershed,0.9256244376847608,0.8615464369741197,24796
+p10_s405,extra,True,median+HE,Multi-Otsu,0.9182538998534862,0.8488626857347727,24526
+p10_s405,extra,True,median+HE,Marker-controlled watershed,0.9560466626363046,0.9157944406314344,22775
+p10_s405,extra,True,median+CLAHE,Multi-Otsu,0.9100398355452357,0.8349294453347926,25057
+p10_s405,extra,True,median+CLAHE,Marker-controlled watershed,0.9297238999137187,0.8686766899109194,24474
+p10_s406,extra,True,unenhanced,Multi-Otsu,0.9168783575563236,0.8465146679995387,25495
+p10_s406,extra,True,unenhanced,Marker-controlled watershed,0.9541116660720657,0.9122500319788514,22317
+p10_s406,extra,True,bilateral,Multi-Otsu,0.9188475088072471,0.849877807517747,25157
+p10_s406,extra,True,bilateral,Marker-controlled watershed,0.9541657258974938,0.9123488773747841,21759
+p10_s406,extra,True,median,Multi-Otsu,0.9174419579247339,0.8474759987612264,25193
+p10_s406,extra,True,median,Marker-controlled watershed,0.9524730215827338,0.9092587028372752,21949
+p10_s406,extra,True,HE,Multi-Otsu,0.9219248196006041,0.8551581896719461,25141
+p10_s406,extra,True,HE,Marker-controlled watershed,0.9532460710064352,0.9106687298732801,23155
+p10_s406,extra,True,CLAHE,Multi-Otsu,0.9201252442894068,0.852066630341714,25056
+p10_s406,extra,True,CLAHE,Marker-controlled watershed,0.9408311512796689,0.8882730571394394,24825
+p10_s406,extra,True,butterworth,Multi-Otsu,0.9155652374269496,0.8442787607200803,25210
+p10_s406,extra,True,butterworth,Marker-controlled watershed,0.9544908823196285,0.9129436235212549,21614
+p10_s406,extra,True,bilateral+HE,Multi-Otsu,0.9223723089911355,0.8559285518430021,24849
+p10_s406,extra,True,bilateral+HE,Marker-controlled watershed,0.9561718513390732,0.9160242062505181,23695
+p10_s406,extra,True,bilateral+CLAHE,Multi-Otsu,0.9072573160923096,0.8302570490318197,25958
+p10_s406,extra,True,bilateral+CLAHE,Marker-controlled watershed,0.9312259896442292,0.8713029888650127,25365
+p10_s406,extra,True,median+HE,Multi-Otsu,0.922417976579808,0.8560072055137845,24864
+p10_s406,extra,True,median+HE,Marker-controlled watershed,0.9568387730597097,0.9172491733288686,23274
+p10_s406,extra,True,median+CLAHE,Multi-Otsu,0.9157429331768748,0.8445810142238713,25192
+p10_s406,extra,True,median+CLAHE,Marker-controlled watershed,0.9332857502729028,0.8749163616326209,25105
+p10_s407,extra,True,unenhanced,Multi-Otsu,0.9258317266275587,0.8619056711857934,25700
+p10_s407,extra,True,unenhanced,Marker-controlled watershed,0.969205261412623,0.9402504932658489,22181
+p10_s407,extra,True,bilateral,Multi-Otsu,0.9287174932352881,0.8669211784667592,25359
+p10_s407,extra,True,bilateral,Marker-controlled watershed,0.9603641023375017,0.9237504250255015,22208
+p10_s407,extra,True,median,Multi-Otsu,0.926302780638517,0.8627225291589933,25496
+p10_s407,extra,True,median,Marker-controlled watershed,0.9593158162250558,0.9218126221014185,22197
+p10_s407,extra,True,HE,Multi-Otsu,0.9302786377708978,0.8696457513313267,25396
+p10_s407,extra,True,HE,Marker-controlled watershed,0.9707347853521617,0.9431337730424488,22905
+p10_s407,extra,True,CLAHE,Multi-Otsu,0.9240394311703813,0.8588041773459317,25537
+p10_s407,extra,True,CLAHE,Marker-controlled watershed,0.9406356927897102,0.8879246604662023,25460
+p10_s407,extra,True,butterworth,Multi-Otsu,0.9246463603510583,0.859853285708799,25371
+p10_s407,extra,True,butterworth,Marker-controlled watershed,0.9594907407407407,0.9221357063403782,21874
+p10_s407,extra,True,bilateral+HE,Multi-Otsu,0.9393627090125145,0.8856587610057904,24491
+p10_s407,extra,True,bilateral+HE,Marker-controlled watershed,0.9665376929291212,0.9352423269974491,23984
+p10_s407,extra,True,bilateral+CLAHE,Multi-Otsu,0.9144243404427372,0.8423404968527692,26411
+p10_s407,extra,True,bilateral+CLAHE,Marker-controlled watershed,0.945264986967854,0.8962108731466227,25288
+p10_s407,extra,True,median+HE,Multi-Otsu,0.9387148123324397,0.88450759818433,24690
+p10_s407,extra,True,median+HE,Marker-controlled watershed,0.9641604063973136,0.9308008810938864,23403
+p10_s407,extra,True,median+CLAHE,Multi-Otsu,0.9225940134993743,0.8563104577652525,25689
+p10_s407,extra,True,median+CLAHE,Marker-controlled watershed,0.9456871663862754,0.8969701745400103,25093
+p10_s408,extra,True,unenhanced,Multi-Otsu,0.9370928296923487,0.881631863882444,25350
+p10_s408,extra,True,unenhanced,Marker-controlled watershed,0.9608462878152616,0.924643078833023,23200
+p10_s408,extra,True,bilateral,Multi-Otsu,0.9410985005384807,0.888749804412455,24975
+p10_s408,extra,True,bilateral,Marker-controlled watershed,0.9617507973166172,0.926319803406491,22156
+p10_s408,extra,True,median,Multi-Otsu,0.9368709219274232,0.8812391093901258,25274
+p10_s408,extra,True,median,Marker-controlled watershed,0.9562381199239676,0.9161458548901121,22987
+p10_s408,extra,True,HE,Multi-Otsu,0.9428346717443497,0.8918516778260699,25007
+p10_s408,extra,True,HE,Marker-controlled watershed,0.9725171362466755,0.9465044825118902,22938
+p10_s408,extra,True,CLAHE,Multi-Otsu,0.9372552252957909,0.8819193917529772,25205
+p10_s408,extra,True,CLAHE,Marker-controlled watershed,0.9469570761605067,0.8992578125,25312
+p10_s408,extra,True,butterworth,Multi-Otsu,0.9356717897868121,0.8791195993944334,25099
+p10_s408,extra,True,butterworth,Marker-controlled watershed,0.960311695172687,0.9236534552845529,22120
+p10_s408,extra,True,bilateral+HE,Multi-Otsu,0.9431884541586719,0.8924850015787812,24639
+p10_s408,extra,True,bilateral+HE,Marker-controlled watershed,0.9444101551248817,0.8946752943010836,25297
+p10_s408,extra,True,bilateral+CLAHE,Multi-Otsu,0.9161116906041884,0.8452085723803531,26543
+p10_s408,extra,True,bilateral+CLAHE,Marker-controlled watershed,0.9407197008398553,0.8880743855858636,25628
+p10_s408,extra,True,median+HE,Multi-Otsu,0.9423744311215477,0.8910284119935552,24812
+p10_s408,extra,True,median+HE,Marker-controlled watershed,0.9693916592271394,0.9406014107164955,23737
+p10_s408,extra,True,median+CLAHE,Multi-Otsu,0.9393223010244287,0.8855869242199108,24913
+p10_s408,extra,True,median+CLAHE,Marker-controlled watershed,0.9387538737563204,0.8845769615000384,25739
+p10_s409,extra,True,unenhanced,Multi-Otsu,0.9437811047166527,0.8935468859070813,25316
+p10_s409,extra,True,unenhanced,Marker-controlled watershed,0.9689658112371046,0.9397998842305466,23405
+p10_s409,extra,True,bilateral,Multi-Otsu,0.948149986556638,0.9014117739588658,24840
+p10_s409,extra,True,bilateral,Marker-controlled watershed,0.9630869565217391,0.9288020462073882,22489
+p10_s409,extra,True,median,Multi-Otsu,0.9435916404660625,0.8932072829131653,25152
+p10_s409,extra,True,median,Marker-controlled watershed,0.9631934988869437,0.9290002501459185,22758
+p10_s409,extra,True,HE,Multi-Otsu,0.9491016115421821,0.9031335683509597,25076
+p10_s409,extra,True,HE,Marker-controlled watershed,0.9625787953534459,0.9278572589822793,23922
+p10_s409,extra,True,CLAHE,Multi-Otsu,0.9444249829998558,0.8947019091867411,25018
+p10_s409,extra,True,CLAHE,Marker-controlled watershed,0.9434772916117787,0.8930023785774572,25832
+p10_s409,extra,True,butterworth,Multi-Otsu,0.9420588477705432,0.8904643191025241,25021
+p10_s409,extra,True,butterworth,Marker-controlled watershed,0.9646817874806632,0.9317732227787365,22386
+p10_s409,extra,True,bilateral+HE,Multi-Otsu,0.9500301023479831,0.9048165137614679,24658
+p10_s409,extra,True,bilateral+HE,Marker-controlled watershed,0.979702875603069,0.9602133066699996,23540
+p10_s409,extra,True,bilateral+CLAHE,Multi-Otsu,0.9201775625504439,0.8521563644517528,26049
+p10_s409,extra,True,bilateral+CLAHE,Marker-controlled watershed,0.9436748270896295,0.8933563748079877,25792
+p10_s409,extra,True,median+HE,Multi-Otsu,0.9478368355995056,0.9008458646616542,25029
+p10_s409,extra,True,median+HE,Marker-controlled watershed,0.9789121303226082,0.9586952890076846,23388
+p10_s409,extra,True,median+CLAHE,Multi-Otsu,0.94588507552121,0.8973263289948251,24886
+p10_s409,extra,True,median+CLAHE,Marker-controlled watershed,0.9399114740182307,0.8866348903717827,25966
+p10_s410,extra,True,unenhanced,Multi-Otsu,0.9512704062845219,0.9070692883895131,25141
+p10_s410,extra,True,unenhanced,Marker-controlled watershed,0.9659175157279333,0.934081691179483,23468
+p10_s410,extra,True,bilateral,Multi-Otsu,0.9532837389494508,0.9107374886797653,24786
+p10_s410,extra,True,bilateral,Marker-controlled watershed,0.967658862158508,0.9373440878097455,22856
+p10_s410,extra,True,median,Multi-Otsu,0.9504848994320628,0.9056419473314058,25032
+p10_s410,extra,True,median,Marker-controlled watershed,0.971553423014309,0.9446804965425311,22943
+p10_s410,extra,True,HE,Multi-Otsu,0.9535341118623233,0.9111946434864325,25069
+p10_s410,extra,True,HE,Marker-controlled watershed,0.9719551618455855,0.9454404377833135,23897
+p10_s410,extra,True,CLAHE,Multi-Otsu,0.9504011819991381,0.9054899507312114,24990
+p10_s410,extra,True,CLAHE,Marker-controlled watershed,0.9555292870827049,0.9148454573837028,25325
+p10_s410,extra,True,butterworth,Multi-Otsu,0.9482630885742509,0.9016162485813799,24851
+p10_s410,extra,True,butterworth,Marker-controlled watershed,0.9683892545042615,0.938715749843129,22604
+p10_s410,extra,True,bilateral+HE,Multi-Otsu,0.9538550556921742,0.9117809734513275,24650
+p10_s410,extra,True,bilateral+HE,Marker-controlled watershed,0.9709647205744615,0.9435679611650486,24304
+p10_s410,extra,True,bilateral+CLAHE,Multi-Otsu,0.9158159552570846,0.8447052506424271,24356
+p10_s410,extra,True,bilateral+CLAHE,Marker-controlled watershed,0.9477444747199516,0.9006790194498792,25804
+p10_s410,extra,True,median+HE,Multi-Otsu,0.9537485321082017,0.9115863264020164,24798
+p10_s410,extra,True,median+HE,Marker-controlled watershed,0.9786874511543417,0.9582643944407677,23602
+p10_s410,extra,True,median+CLAHE,Multi-Otsu,0.9507037912257269,0.9060394798684004,24924
+p10_s410,extra,True,median+CLAHE,Marker-controlled watershed,0.9502036845625342,0.9051314722576161,25600
+p10_s411,extra,True,unenhanced,Multi-Otsu,0.9537647011275916,0.9116158689689806,25219
+p10_s411,extra,True,unenhanced,Marker-controlled watershed,0.9614754442717305,0.9258090614886731,23339
+p10_s411,extra,True,bilateral,Multi-Otsu,0.9550683035078076,0.9140007013989011,24852
+p10_s411,extra,True,bilateral,Marker-controlled watershed,0.962700122502429,0.9280827496334908,23079
+p10_s411,extra,True,median,Multi-Otsu,0.9488968660509015,0.9027628549501151,25319
+p10_s411,extra,True,median,Marker-controlled watershed,0.9550792408116628,0.914020735460878,22994
+p10_s411,extra,True,HE,Multi-Otsu,0.9567652011605023,0.9171139634383508,25022
+p10_s411,extra,True,HE,Marker-controlled watershed,0.969507912242284,0.9408203359929433,24139
+p10_s411,extra,True,CLAHE,Multi-Otsu,0.9522787986723873,0.9089047711029554,25145
+p10_s411,extra,True,CLAHE,Marker-controlled watershed,0.9555226390167741,0.9148332694518972,25691
+p10_s411,extra,True,butterworth,Multi-Otsu,0.9467843836060262,0.8989463969853111,25117
+p10_s411,extra,True,butterworth,Marker-controlled watershed,0.9581245904411609,0.9196153221879565,23040
+p10_s411,extra,True,bilateral+HE,Multi-Otsu,0.9556577736890525,0.9150810429880197,24648
+p10_s411,extra,True,bilateral+HE,Marker-controlled watershed,0.9604590548158325,0.9239261418853255,25226
+p10_s411,extra,True,bilateral+CLAHE,Multi-Otsu,0.908618791416523,0.8325402565761925,23872
+p10_s411,extra,True,bilateral+CLAHE,Marker-controlled watershed,0.9539217448618851,0.9119028525604308,25800
+p10_s411,extra,True,median+HE,Multi-Otsu,0.956423987246045,0.9164871322809354,24659
+p10_s411,extra,True,median+HE,Marker-controlled watershed,0.9719328044410381,0.9453981302385558,24010
+p10_s411,extra,True,median+CLAHE,Multi-Otsu,0.9534242129178838,0.9109939525507831,25029
+p10_s411,extra,True,median+CLAHE,Marker-controlled watershed,0.953047989623865,0.9103072348860257,25848

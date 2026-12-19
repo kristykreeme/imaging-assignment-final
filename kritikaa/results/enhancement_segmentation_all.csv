@@ -1,0 +1,1501 @@
+id,set,has_target,path,strategy,Dice,IoU,pred_pixels
+p22_s103,train,False,unenhanced,Niblack,0.0,0.0,650
+p22_s103,train,False,unenhanced,Seeded region growing,0.0,0.0,115
+p22_s103,train,False,unenhanced,Geodesic active contour,0.0,0.0,517
+p22_s103,train,False,bilateral,Niblack,0.0,0.0,630
+p22_s103,train,False,bilateral,Seeded region growing,0.0,0.0,119
+p22_s103,train,False,bilateral,Geodesic active contour,0.0,0.0,550
+p22_s103,train,False,Gaussian,Niblack,0.0,0.0,623
+p22_s103,train,False,Gaussian,Seeded region growing,0.0,0.0,130
+p22_s103,train,False,Gaussian,Geodesic active contour,0.0,0.0,519
+p22_s103,train,False,HE,Niblack,0.0,0.0,611
+p22_s103,train,False,HE,Seeded region growing,0.0,0.0,74
+p22_s103,train,False,HE,Geodesic active contour,0.0,0.0,65
+p22_s103,train,False,CLAHE,Niblack,0.0,0.0,683
+p22_s103,train,False,CLAHE,Seeded region growing,0.0,0.0,110
+p22_s103,train,False,CLAHE,Geodesic active contour,0.0,0.0,603
+p22_s103,train,False,butterworth,Niblack,0.0,0.0,680
+p22_s103,train,False,butterworth,Seeded region growing,0.0,0.0,173
+p22_s103,train,False,butterworth,Geodesic active contour,0.0,0.0,135
+p22_s103,train,False,bilateral+HE,Niblack,0.0,0.0,451
+p22_s103,train,False,bilateral+HE,Seeded region growing,,,0
+p22_s103,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,62
+p22_s103,train,False,bilateral+CLAHE,Niblack,0.0,0.0,701
+p22_s103,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,309
+p22_s103,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,641
+p22_s103,train,False,Gaussian+HE,Niblack,0.0,0.0,431
+p22_s103,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,92
+p22_s103,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,75
+p22_s103,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,687
+p22_s103,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,127
+p22_s103,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,632
+p22_s104,train,False,unenhanced,Niblack,0.0,0.0,693
+p22_s104,train,False,unenhanced,Seeded region growing,0.0,0.0,559
+p22_s104,train,False,unenhanced,Geodesic active contour,0.0,0.0,673
+p22_s104,train,False,bilateral,Niblack,0.0,0.0,734
+p22_s104,train,False,bilateral,Seeded region growing,0.0,0.0,600
+p22_s104,train,False,bilateral,Geodesic active contour,0.0,0.0,685
+p22_s104,train,False,Gaussian,Niblack,0.0,0.0,727
+p22_s104,train,False,Gaussian,Seeded region growing,0.0,0.0,583
+p22_s104,train,False,Gaussian,Geodesic active contour,0.0,0.0,673
+p22_s104,train,False,HE,Niblack,0.0,0.0,824
+p22_s104,train,False,HE,Seeded region growing,0.0,0.0,655
+p22_s104,train,False,HE,Geodesic active contour,0.0,0.0,807
+p22_s104,train,False,CLAHE,Niblack,0.0,0.0,792
+p22_s104,train,False,CLAHE,Seeded region growing,0.0,0.0,628
+p22_s104,train,False,CLAHE,Geodesic active contour,0.0,0.0,765
+p22_s104,train,False,butterworth,Niblack,0.0,0.0,749
+p22_s104,train,False,butterworth,Seeded region growing,0.0,0.0,642
+p22_s104,train,False,butterworth,Geodesic active contour,0.0,0.0,740
+p22_s104,train,False,bilateral+HE,Niblack,0.0,0.0,911
+p22_s104,train,False,bilateral+HE,Seeded region growing,0.0,0.0,733
+p22_s104,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,822
+p22_s104,train,False,bilateral+CLAHE,Niblack,0.0,0.0,917
+p22_s104,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,727
+p22_s104,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,828
+p22_s104,train,False,Gaussian+HE,Niblack,0.0,0.0,880
+p22_s104,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,701
+p22_s104,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,763
+p22_s104,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,884
+p22_s104,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,711
+p22_s104,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,853
+p22_s105,train,False,unenhanced,Niblack,0.0,0.0,2115
+p22_s105,train,False,unenhanced,Seeded region growing,0.0,0.0,1178
+p22_s105,train,False,unenhanced,Geodesic active contour,0.0,0.0,1813
+p22_s105,train,False,bilateral,Niblack,0.0,0.0,2185
+p22_s105,train,False,bilateral,Seeded region growing,0.0,0.0,1069
+p22_s105,train,False,bilateral,Geodesic active contour,0.0,0.0,1780
+p22_s105,train,False,Gaussian,Niblack,0.0,0.0,2158
+p22_s105,train,False,Gaussian,Seeded region growing,0.0,0.0,1048
+p22_s105,train,False,Gaussian,Geodesic active contour,0.0,0.0,1857
+p22_s105,train,False,HE,Niblack,0.0,0.0,2765
+p22_s105,train,False,HE,Seeded region growing,0.0,0.0,1690
+p22_s105,train,False,HE,Geodesic active contour,0.0,0.0,2553
+p22_s105,train,False,CLAHE,Niblack,0.0,0.0,2722
+p22_s105,train,False,CLAHE,Seeded region growing,0.0,0.0,1861
+p22_s105,train,False,CLAHE,Geodesic active contour,0.0,0.0,2424
+p22_s105,train,False,butterworth,Niblack,0.0,0.0,2396
+p22_s105,train,False,butterworth,Seeded region growing,0.0,0.0,997
+p22_s105,train,False,butterworth,Geodesic active contour,0.0,0.0,2029
+p22_s105,train,False,bilateral+HE,Niblack,0.0,0.0,3223
+p22_s105,train,False,bilateral+HE,Seeded region growing,0.0,0.0,1580
+p22_s105,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,2711
+p22_s105,train,False,bilateral+CLAHE,Niblack,0.0,0.0,3654
+p22_s105,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,2850
+p22_s105,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,3570
+p22_s105,train,False,Gaussian+HE,Niblack,0.0,0.0,3167
+p22_s105,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,1502
+p22_s105,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,2723
+p22_s105,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,3722
+p22_s105,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,2938
+p22_s105,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,3636
+p22_s107,train,False,unenhanced,Niblack,0.0,0.0,1397
+p22_s107,train,False,unenhanced,Seeded region growing,0.0,0.0,1276
+p22_s107,train,False,unenhanced,Geodesic active contour,0.0,0.0,1370
+p22_s107,train,False,bilateral,Niblack,0.0,0.0,1321
+p22_s107,train,False,bilateral,Seeded region growing,0.0,0.0,1113
+p22_s107,train,False,bilateral,Geodesic active contour,0.0,0.0,1084
+p22_s107,train,False,Gaussian,Niblack,0.0,0.0,1336
+p22_s107,train,False,Gaussian,Seeded region growing,0.0,0.0,1147
+p22_s107,train,False,Gaussian,Geodesic active contour,0.0,0.0,1121
+p22_s107,train,False,HE,Niblack,0.0,0.0,1446
+p22_s107,train,False,HE,Seeded region growing,0.0,0.0,1314
+p22_s107,train,False,HE,Geodesic active contour,0.0,0.0,1455
+p22_s107,train,False,CLAHE,Niblack,0.0,0.0,1428
+p22_s107,train,False,CLAHE,Seeded region growing,0.0,0.0,1322
+p22_s107,train,False,CLAHE,Geodesic active contour,0.0,0.0,1428
+p22_s107,train,False,butterworth,Niblack,0.0,0.0,1352
+p22_s107,train,False,butterworth,Seeded region growing,0.0,0.0,1143
+p22_s107,train,False,butterworth,Geodesic active contour,0.0,0.0,1260
+p22_s107,train,False,bilateral+HE,Niblack,0.0,0.0,1347
+p22_s107,train,False,bilateral+HE,Seeded region growing,0.0,0.0,1140
+p22_s107,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,1304
+p22_s107,train,False,bilateral+CLAHE,Niblack,0.0,0.0,1430
+p22_s107,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,1286
+p22_s107,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,1405
+p22_s107,train,False,Gaussian+HE,Niblack,0.0,0.0,1342
+p22_s107,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,1126
+p22_s107,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,1293
+p22_s107,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,1401
+p22_s107,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1252
+p22_s107,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,1378
+p22_s108,train,False,unenhanced,Niblack,0.0,0.0,1748
+p22_s108,train,False,unenhanced,Seeded region growing,0.0,0.0,1664
+p22_s108,train,False,unenhanced,Geodesic active contour,0.0,0.0,1333
+p22_s108,train,False,bilateral,Niblack,0.0,0.0,1693
+p22_s108,train,False,bilateral,Seeded region growing,0.0,0.0,1499
+p22_s108,train,False,bilateral,Geodesic active contour,0.0,0.0,1239
+p22_s108,train,False,Gaussian,Niblack,0.0,0.0,1719
+p22_s108,train,False,Gaussian,Seeded region growing,0.0,0.0,1545
+p22_s108,train,False,Gaussian,Geodesic active contour,0.0,0.0,1281
+p22_s108,train,False,HE,Niblack,0.0,0.0,1786
+p22_s108,train,False,HE,Seeded region growing,0.0,0.0,1883
+p22_s108,train,False,HE,Geodesic active contour,0.0,0.0,2011
+p22_s108,train,False,CLAHE,Niblack,0.0,0.0,1776
+p22_s108,train,False,CLAHE,Seeded region growing,0.0,0.0,1796
+p22_s108,train,False,CLAHE,Geodesic active contour,0.0,0.0,1946
+p22_s108,train,False,butterworth,Niblack,0.0,0.0,1690
+p22_s108,train,False,butterworth,Seeded region growing,0.0,0.0,1475
+p22_s108,train,False,butterworth,Geodesic active contour,0.0,0.0,1229
+p22_s108,train,False,bilateral+HE,Niblack,0.0,0.0,1718
+p22_s108,train,False,bilateral+HE,Seeded region growing,0.0,0.0,1546
+p22_s108,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,1190
+p22_s108,train,False,bilateral+CLAHE,Niblack,0.0,0.0,1770
+p22_s108,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,1616
+p22_s108,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,1284
+p22_s108,train,False,Gaussian+HE,Niblack,0.0,0.0,1742
+p22_s108,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,1572
+p22_s108,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,1430
+p22_s108,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,1782
+p22_s108,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1690
+p22_s108,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,1305
+p22_s109,train,False,unenhanced,Niblack,0.0,0.0,1600
+p22_s109,train,False,unenhanced,Seeded region growing,0.0,0.0,1475
+p22_s109,train,False,unenhanced,Geodesic active contour,0.0,0.0,1128
+p22_s109,train,False,bilateral,Niblack,0.0,0.0,1623
+p22_s109,train,False,bilateral,Seeded region growing,0.0,0.0,1434
+p22_s109,train,False,bilateral,Geodesic active contour,0.0,0.0,1427
+p22_s109,train,False,Gaussian,Niblack,0.0,0.0,1624
+p22_s109,train,False,Gaussian,Seeded region growing,0.0,0.0,1463
+p22_s109,train,False,Gaussian,Geodesic active contour,0.0,0.0,1230
+p22_s109,train,False,HE,Niblack,0.0,0.0,1628
+p22_s109,train,False,HE,Seeded region growing,0.0,0.0,1536
+p22_s109,train,False,HE,Geodesic active contour,0.0,0.0,1517
+p22_s109,train,False,CLAHE,Niblack,0.0,0.0,1634
+p22_s109,train,False,CLAHE,Seeded region growing,0.0,0.0,1548
+p22_s109,train,False,CLAHE,Geodesic active contour,0.0,0.0,1424
+p22_s109,train,False,butterworth,Niblack,0.0,0.0,1654
+p22_s109,train,False,butterworth,Seeded region growing,0.0,0.0,1449
+p22_s109,train,False,butterworth,Geodesic active contour,0.0,0.0,1250
+p22_s109,train,False,bilateral+HE,Niblack,0.0,0.0,1631
+p22_s109,train,False,bilateral+HE,Seeded region growing,0.0,0.0,1454
+p22_s109,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,1578
+p22_s109,train,False,bilateral+CLAHE,Niblack,0.0,0.0,1690
+p22_s109,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,1550
+p22_s109,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,1537
+p22_s109,train,False,Gaussian+HE,Niblack,0.0,0.0,1628
+p22_s109,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,1458
+p22_s109,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,1562
+p22_s109,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,1697
+p22_s109,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1574
+p22_s109,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,1544
+p22_s110,test,False,unenhanced,Niblack,0.0,0.0,1747
+p22_s110,test,False,unenhanced,Seeded region growing,0.0,0.0,1912
+p22_s110,test,False,unenhanced,Geodesic active contour,0.0,0.0,2095
+p22_s110,test,False,bilateral,Niblack,0.0,0.0,1795
+p22_s110,test,False,bilateral,Seeded region growing,0.0,0.0,1935
+p22_s110,test,False,bilateral,Geodesic active contour,0.0,0.0,2142
+p22_s110,test,False,Gaussian,Niblack,0.0,0.0,1812
+p22_s110,test,False,Gaussian,Seeded region growing,0.0,0.0,1943
+p22_s110,test,False,Gaussian,Geodesic active contour,0.0,0.0,2129
+p22_s110,test,False,HE,Niblack,0.0,0.0,2171
+p22_s110,test,False,HE,Seeded region growing,0.0,0.0,2116
+p22_s110,test,False,HE,Geodesic active contour,0.0,0.0,2213
+p22_s110,test,False,CLAHE,Niblack,0.0,0.0,1903
+p22_s110,test,False,CLAHE,Seeded region growing,0.0,0.0,1967
+p22_s110,test,False,CLAHE,Geodesic active contour,0.0,0.0,2154
+p22_s110,test,False,butterworth,Niblack,0.0,0.0,1887
+p22_s110,test,False,butterworth,Seeded region growing,0.0,0.0,1894
+p22_s110,test,False,butterworth,Geodesic active contour,0.0,0.0,2133
+p22_s110,test,False,bilateral+HE,Niblack,0.0,0.0,2249
+p22_s110,test,False,bilateral+HE,Seeded region growing,0.0,0.0,2231
+p22_s110,test,False,bilateral+HE,Geodesic active contour,0.0,0.0,2315
+p22_s110,test,False,bilateral+CLAHE,Niblack,0.0,0.0,2102
+p22_s110,test,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,2040
+p22_s110,test,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2178
+p22_s110,test,False,Gaussian+HE,Niblack,0.0,0.0,2257
+p22_s110,test,False,Gaussian+HE,Seeded region growing,0.0,0.0,2251
+p22_s110,test,False,Gaussian+HE,Geodesic active contour,0.0,0.0,2298
+p22_s110,test,False,Gaussian+CLAHE,Niblack,0.0,0.0,2055
+p22_s110,test,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1952
+p22_s110,test,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,2130
+p22_s112,test,False,unenhanced,Niblack,0.0,0.0,1784
+p22_s112,test,False,unenhanced,Seeded region growing,0.0,0.0,687
+p22_s112,test,False,unenhanced,Geodesic active contour,0.0,0.0,741
+p22_s112,test,False,bilateral,Niblack,0.0,0.0,1737
+p22_s112,test,False,bilateral,Seeded region growing,0.0,0.0,671
+p22_s112,test,False,bilateral,Geodesic active contour,0.0,0.0,656
+p22_s112,test,False,Gaussian,Niblack,0.0,0.0,1753
+p22_s112,test,False,Gaussian,Seeded region growing,0.0,0.0,670
+p22_s112,test,False,Gaussian,Geodesic active contour,0.0,0.0,644
+p22_s112,test,False,HE,Niblack,0.0,0.0,2312
+p22_s112,test,False,HE,Seeded region growing,0.0,0.0,353
+p22_s112,test,False,HE,Geodesic active contour,0.0,0.0,588
+p22_s112,test,False,CLAHE,Niblack,0.0,0.0,2259
+p22_s112,test,False,CLAHE,Seeded region growing,0.0,0.0,791
+p22_s112,test,False,CLAHE,Geodesic active contour,0.0,0.0,1041
+p22_s112,test,False,butterworth,Niblack,0.0,0.0,1756
+p22_s112,test,False,butterworth,Seeded region growing,0.0,0.0,701
+p22_s112,test,False,butterworth,Geodesic active contour,0.0,0.0,661
+p22_s112,test,False,bilateral+HE,Niblack,0.0,0.0,2450
+p22_s112,test,False,bilateral+HE,Seeded region growing,0.0,0.0,400
+p22_s112,test,False,bilateral+HE,Geodesic active contour,0.0,0.0,775
+p22_s112,test,False,bilateral+CLAHE,Niblack,0.0,0.0,2650
+p22_s112,test,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,1162
+p22_s112,test,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,1437
+p22_s112,test,False,Gaussian+HE,Niblack,0.0,0.0,2700
+p22_s112,test,False,Gaussian+HE,Seeded region growing,0.0,0.0,983
+p22_s112,test,False,Gaussian+HE,Geodesic active contour,0.0,0.0,1241
+p22_s112,test,False,Gaussian+CLAHE,Niblack,0.0,0.0,2673
+p22_s112,test,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1287
+p22_s112,test,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,1892
+p22_s113,test,False,unenhanced,Niblack,0.0,0.0,2175
+p22_s113,test,False,unenhanced,Seeded region growing,0.0,0.0,1605
+p22_s113,test,False,unenhanced,Geodesic active contour,0.0,0.0,2167
+p22_s113,test,False,bilateral,Niblack,0.0,0.0,2256
+p22_s113,test,False,bilateral,Seeded region growing,0.0,0.0,1686
+p22_s113,test,False,bilateral,Geodesic active contour,0.0,0.0,2248
+p22_s113,test,False,Gaussian,Niblack,0.0,0.0,2226
+p22_s113,test,False,Gaussian,Seeded region growing,0.0,0.0,1673
+p22_s113,test,False,Gaussian,Geodesic active contour,0.0,0.0,2233
+p22_s113,test,False,HE,Niblack,0.0,0.0,2551
+p22_s113,test,False,HE,Seeded region growing,0.0,0.0,2141
+p22_s113,test,False,HE,Geodesic active contour,0.0,0.0,2478
+p22_s113,test,False,CLAHE,Niblack,0.0,0.0,2202
+p22_s113,test,False,CLAHE,Seeded region growing,0.0,0.0,1420
+p22_s113,test,False,CLAHE,Geodesic active contour,0.0,0.0,2196
+p22_s113,test,False,butterworth,Niblack,0.0,0.0,2201
+p22_s113,test,False,butterworth,Seeded region growing,0.0,0.0,1652
+p22_s113,test,False,butterworth,Geodesic active contour,0.0,0.0,2174
+p22_s113,test,False,bilateral+HE,Niblack,0.0,0.0,2541
+p22_s113,test,False,bilateral+HE,Seeded region growing,0.0,0.0,2078
+p22_s113,test,False,bilateral+HE,Geodesic active contour,0.0,0.0,2244
+p22_s113,test,False,bilateral+CLAHE,Niblack,0.0,0.0,2239
+p22_s113,test,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,1487
+p22_s113,test,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2228
+p22_s113,test,False,Gaussian+HE,Niblack,0.0,0.0,2527
+p22_s113,test,False,Gaussian+HE,Seeded region growing,0.0,0.0,1977
+p22_s113,test,False,Gaussian+HE,Geodesic active contour,0.0,0.0,2209
+p22_s113,test,False,Gaussian+CLAHE,Niblack,0.0,0.0,2142
+p22_s113,test,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1391
+p22_s113,test,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,2134
+p22_s114,test,False,unenhanced,Niblack,0.0,0.0,2146
+p22_s114,test,False,unenhanced,Seeded region growing,0.0,0.0,1907
+p22_s114,test,False,unenhanced,Geodesic active contour,0.0,0.0,2197
+p22_s114,test,False,bilateral,Niblack,0.0,0.0,2237
+p22_s114,test,False,bilateral,Seeded region growing,0.0,0.0,2028
+p22_s114,test,False,bilateral,Geodesic active contour,0.0,0.0,2194
+p22_s114,test,False,Gaussian,Niblack,0.0,0.0,2188
+p22_s114,test,False,Gaussian,Seeded region growing,0.0,0.0,2003
+p22_s114,test,False,Gaussian,Geodesic active contour,0.0,0.0,2180
+p22_s114,test,False,HE,Niblack,0.0,0.0,2703
+p22_s114,test,False,HE,Seeded region growing,0.0,0.0,2411
+p22_s114,test,False,HE,Geodesic active contour,0.0,0.0,2657
+p22_s114,test,False,CLAHE,Niblack,0.0,0.0,2174
+p22_s114,test,False,CLAHE,Seeded region growing,0.0,0.0,1933
+p22_s114,test,False,CLAHE,Geodesic active contour,0.0,0.0,2223
+p22_s114,test,False,butterworth,Niblack,0.0,0.0,2228
+p22_s114,test,False,butterworth,Seeded region growing,0.0,0.0,2032
+p22_s114,test,False,butterworth,Geodesic active contour,0.0,0.0,1935
+p22_s114,test,False,bilateral+HE,Niblack,0.0,0.0,2894
+p22_s114,test,False,bilateral+HE,Seeded region growing,0.0,0.0,2508
+p22_s114,test,False,bilateral+HE,Geodesic active contour,0.0,0.0,2771
+p22_s114,test,False,bilateral+CLAHE,Niblack,0.0,0.0,2309
+p22_s114,test,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,2073
+p22_s114,test,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2364
+p22_s114,test,False,Gaussian+HE,Niblack,0.0,0.0,2831
+p22_s114,test,False,Gaussian+HE,Seeded region growing,0.0,0.0,2443
+p22_s114,test,False,Gaussian+HE,Geodesic active contour,0.0,0.0,2772
+p22_s114,test,False,Gaussian+CLAHE,Niblack,0.0,0.0,2209
+p22_s114,test,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1979
+p22_s114,test,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,2290
+p22_s115,train,False,unenhanced,Niblack,0.0,0.0,2042
+p22_s115,train,False,unenhanced,Seeded region growing,0.0,0.0,1576
+p22_s115,train,False,unenhanced,Geodesic active contour,0.0,0.0,1684
+p22_s115,train,False,bilateral,Niblack,0.0,0.0,2143
+p22_s115,train,False,bilateral,Seeded region growing,0.0,0.0,1722
+p22_s115,train,False,bilateral,Geodesic active contour,0.0,0.0,2073
+p22_s115,train,False,Gaussian,Niblack,0.0,0.0,2106
+p22_s115,train,False,Gaussian,Seeded region growing,0.0,0.0,1666
+p22_s115,train,False,Gaussian,Geodesic active contour,0.0,0.0,2080
+p22_s115,train,False,HE,Niblack,0.0,0.0,2499
+p22_s115,train,False,HE,Seeded region growing,0.0,0.0,2072
+p22_s115,train,False,HE,Geodesic active contour,0.0,0.0,2300
+p22_s115,train,False,CLAHE,Niblack,0.0,0.0,2134
+p22_s115,train,False,CLAHE,Seeded region growing,0.0,0.0,1627
+p22_s115,train,False,CLAHE,Geodesic active contour,0.0,0.0,2078
+p22_s115,train,False,butterworth,Niblack,0.0,0.0,2061
+p22_s115,train,False,butterworth,Seeded region growing,0.0,0.0,1664
+p22_s115,train,False,butterworth,Geodesic active contour,0.0,0.0,1937
+p22_s115,train,False,bilateral+HE,Niblack,0.0,0.0,2761
+p22_s115,train,False,bilateral+HE,Seeded region growing,0.0,0.0,2264
+p22_s115,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,2566
+p22_s115,train,False,bilateral+CLAHE,Niblack,0.0,0.0,2282
+p22_s115,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,1750
+p22_s115,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2230
+p22_s115,train,False,Gaussian+HE,Niblack,0.0,0.0,2756
+p22_s115,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,2288
+p22_s115,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,2557
+p22_s115,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,2239
+p22_s115,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1744
+p22_s115,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,2186
+p22_s116,train,False,unenhanced,Niblack,0.0,0.0,2376
+p22_s116,train,False,unenhanced,Seeded region growing,0.0,0.0,1884
+p22_s116,train,False,unenhanced,Geodesic active contour,0.0,0.0,1755
+p22_s116,train,False,bilateral,Niblack,0.0,0.0,2450
+p22_s116,train,False,bilateral,Seeded region growing,0.0,0.0,1948
+p22_s116,train,False,bilateral,Geodesic active contour,0.0,0.0,1750
+p22_s116,train,False,Gaussian,Niblack,0.0,0.0,2435
+p22_s116,train,False,Gaussian,Seeded region growing,0.0,0.0,1936
+p22_s116,train,False,Gaussian,Geodesic active contour,0.0,0.0,1785
+p22_s116,train,False,HE,Niblack,0.0,0.0,2884
+p22_s116,train,False,HE,Seeded region growing,0.0,0.0,2351
+p22_s116,train,False,HE,Geodesic active contour,0.0,0.0,2779
+p22_s116,train,False,CLAHE,Niblack,0.0,0.0,2486
+p22_s116,train,False,CLAHE,Seeded region growing,0.0,0.0,1891
+p22_s116,train,False,CLAHE,Geodesic active contour,0.0,0.0,1667
+p22_s116,train,False,butterworth,Niblack,0.0,0.0,2449
+p22_s116,train,False,butterworth,Seeded region growing,0.0,0.0,1950
+p22_s116,train,False,butterworth,Geodesic active contour,0.0,0.0,1811
+p22_s116,train,False,bilateral+HE,Niblack,0.0,0.0,2978
+p22_s116,train,False,bilateral+HE,Seeded region growing,0.0,0.0,2357
+p22_s116,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,2428
+p22_s116,train,False,bilateral+CLAHE,Niblack,0.0,0.0,2584
+p22_s116,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,1997
+p22_s116,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2429
+p22_s116,train,False,Gaussian+HE,Niblack,0.0,0.0,2934
+p22_s116,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,2327
+p22_s116,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,1795
+p22_s116,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,2622
+p22_s116,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,2030
+p22_s116,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,2469
+p22_s118,test,False,unenhanced,Niblack,0.0,0.0,3540
+p22_s118,test,False,unenhanced,Seeded region growing,0.0,0.0,3157
+p22_s118,test,False,unenhanced,Geodesic active contour,0.0,0.0,3196
+p22_s118,test,False,bilateral,Niblack,0.0,0.0,3631
+p22_s118,test,False,bilateral,Seeded region growing,0.0,0.0,3222
+p22_s118,test,False,bilateral,Geodesic active contour,0.0,0.0,3249
+p22_s118,test,False,Gaussian,Niblack,0.0,0.0,3613
+p22_s118,test,False,Gaussian,Seeded region growing,0.0,0.0,3236
+p22_s118,test,False,Gaussian,Geodesic active contour,0.0,0.0,3447
+p22_s118,test,False,HE,Niblack,0.0,0.0,4062
+p22_s118,test,False,HE,Seeded region growing,0.0,0.0,3755
+p22_s118,test,False,HE,Geodesic active contour,0.0,0.0,4189
+p22_s118,test,False,CLAHE,Niblack,0.0,0.0,3614
+p22_s118,test,False,CLAHE,Seeded region growing,0.0,0.0,3239
+p22_s118,test,False,CLAHE,Geodesic active contour,0.0,0.0,3589
+p22_s118,test,False,butterworth,Niblack,0.0,0.0,3555
+p22_s118,test,False,butterworth,Seeded region growing,0.0,0.0,3128
+p22_s118,test,False,butterworth,Geodesic active contour,0.0,0.0,3263
+p22_s118,test,False,bilateral+HE,Niblack,0.0,0.0,4460
+p22_s118,test,False,bilateral+HE,Seeded region growing,0.0,0.0,3901
+p22_s118,test,False,bilateral+HE,Geodesic active contour,0.0,0.0,4351
+p22_s118,test,False,bilateral+CLAHE,Niblack,0.0,0.0,3593
+p22_s118,test,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,3378
+p22_s118,test,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,3527
+p22_s118,test,False,Gaussian+HE,Niblack,0.0,0.0,4329
+p22_s118,test,False,Gaussian+HE,Seeded region growing,0.0,0.0,3771
+p22_s118,test,False,Gaussian+HE,Geodesic active contour,0.0,0.0,4111
+p22_s118,test,False,Gaussian+CLAHE,Niblack,0.0,0.0,3464
+p22_s118,test,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,3170
+p22_s118,test,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,3585
+p22_s119,test,False,unenhanced,Niblack,0.0,0.0,3545
+p22_s119,test,False,unenhanced,Seeded region growing,0.0,0.0,3179
+p22_s119,test,False,unenhanced,Geodesic active contour,0.0,0.0,3238
+p22_s119,test,False,bilateral,Niblack,0.0,0.0,3669
+p22_s119,test,False,bilateral,Seeded region growing,0.0,0.0,3274
+p22_s119,test,False,bilateral,Geodesic active contour,0.0,0.0,3513
+p22_s119,test,False,Gaussian,Niblack,0.0,0.0,3623
+p22_s119,test,False,Gaussian,Seeded region growing,0.0,0.0,3255
+p22_s119,test,False,Gaussian,Geodesic active contour,0.0,0.0,3255
+p22_s119,test,False,HE,Niblack,0.0,0.0,4117
+p22_s119,test,False,HE,Seeded region growing,0.0,0.0,3717
+p22_s119,test,False,HE,Geodesic active contour,0.0,0.0,4339
+p22_s119,test,False,CLAHE,Niblack,0.0,0.0,3633
+p22_s119,test,False,CLAHE,Seeded region growing,0.0,0.0,3209
+p22_s119,test,False,CLAHE,Geodesic active contour,0.0,0.0,3377
+p22_s119,test,False,butterworth,Niblack,0.0,0.0,3624
+p22_s119,test,False,butterworth,Seeded region growing,0.0,0.0,3235
+p22_s119,test,False,butterworth,Geodesic active contour,0.0,0.0,3428
+p22_s119,test,False,bilateral+HE,Niblack,0.0,0.0,4463
+p22_s119,test,False,bilateral+HE,Seeded region growing,0.0,0.0,3858
+p22_s119,test,False,bilateral+HE,Geodesic active contour,0.0,0.0,4626
+p22_s119,test,False,bilateral+CLAHE,Niblack,0.0,0.0,3490
+p22_s119,test,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,3235
+p22_s119,test,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,3132
+p22_s119,test,False,Gaussian+HE,Niblack,0.0,0.0,4549
+p22_s119,test,False,Gaussian+HE,Seeded region growing,0.0,0.0,3891
+p22_s119,test,False,Gaussian+HE,Geodesic active contour,0.0,0.0,4433
+p22_s119,test,False,Gaussian+CLAHE,Niblack,0.0,0.0,3384
+p22_s119,test,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,3094
+p22_s119,test,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,3014
+p22_s120,train,False,unenhanced,Niblack,0.0,0.0,7104
+p22_s120,train,False,unenhanced,Seeded region growing,0.0,0.0,7426
+p22_s120,train,False,unenhanced,Geodesic active contour,0.0,0.0,7675
+p22_s120,train,False,bilateral,Niblack,0.0,0.0,7194
+p22_s120,train,False,bilateral,Seeded region growing,0.0,0.0,7657
+p22_s120,train,False,bilateral,Geodesic active contour,0.0,0.0,7735
+p22_s120,train,False,Gaussian,Niblack,0.0,0.0,7186
+p22_s120,train,False,Gaussian,Seeded region growing,0.0,0.0,7640
+p22_s120,train,False,Gaussian,Geodesic active contour,0.0,0.0,7675
+p22_s120,train,False,HE,Niblack,0.0,0.0,7900
+p22_s120,train,False,HE,Seeded region growing,0.0,0.0,8153
+p22_s120,train,False,HE,Geodesic active contour,0.0,0.0,8192
+p22_s120,train,False,CLAHE,Niblack,0.0,0.0,7061
+p22_s120,train,False,CLAHE,Seeded region growing,0.0,0.0,7126
+p22_s120,train,False,CLAHE,Geodesic active contour,0.0,0.0,7395
+p22_s120,train,False,butterworth,Niblack,0.0,0.0,7011
+p22_s120,train,False,butterworth,Seeded region growing,0.0,0.0,7422
+p22_s120,train,False,butterworth,Geodesic active contour,0.0,0.0,7745
+p22_s120,train,False,bilateral+HE,Niblack,0.0,0.0,8285
+p22_s120,train,False,bilateral+HE,Seeded region growing,0.0,0.0,7926
+p22_s120,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,8251
+p22_s120,train,False,bilateral+CLAHE,Niblack,0.0,0.0,7168
+p22_s120,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,7301
+p22_s120,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,7129
+p22_s120,train,False,Gaussian+HE,Niblack,0.0,0.0,8261
+p22_s120,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,8037
+p22_s120,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,8371
+p22_s120,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,6775
+p22_s120,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,6475
+p22_s120,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,6759
+p22_s121,train,False,unenhanced,Niblack,0.0,0.0,3652
+p22_s121,train,False,unenhanced,Seeded region growing,0.0,0.0,3432
+p22_s121,train,False,unenhanced,Geodesic active contour,0.0,0.0,3578
+p22_s121,train,False,bilateral,Niblack,0.0,0.0,3724
+p22_s121,train,False,bilateral,Seeded region growing,0.0,0.0,3568
+p22_s121,train,False,bilateral,Geodesic active contour,0.0,0.0,3544
+p22_s121,train,False,Gaussian,Niblack,0.0,0.0,3700
+p22_s121,train,False,Gaussian,Seeded region growing,0.0,0.0,3531
+p22_s121,train,False,Gaussian,Geodesic active contour,0.0,0.0,3512
+p22_s121,train,False,HE,Niblack,0.0,0.0,4363
+p22_s121,train,False,HE,Seeded region growing,0.0,0.0,3970
+p22_s121,train,False,HE,Geodesic active contour,0.0,0.0,4469
+p22_s121,train,False,CLAHE,Niblack,0.0,0.0,3854
+p22_s121,train,False,CLAHE,Seeded region growing,0.0,0.0,3496
+p22_s121,train,False,CLAHE,Geodesic active contour,0.0,0.0,3917
+p22_s121,train,False,butterworth,Niblack,0.0,0.0,3708
+p22_s121,train,False,butterworth,Seeded region growing,0.0,0.0,3520
+p22_s121,train,False,butterworth,Geodesic active contour,0.0,0.0,3244
+p22_s121,train,False,bilateral+HE,Niblack,0.0,0.0,5074
+p22_s121,train,False,bilateral+HE,Seeded region growing,0.0,0.0,4352
+p22_s121,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,5039
+p22_s121,train,False,bilateral+CLAHE,Niblack,0.0,0.0,4032
+p22_s121,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,3554
+p22_s121,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,3521
+p22_s121,train,False,Gaussian+HE,Niblack,0.0,0.0,4924
+p22_s121,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,4191
+p22_s121,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,5067
+p22_s121,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,3890
+p22_s121,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,3547
+p22_s121,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,3884
+p22_s123,train,False,unenhanced,Niblack,0.0,0.0,7553
+p22_s123,train,False,unenhanced,Seeded region growing,0.0,0.0,7729
+p22_s123,train,False,unenhanced,Geodesic active contour,0.0,0.0,8195
+p22_s123,train,False,bilateral,Niblack,0.0,0.0,7701
+p22_s123,train,False,bilateral,Seeded region growing,0.0,0.0,7884
+p22_s123,train,False,bilateral,Geodesic active contour,0.0,0.0,8525
+p22_s123,train,False,Gaussian,Niblack,0.0,0.0,7650
+p22_s123,train,False,Gaussian,Seeded region growing,0.0,0.0,7865
+p22_s123,train,False,Gaussian,Geodesic active contour,0.0,0.0,8486
+p22_s123,train,False,HE,Niblack,0.0,0.0,8729
+p22_s123,train,False,HE,Seeded region growing,0.0,0.0,8426
+p22_s123,train,False,HE,Geodesic active contour,0.0,0.0,8603
+p22_s123,train,False,CLAHE,Niblack,0.0,0.0,7614
+p22_s123,train,False,CLAHE,Seeded region growing,0.0,0.0,7687
+p22_s123,train,False,CLAHE,Geodesic active contour,0.0,0.0,8251
+p22_s123,train,False,butterworth,Niblack,0.0,0.0,7707
+p22_s123,train,False,butterworth,Seeded region growing,0.0,0.0,7830
+p22_s123,train,False,butterworth,Geodesic active contour,0.0,0.0,8377
+p22_s123,train,False,bilateral+HE,Niblack,0.0,0.0,8866
+p22_s123,train,False,bilateral+HE,Seeded region growing,0.0,0.0,7535
+p22_s123,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,8031
+p22_s123,train,False,bilateral+CLAHE,Niblack,0.0,0.0,7894
+p22_s123,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,8065
+p22_s123,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,8395
+p22_s123,train,False,Gaussian+HE,Niblack,0.0,0.0,8696
+p22_s123,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,7514
+p22_s123,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,8445
+p22_s123,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,7832
+p22_s123,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,7929
+p22_s123,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,8430
+p22_s124,train,False,unenhanced,Niblack,0.0,0.0,6797
+p22_s124,train,False,unenhanced,Seeded region growing,0.0,0.0,6698
+p22_s124,train,False,unenhanced,Geodesic active contour,0.0,0.0,7536
+p22_s124,train,False,bilateral,Niblack,0.0,0.0,6835
+p22_s124,train,False,bilateral,Seeded region growing,0.0,0.0,6811
+p22_s124,train,False,bilateral,Geodesic active contour,0.0,0.0,7522
+p22_s124,train,False,Gaussian,Niblack,0.0,0.0,6816
+p22_s124,train,False,Gaussian,Seeded region growing,0.0,0.0,6774
+p22_s124,train,False,Gaussian,Geodesic active contour,0.0,0.0,7569
+p22_s124,train,False,HE,Niblack,0.0,0.0,7893
+p22_s124,train,False,HE,Seeded region growing,0.0,0.0,7567
+p22_s124,train,False,HE,Geodesic active contour,0.0,0.0,8109
+p22_s124,train,False,CLAHE,Niblack,0.0,0.0,6811
+p22_s124,train,False,CLAHE,Seeded region growing,0.0,0.0,6504
+p22_s124,train,False,CLAHE,Geodesic active contour,0.0,0.0,7464
+p22_s124,train,False,butterworth,Niblack,0.0,0.0,6783
+p22_s124,train,False,butterworth,Seeded region growing,0.0,0.0,6789
+p22_s124,train,False,butterworth,Geodesic active contour,0.0,0.0,7519
+p22_s124,train,False,bilateral+HE,Niblack,0.0,0.0,8134
+p22_s124,train,False,bilateral+HE,Seeded region growing,0.0,0.0,6648
+p22_s124,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,8059
+p22_s124,train,False,bilateral+CLAHE,Niblack,0.0,0.0,7000
+p22_s124,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,6921
+p22_s124,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,7186
+p22_s124,train,False,Gaussian+HE,Niblack,0.0,0.0,7949
+p22_s124,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,6430
+p22_s124,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,7941
+p22_s124,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,6866
+p22_s124,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,6530
+p22_s124,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,7412
+p22_s125,train,False,unenhanced,Niblack,0.0,0.0,6315
+p22_s125,train,False,unenhanced,Seeded region growing,0.0,0.0,6074
+p22_s125,train,False,unenhanced,Geodesic active contour,0.0,0.0,6638
+p22_s125,train,False,bilateral,Niblack,0.0,0.0,6410
+p22_s125,train,False,bilateral,Seeded region growing,0.0,0.0,6057
+p22_s125,train,False,bilateral,Geodesic active contour,0.0,0.0,6716
+p22_s125,train,False,Gaussian,Niblack,0.0,0.0,6378
+p22_s125,train,False,Gaussian,Seeded region growing,0.0,0.0,6030
+p22_s125,train,False,Gaussian,Geodesic active contour,0.0,0.0,6673
+p22_s125,train,False,HE,Niblack,0.0,0.0,7306
+p22_s125,train,False,HE,Seeded region growing,0.0,0.0,6882
+p22_s125,train,False,HE,Geodesic active contour,0.0,0.0,7298
+p22_s125,train,False,CLAHE,Niblack,0.0,0.0,6213
+p22_s125,train,False,CLAHE,Seeded region growing,0.0,0.0,5344
+p22_s125,train,False,CLAHE,Geodesic active contour,0.0,0.0,6292
+p22_s125,train,False,butterworth,Niblack,0.0,0.0,6461
+p22_s125,train,False,butterworth,Seeded region growing,0.0,0.0,6229
+p22_s125,train,False,butterworth,Geodesic active contour,0.0,0.0,6822
+p22_s125,train,False,bilateral+HE,Niblack,0.0,0.0,7988
+p22_s125,train,False,bilateral+HE,Seeded region growing,0.0,0.0,6487
+p22_s125,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,7472
+p22_s125,train,False,bilateral+CLAHE,Niblack,0.0,0.0,6567
+p22_s125,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,5853
+p22_s125,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,6296
+p22_s125,train,False,Gaussian+HE,Niblack,0.0,0.0,7786
+p22_s125,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,6531
+p22_s125,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,7603
+p22_s125,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,6334
+p22_s125,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,5444
+p22_s125,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,6206
+p22_s126,train,True,unenhanced,Niblack,0.022822822822822823,0.011543134872417983,4938
+p22_s126,train,True,unenhanced,Seeded region growing,0.025429399955387018,0.012878445549028467,4426
+p22_s126,train,True,unenhanced,Geodesic active contour,0.0225787284610814,0.01141826923076923,4992
+p22_s126,train,True,bilateral,Niblack,0.022388059701492536,0.011320754716981131,5035
+p22_s126,train,True,bilateral,Seeded region growing,0.024121878967414304,0.012208181623473978,4669
+p22_s126,train,True,bilateral,Geodesic active contour,0.023597598840819706,0.01193967322999581,4774
+p22_s126,train,True,Gaussian,Niblack,0.022476340694006308,0.011365902293120638,5015
+p22_s126,train,True,Gaussian,Seeded region growing,0.023974763406940065,0.012132822477650063,4698
+p22_s126,train,True,Gaussian,Geodesic active contour,0.023505154639175258,0.011892343000208638,4793
+p22_s126,train,True,HE,Niblack,0.019404255319148935,0.00979718116191131,5818
+p22_s126,train,True,HE,Seeded region growing,0.021173848439821695,0.010700206495213065,5327
+p22_s126,train,True,HE,Geodesic active contour,0.01967892283790782,0.00993723849372385,5736
+p22_s126,train,True,CLAHE,Niblack,0.0228,0.011531458628363342,4943
+p22_s126,train,True,CLAHE,Seeded region growing,0.025675675675675677,0.013004791238877482,4383
+p22_s126,train,True,CLAHE,Geodesic active contour,0.023222652271338358,0.011747732893652102,4852
+p22_s126,train,True,butterworth,Niblack,0.022331047992164545,0.011291600633914422,5048
+p22_s126,train,True,butterworth,Seeded region growing,0.024437299035369776,0.012369791666666666,4608
+p22_s126,train,True,butterworth,Geodesic active contour,0.022686567164179106,0.011473429951690822,4968
+p22_s126,train,True,bilateral+HE,Niblack,0.016851441241685146,0.00849731663685152,6708
+p22_s126,train,True,bilateral+HE,Seeded region growing,0.019580900034352457,0.009887250650477016,5765
+p22_s126,train,True,bilateral+HE,Geodesic active contour,0.017885158456228428,0.009023270539813203,6317
+p22_s126,train,True,bilateral+CLAHE,Niblack,0.02193573215316529,0.011089494163424125,5140
+p22_s126,train,True,bilateral+CLAHE,Seeded region growing,0.023735165521549032,0.012010113780025285,4746
+p22_s126,train,True,bilateral+CLAHE,Geodesic active contour,0.024106576443222668,0.012200342465753425,4672
+p22_s126,train,True,Gaussian+HE,Niblack,0.01764705882352941,0.008902077151335312,6403
+p22_s126,train,True,Gaussian+HE,Seeded region growing,0.02018771028864884,0.010196779964221825,5590
+p22_s126,train,True,Gaussian+HE,Geodesic active contour,0.018357487922705314,0.009263773768893223,6153
+p22_s126,train,True,Gaussian+CLAHE,Niblack,0.022489642927599134,0.01137270550678372,5012
+p22_s126,train,True,Gaussian+CLAHE,Seeded region growing,0.025310834813499113,0.012817629862828873,4447
+p22_s126,train,True,Gaussian+CLAHE,Geodesic active contour,0.024173027989821884,0.012234385061171926,4659
+p22_s127,train,True,unenhanced,Niblack,0.12182163187855788,0.06486158819963629,4829
+p22_s127,train,True,unenhanced,Seeded region growing,0.13267203967761934,0.07104913678618859,4398
+p22_s127,train,True,unenhanced,Geodesic active contour,0.1204954954954955,0.06411024565608149,4887
+p22_s127,train,True,bilateral,Niblack,0.12051811526187348,0.06412305233719537,4886
+p22_s127,train,True,bilateral,Seeded region growing,0.1343658434491419,0.0720215391518959,4337
+p22_s127,train,True,bilateral,Geodesic active contour,0.1266022480773023,0.06757894736842106,4630
+p22_s127,train,True,Gaussian,Niblack,0.11904320415353235,0.06328864353312302,4952
+p22_s127,train,True,Gaussian,Seeded region growing,0.12935724360265968,0.06915122791900043,4522
+p22_s127,train,True,Gaussian,Geodesic active contour,0.12170616113744076,0.06479612434396448,4834
+p22_s127,train,True,HE,Niblack,0.09972041006523766,0.05247670426679745,5997
+p22_s127,train,True,HE,Seeded region growing,0.11099585062240663,0.05875892366831411,5343
+p22_s127,train,True,HE,Geodesic active contour,0.10817186183656276,0.05717848236551479,5494
+p22_s127,train,True,CLAHE,Niblack,0.11395101171458999,0.06041784302653868,5193
+p22_s127,train,True,CLAHE,Seeded region growing,0.12490272373540856,0.06661133015148371,4699
+p22_s127,train,True,CLAHE,Geodesic active contour,0.11747483989021043,0.06240279937791602,5024
+p22_s127,train,True,butterworth,Niblack,0.12329556366429806,0.06569791240278346,4766
+p22_s127,train,True,butterworth,Seeded region growing,0.14343163538873996,0.07725631768953069,4035
+p22_s127,train,True,butterworth,Geodesic active contour,0.13180045165263807,0.07054945054945055,4430
+p22_s127,train,True,bilateral+HE,Niblack,0.08976510067114093,0.046991655687307864,6711
+p22_s127,train,True,bilateral+HE,Seeded region growing,0.10707138092061375,0.05656387665198238,5555
+p22_s127,train,True,bilateral+HE,Geodesic active contour,0.10214797136038187,0.053822937625754526,5844
+p22_s127,train,True,bilateral+CLAHE,Niblack,0.10721442885771543,0.05664372683959767,5547
+p22_s127,train,True,bilateral+CLAHE,Seeded region growing,0.11528101993176512,0.061166158536585365,5128
+p22_s127,train,True,bilateral+CLAHE,Geodesic active contour,0.11555075593952484,0.06131805157593123,5115
+p22_s127,train,True,Gaussian+HE,Niblack,0.09398331137461573,0.04930875576036867,6390
+p22_s127,train,True,Gaussian+HE,Seeded region growing,0.10944425502898057,0.05788999098286745,5425
+p22_s127,train,True,Gaussian+HE,Geodesic active contour,0.10408560311284047,0.05489994869163674,5727
+p22_s127,train,True,Gaussian+CLAHE,Niblack,0.10864782535115924,0.05744452397995705,5468
+p22_s127,train,True,Gaussian+CLAHE,Seeded region growing,0.11615704722272481,0.06165962351133308,5086
+p22_s127,train,True,Gaussian+CLAHE,Geodesic active contour,0.11397124090182852,0.06042921686746988,5192
+p22_s128,train,True,unenhanced,Niblack,0.1682006857967876,0.09182266009852216,4856
+p22_s128,train,True,unenhanced,Seeded region growing,0.18510427010923536,0.10199168308163711,4350
+p22_s128,train,True,unenhanced,Geodesic active contour,0.17543859649122806,0.09615384615384616,4616
+p22_s128,train,True,bilateral,Niblack,0.16533617172254744,0.09011796557725778,4952
+p22_s128,train,True,bilateral,Seeded region growing,0.17954151415912156,0.09862433862433863,4506
+p22_s128,train,True,bilateral,Geodesic active contour,0.1744338386674153,0.09555054336682386,4658
+p22_s128,train,True,Gaussian,Niblack,0.16586581242213916,0.09043275761692218,4934
+p22_s128,train,True,Gaussian,Seeded region growing,0.17971461627458543,0.09872881355932203,4501
+p22_s128,train,True,Gaussian,Geodesic active contour,0.17119764878765614,0.09361189232623543,4759
+p22_s128,train,True,HE,Niblack,0.14108386315470783,0.0758957654723127,5921
+p22_s128,train,True,HE,Seeded region growing,0.1585303623065147,0.08608904489192684,5194
+p22_s128,train,True,HE,Geodesic active contour,0.15248691099476439,0.08253630889125044,5427
+p22_s128,train,True,CLAHE,Niblack,0.15748563703954038,0.08547322083639032,5233
+p22_s128,train,True,CLAHE,Seeded region growing,0.17634815515610217,0.09670056028221623,4600
+p22_s128,train,True,CLAHE,Geodesic active contour,0.16356616356616357,0.08906727828746178,5013
+p22_s128,train,True,butterworth,Niblack,0.163251007181643,0.08888041197787526,5024
+p22_s128,train,True,butterworth,Seeded region growing,0.17881811204911743,0.09818794774546986,4527
+p22_s128,train,True,butterworth,Geodesic active contour,0.1745318352059925,0.09560935576528519,4655
+p22_s128,train,True,bilateral+HE,Niblack,0.1323675614259338,0.0708745247148289,6356
+p22_s128,train,True,bilateral+HE,Seeded region growing,0.16669647648005723,0.09092682926829268,4906
+p22_s128,train,True,bilateral+HE,Geodesic active contour,0.15251186385207005,0.08255093002657218,5426
+p22_s128,train,True,bilateral+CLAHE,Niblack,0.15476585851876454,0.08387329013678906,5337
+p22_s128,train,True,bilateral+CLAHE,Seeded region growing,0.16586581242213916,0.09043275761692218,4934
+p22_s128,train,True,bilateral+CLAHE,Geodesic active contour,0.16507261778250087,0.08996138996138996,4961
+p22_s128,train,True,Gaussian+HE,Niblack,0.1320113314447592,0.07067030633909614,6375
+p22_s128,train,True,Gaussian+HE,Seeded region growing,0.15619239148650912,0.08471187056898746,5282
+p22_s128,train,True,Gaussian+HE,Geodesic active contour,0.14205151653711323,0.07645611156685808,5876
+p22_s128,train,True,Gaussian+CLAHE,Niblack,0.15323906609667873,0.08297720797720798,5397
+p22_s128,train,True,Gaussian+CLAHE,Seeded region growing,0.1678069859560677,0.0915880503144654,4869
+p22_s128,train,True,Gaussian+CLAHE,Geodesic active contour,0.1590443686006826,0.0863922877271042,5175
+p22_s129,train,True,unenhanced,Niblack,0.19162100053031642,0.10596285434995112,4783
+p22_s129,train,True,unenhanced,Seeded region growing,0.1988261188554659,0.11038696537678208,4578
+p22_s129,train,True,unenhanced,Geodesic active contour,0.19820808191625525,0.11000608889790948,4595
+p22_s129,train,True,bilateral,Niblack,0.18917975567190226,0.10447185813415574,4856
+p22_s129,train,True,bilateral,Seeded region growing,0.19684038496459053,0.10916414904330313,4633
+p22_s129,train,True,bilateral,Geodesic active contour,0.20307231172723866,0.11301084236864054,4464
+p22_s129,train,True,Gaussian,Niblack,0.18793342579750347,0.10371220818982013,4894
+p22_s129,train,True,Gaussian,Seeded region growing,0.1954209482603209,0.1082917082917083,4673
+p22_s129,train,True,Gaussian,Geodesic active contour,0.19985250737463126,0.11102007374027038,4550
+p22_s129,train,True,HE,Niblack,0.1579714368988633,0.08575949367088608,5988
+p22_s129,train,True,HE,Seeded region growing,0.18175720992622402,0.099963113242346,5090
+p22_s129,train,True,HE,Geodesic active contour,0.16607936264746437,0.09055973266499583,5653
+p22_s129,train,True,CLAHE,Niblack,0.18510928961748635,0.10199473089951072,4982
+p22_s129,train,True,CLAHE,Seeded region growing,0.21184287668555796,0.11846994535519126,4243
+p22_s129,train,True,CLAHE,Geodesic active contour,0.19151943462897528,0.10590074247753029,4786
+p22_s129,train,True,butterworth,Niblack,0.19027558364051256,0.10514064015518913,4823
+p22_s129,train,True,butterworth,Seeded region growing,0.20044378698224852,0.11138512124948623,4534
+p22_s129,train,True,butterworth,Geodesic active contour,0.20205032618825722,0.11237818784988596,4491
+p22_s129,train,True,bilateral+HE,Niblack,0.14094396047328045,0.07581479927262554,6817
+p22_s129,train,True,bilateral+HE,Seeded region growing,0.1769795918367347,0.09708042271180368,5251
+p22_s129,train,True,bilateral+HE,Geodesic active contour,0.14581651869787463,0.07864190365641323,6560
+p22_s129,train,True,bilateral+CLAHE,Niblack,0.1712480252764613,0.09364201796821009,5456
+p22_s129,train,True,bilateral+CLAHE,Seeded region growing,0.19908172635445362,0.11054456455231491,4571
+p22_s129,train,True,bilateral+CLAHE,Geodesic active contour,0.17712418300653596,0.09716744352814628,5246
+p22_s129,train,True,Gaussian+HE,Niblack,0.14461045891141944,0.07794075352315215,6622
+p22_s129,train,True,Gaussian+HE,Seeded region growing,0.1797976447172002,0.09877893202114088,5155
+p22_s129,train,True,Gaussian+HE,Geodesic active contour,0.14974443983975688,0.08093176048977153,6365
+p22_s129,train,True,Gaussian+CLAHE,Niblack,0.16728395061728396,0.09127652408218255,5606
+p22_s129,train,True,Gaussian+CLAHE,Seeded region growing,0.1978102189781022,0.10976103685702714,4606
+p22_s129,train,True,Gaussian+CLAHE,Geodesic active contour,0.18967629046369203,0.10477479219021844,4841
+p22_s130,train,True,unenhanced,Niblack,0.2605891206192217,0.14981458590852906,3643
+p22_s130,train,True,unenhanced,Seeded region growing,0.30816170861937453,0.18214607754733994,2925
+p22_s130,train,True,unenhanced,Geodesic active contour,0.30262172284644195,0.17828773168578993,2997
+p22_s130,train,True,bilateral,Niblack,0.25414132941916545,0.1455680999279366,3761
+p22_s130,train,True,bilateral,Seeded region growing,0.2949622779265028,0.17299457607764773,3101
+p22_s130,train,True,bilateral,Geodesic active contour,0.28457384362526417,0.16589104845332603,3251
+p22_s130,train,True,Gaussian,Niblack,0.25683407501589317,0.1473377097009482,3711
+p22_s130,train,True,Gaussian,Seeded region growing,0.29764243614931235,0.17484131563762262,3064
+p22_s130,train,True,Gaussian,Geodesic active contour,0.2593068035943517,0.14896755162241887,3666
+p22_s130,train,True,HE,Niblack,0.21920781334780248,0.12309567336989641,4521
+p22_s130,train,True,HE,Seeded region growing,0.25936229402953137,0.14900417998524712,3665
+p22_s130,train,True,HE,Geodesic active contour,0.21030713170223841,0.11751018033740547,4755
+p22_s130,train,True,CLAHE,Niblack,0.24529447480267152,0.1397923875432526,3933
+p22_s130,train,True,CLAHE,Seeded region growing,0.30022293782511766,0.17662489070241913,3029
+p22_s130,train,True,CLAHE,Geodesic active contour,0.2432269717037929,0.13845099383139137,3975
+p22_s130,train,True,butterworth,Niblack,0.25831202046035806,0.14831130690161526,3684
+p22_s130,train,True,butterworth,Seeded region growing,0.2949622779265028,0.17299457607764773,3101
+p22_s130,train,True,butterworth,Geodesic active contour,0.2953216374269006,0.1732418524871355,3096
+p22_s130,train,True,bilateral+HE,Niblack,0.19611650485436893,0.10871905274488698,5172
+p22_s130,train,True,bilateral+HE,Seeded region growing,0.22898167390893634,0.1292937913377427,4285
+p22_s130,train,True,bilateral+HE,Geodesic active contour,0.1992765537652088,0.11066471877282688,5074
+p22_s130,train,True,bilateral+CLAHE,Niblack,0.2276056338028169,0.12841703750794659,4317
+p22_s130,train,True,bilateral+CLAHE,Seeded region growing,0.2857142857142857,0.16666666666666666,3234
+p22_s130,train,True,bilateral+CLAHE,Geodesic active contour,0.22490257932826127,0.1266987246498014,4381
+p22_s130,train,True,Gaussian+HE,Niblack,0.19357930043124102,0.10716180371352785,5253
+p22_s130,train,True,Gaussian+HE,Seeded region growing,0.2245692051139522,0.12648716343143393,4389
+p22_s130,train,True,Gaussian+HE,Geodesic active contour,0.19407526020816654,0.10746586274162086,5237
+p22_s130,train,True,Gaussian+CLAHE,Niblack,0.2276911516062371,0.12847148611405554,4315
+p22_s130,train,True,Gaussian+CLAHE,Seeded region growing,0.2896057347670251,0.16932103939647947,3177
+p22_s130,train,True,Gaussian+CLAHE,Geodesic active contour,0.2142099681866384,0.11995249406175772,4650
+p22_s131,train,True,unenhanced,Niblack,0.28698037560666806,0.1675289480167529,3593
+p22_s131,train,True,unenhanced,Seeded region growing,0.3353884093711467,0.20148148148148148,2909
+p22_s131,train,True,unenhanced,Geodesic active contour,0.29707295762341634,0.17444843509492047,3432
+p22_s131,train,True,bilateral,Niblack,0.28315636060795335,0.1649284501576522,3657
+p22_s131,train,True,bilateral,Seeded region growing,0.32621731830175105,0.19489825164803667,3023
+p22_s131,train,True,bilateral,Geodesic active contour,0.2977884825925115,0.17494211474144586,3421
+p22_s131,train,True,Gaussian,Niblack,0.2812241521918941,0.16361886429258904,3690
+p22_s131,train,True,Gaussian,Seeded region growing,0.3247373447946514,0.19384264538198404,3042
+p22_s131,train,True,Gaussian,Geodesic active contour,0.29752789323999124,0.17476227190953483,3425
+p22_s131,train,True,HE,Niblack,0.24264049955396966,0.13807106598984772,4459
+p22_s131,train,True,HE,Seeded region growing,0.2896698615548456,0.16936488169364883,3549
+p22_s131,train,True,HE,Geodesic active contour,0.24808464064210142,0.1416076634735527,4336
+p22_s131,train,True,CLAHE,Niblack,0.287283481199831,0.16773556980759743,3588
+p22_s131,train,True,CLAHE,Seeded region growing,0.35006435006435005,0.2121684867394696,2739
+p22_s131,train,True,CLAHE,Geodesic active contour,0.29035012809564475,0.16983016983016982,3538
+p22_s131,train,True,butterworth,Niblack,0.29610276507729155,0.1737797086634296,3447
+p22_s131,train,True,butterworth,Seeded region growing,0.3379721669980119,0.20334928229665072,2878
+p22_s131,train,True,butterworth,Geodesic active contour,0.3221222169587873,0.1919819311123659,3076
+p22_s131,train,True,bilateral+HE,Niblack,0.2119370422315724,0.11852884782987624,5271
+p22_s131,train,True,bilateral+HE,Seeded region growing,0.26163909195844554,0.15050907481186365,4052
+p22_s131,train,True,bilateral+HE,Geodesic active contour,0.21628498727735368,0.12125534950071326,5142
+p22_s131,train,True,bilateral+CLAHE,Niblack,0.2663533098315707,0.15363759602349752,3960
+p22_s131,train,True,bilateral+CLAHE,Seeded region growing,0.32953719408771504,0.19727299100667248,2981
+p22_s131,train,True,bilateral+CLAHE,Geodesic active contour,0.28936170212765955,0.1691542288557214,3554
+p22_s131,train,True,Gaussian+HE,Niblack,0.21529206902010448,0.12063154160014192,5171
+p22_s131,train,True,Gaussian+HE,Seeded region growing,0.26484907497565724,0.1526374859708193,3989
+p22_s131,train,True,Gaussian+HE,Geodesic active contour,0.21805355138688473,0.12236818427208926,5091
+p22_s131,train,True,Gaussian+CLAHE,Niblack,0.26500389711613404,0.1527403414195867,3986
+p22_s131,train,True,Gaussian+CLAHE,Seeded region growing,0.3299369238233867,0.19755955839628123,2976
+p22_s131,train,True,Gaussian+CLAHE,Geodesic active contour,0.28256804487845416,0.16452939753205903,3667
+p22_s132,train,True,unenhanced,Niblack,0.3082576740164289,0.1822131357015078,3387
+p22_s132,train,True,unenhanced,Seeded region growing,0.38240815231965675,0.23640583554376657,2490
+p22_s132,train,True,unenhanced,Geodesic active contour,0.3330219523587109,0.19977584757635192,3043
+p22_s132,train,True,bilateral,Niblack,0.29789011907248797,0.17501227295041727,3548
+p22_s132,train,True,bilateral,Seeded region growing,0.3677153171738009,0.22527646129541865,2639
+p22_s132,train,True,bilateral,Geodesic active contour,0.3489403647116806,0.21134328358208956,2819
+p22_s132,train,True,Gaussian,Niblack,0.2980146290491118,0.17509823182711198,3546
+p22_s132,train,True,Gaussian,Seeded region growing,0.3666752378503471,0.22449622166246852,2650
+p22_s132,train,True,Gaussian,Geodesic active contour,0.3263157894736842,0.1949685534591195,3131
+p22_s132,train,True,HE,Niblack,0.24804313793703253,0.14158061953931692,4510
+p22_s132,train,True,HE,Seeded region growing,0.3045056587657485,0.17959697732997482,3444
+p22_s132,train,True,HE,Geodesic active contour,0.26574729780096906,0.15323447238340857,4127
+p22_s132,train,True,CLAHE,Niblack,0.34122995932041156,0.20571263704558568,2940
+p22_s132,train,True,CLAHE,Seeded region growing,0.45385105028644174,0.2935364347468094,1903
+p22_s132,train,True,CLAHE,Geodesic active contour,0.3569461827284105,0.21724558196221816,2756
+p22_s132,train,True,butterworth,Niblack,0.3031462585034014,0.17865196692558255,3465
+p22_s132,train,True,butterworth,Seeded region growing,0.37585661570901424,0.231418370658877,2555
+p22_s132,train,True,butterworth,Geodesic active contour,0.35705305506663315,0.21732476277930823,2738
+p22_s132,train,True,bilateral+HE,Niblack,0.21579903147699758,0.12094995759117896,5369
+p22_s132,train,True,bilateral+HE,Seeded region growing,0.272033574971385,0.1574298962243321,4003
+p22_s132,train,True,bilateral+HE,Geodesic active contour,0.26329394387001476,0.15160535828194768,4177
+p22_s132,train,True,bilateral+CLAHE,Niblack,0.2928732799342781,0.17155919153031762,3630
+p22_s132,train,True,bilateral+CLAHE,Seeded region growing,0.3840560193913278,0.23766666666666666,2474
+p22_s132,train,True,bilateral+CLAHE,Geodesic active contour,0.3927292756816304,0.2443454420836189,2392
+p22_s132,train,True,Gaussian+HE,Niblack,0.2290395117250241,0.12933067295483403,4987
+p22_s132,train,True,Gaussian+HE,Seeded region growing,0.2948108331610502,0.17289039767216294,3598
+p22_s132,train,True,Gaussian+HE,Geodesic active contour,0.2554182339244134,0.14640657084188913,4344
+p22_s132,train,True,Gaussian+CLAHE,Niblack,0.3232094288304624,0.19275479859421465,3173
+p22_s132,train,True,Gaussian+CLAHE,Seeded region growing,0.4284855769230769,0.27265774378585084,2089
+p22_s132,train,True,Gaussian+CLAHE,Geodesic active contour,0.424026167112697,0.2690566037735849,2124
+p22_s133,test,True,unenhanced,Niblack,0.42109375,0.26669965363681347,4034
+p22_s133,test,True,unenhanced,Seeded region growing,0.502688800561141,0.33572767020612115,3191
+p22_s133,test,True,unenhanced,Geodesic active contour,0.42458758837391986,0.26950885066068314,4006
+p22_s133,test,True,bilateral,Niblack,0.4126315789473684,0.259946949602122,4139
+p22_s133,test,True,bilateral,Seeded region growing,0.4886672710788758,0.3233353329334133,3326
+p22_s133,test,True,bilateral,Geodesic active contour,0.421850699844479,0.2673072185267307,4058
+p22_s133,test,True,Gaussian,Niblack,0.41130418178346384,0.2588942307692308,4151
+p22_s133,test,True,Gaussian,Seeded region growing,0.49033431885376394,0.3247966254896053,3311
+p22_s133,test,True,Gaussian,Geodesic active contour,0.42668245510163805,0.27119919719016555,3981
+p22_s133,test,True,HE,Niblack,0.367353893337877,0.22500521811730329,4783
+p22_s133,test,True,HE,Seeded region growing,0.4199922510654785,0.26581657675331044,4076
+p22_s133,test,True,HE,Geodesic active contour,0.3602195243638783,0.21967545638945232,4927
+p22_s133,test,True,CLAHE,Niblack,0.455374178503286,0.29481196815811145,3631
+p22_s133,test,True,CLAHE,Seeded region growing,0.5860082304526749,0.41443538998835855,2559
+p22_s133,test,True,CLAHE,Geodesic active contour,0.49791955617198336,0.3314866112650046,3240
+p22_s133,test,True,butterworth,Niblack,0.42606120434353406,0.2706974410436528,3979
+p22_s133,test,True,butterworth,Seeded region growing,0.4962025316455696,0.32996632996632996,3259
+p22_s133,test,True,butterworth,Geodesic active contour,0.44876837093769406,0.2892981051507873,3745
+p22_s133,test,True,bilateral+HE,Niblack,0.3530755425028553,0.21438478303942937,5043
+p22_s133,test,True,bilateral+HE,Seeded region growing,0.46318952564928095,0.30139664804469274,3573
+p22_s133,test,True,bilateral+HE,Geodesic active contour,0.4198250728862974,0.2656826568265683,4059
+p22_s133,test,True,bilateral+CLAHE,Niblack,0.44967430132380753,0.29005150447275685,3673
+p22_s133,test,True,bilateral+CLAHE,Seeded region growing,0.5656944072785657,0.39440298507462684,2651
+p22_s133,test,True,bilateral+CLAHE,Geodesic active contour,0.5263415829453565,0.35716661124043897,2995
+p22_s133,test,True,Gaussian+HE,Niblack,0.3444320535287558,0.20804464973056197,5191
+p22_s133,test,True,Gaussian+HE,Seeded region growing,0.44453591273924675,0.28578989150568934,3773
+p22_s133,test,True,Gaussian+HE,Geodesic active contour,0.369031377899045,0.22626516102049352,4778
+p22_s133,test,True,Gaussian+CLAHE,Niblack,0.4725663716814159,0.3093858632676709,3434
+p22_s133,test,True,Gaussian+CLAHE,Seeded region growing,0.5909598214285714,0.4194059405940594,2498
+p22_s133,test,True,Gaussian+CLAHE,Geodesic active contour,0.5437928408225438,0.37343096234309625,2853
+p22_s134,test,True,unenhanced,Niblack,0.36433072369677294,0.22274106934391782,4277
+p22_s134,test,True,unenhanced,Seeded region growing,0.4364805881001608,0.2791654422568322,3393
+p22_s134,test,True,unenhanced,Geodesic active contour,0.36670502493287305,0.22451855331141382,4254
+p22_s134,test,True,bilateral,Niblack,0.34634234888364496,0.20944017563117454,4549
+p22_s134,test,True,bilateral,Seeded region growing,0.4085744908896034,0.2567349137931034,3705
+p22_s134,test,True,bilateral,Geodesic active contour,0.3457859592131384,0.209033384246127,4581
+p22_s134,test,True,Gaussian,Niblack,0.3499633162142333,0.2120942641173855,4492
+p22_s134,test,True,Gaussian,Seeded region growing,0.41796276013143485,0.26419274439213514,3605
+p22_s134,test,True,Gaussian,Geodesic active contour,0.3521386430678466,0.21369433877825017,4464
+p22_s134,test,True,HE,Niblack,0.327778732176602,0.1960139716457777,4861
+p22_s134,test,True,HE,Seeded region growing,0.36401673640167365,0.22250639386189258,4298
+p22_s134,test,True,HE,Geodesic active contour,0.3248730964467005,0.19393939393939394,4950
+p22_s134,test,True,CLAHE,Niblack,0.3845843422114609,0.2380714464151886,3996
+p22_s134,test,True,CLAHE,Seeded region growing,0.4920922997148042,0.3263411279229711,2897
+p22_s134,test,True,CLAHE,Geodesic active contour,0.3957772717863796,0.24670967741935484,3871
+p22_s134,test,True,butterworth,Niblack,0.35187914517317614,0.21350324167225576,4468
+p22_s134,test,True,butterworth,Seeded region growing,0.41901408450704225,0.2650334075723831,3584
+p22_s134,test,True,butterworth,Geodesic active contour,0.35168869309838474,0.2133630289532294,4488
+p22_s134,test,True,bilateral+HE,Niblack,0.3034154090548054,0.17883895131086142,5335
+p22_s134,test,True,bilateral+HE,Seeded region growing,0.35817533320818473,0.21815687171278297,4367
+p22_s134,test,True,bilateral+HE,Geodesic active contour,0.32306915699141847,0.19265502709211318,4983
+p22_s134,test,True,bilateral+CLAHE,Niblack,0.3920595533498759,0.24382716049382716,3876
+p22_s134,test,True,bilateral+CLAHE,Seeded region growing,0.4801829268292683,0.3159478435305918,2976
+p22_s134,test,True,bilateral+CLAHE,Geodesic active contour,0.42876649977241693,0.2728852838933951,3434
+p22_s134,test,True,Gaussian+HE,Niblack,0.3057957092539225,0.18049518049518049,5286
+p22_s134,test,True,Gaussian+HE,Seeded region growing,0.36133181990162694,0.22050334795659202,4326
+p22_s134,test,True,Gaussian+HE,Geodesic active contour,0.30550678371907425,0.18029389600602863,5305
+p22_s134,test,True,Gaussian+CLAHE,Niblack,0.39599415814729816,0.24687825182101977,3833
+p22_s134,test,True,Gaussian+CLAHE,Seeded region growing,0.5102813852813853,0.34253541590991643,2736
+p22_s134,test,True,Gaussian+CLAHE,Geodesic active contour,0.42430988423864646,0.26928510878779316,3532
+p22_s135,train,True,unenhanced,Niblack,0.3564082278481013,0.21684717208182913,4132
+p22_s135,train,True,unenhanced,Seeded region growing,0.4329947981174139,0.27631994941511223,3113
+p22_s135,train,True,unenhanced,Geodesic active contour,0.3729298711919853,0.2292033174164363,3967
+p22_s135,train,True,bilateral,Niblack,0.35113614294037676,0.21295641931684334,4225
+p22_s135,train,True,bilateral,Seeded region growing,0.4269825918762089,0.27144174608054106,3212
+p22_s135,train,True,bilateral,Geodesic active contour,0.3824020016680567,0.23640113431296725,3872
+p22_s135,train,True,Gaussian,Niblack,0.3474250576479631,0.2102325581395349,4280
+p22_s135,train,True,Gaussian,Seeded region growing,0.41897983392645316,0.2650060024009604,3291
+p22_s135,train,True,Gaussian,Geodesic active contour,0.374235629841011,0.23019057171514543,3982
+p22_s135,train,True,HE,Niblack,0.3223965763195435,0.1921768707482993,4684
+p22_s135,train,True,HE,Seeded region growing,0.38167297183690624,0.23584415584415586,3834
+p22_s135,train,True,HE,Geodesic active contour,0.32733748886910063,0.1956984667802385,4691
+p22_s135,train,True,CLAHE,Niblack,0.3736309154784046,0.22973316391359594,3915
+p22_s135,train,True,CLAHE,Seeded region growing,0.497629009762901,0.331229112513925,2661
+p22_s135,train,True,CLAHE,Geodesic active contour,0.38288100208768266,0.23676736380067132,3866
+p22_s135,train,True,butterworth,Niblack,0.3641129032258065,0.2225782597978802,4036
+p22_s135,train,True,butterworth,Seeded region growing,0.43009684628755895,0.27396393546346093,3103
+p22_s135,train,True,butterworth,Geodesic active contour,0.38724760892667376,0.2401159725882973,3781
+p22_s135,train,True,bilateral+HE,Niblack,0.3034916432235645,0.17889192352711666,5119
+p22_s135,train,True,bilateral+HE,Seeded region growing,0.3764754607579209,0.23188775510204082,3905
+p22_s135,train,True,bilateral+HE,Geodesic active contour,0.31627588567516685,0.18784305753201871,4919
+p22_s135,train,True,bilateral+CLAHE,Niblack,0.397887323943662,0.24835164835164836,3620
+p22_s135,train,True,bilateral+CLAHE,Seeded region growing,0.5005668934240363,0.3338374291115312,2604
+p22_s135,train,True,bilateral+CLAHE,Geodesic active contour,0.4514841606385632,0.2915592783505155,3085
+p22_s135,train,True,Gaussian+HE,Niblack,0.31312958852654943,0.18562753036437246,4933
+p22_s135,train,True,Gaussian+HE,Seeded region growing,0.3888888888888889,0.2413793103448276,3720
+p22_s135,train,True,Gaussian+HE,Geodesic active contour,0.3227947598253275,0.19245990418662778,4801
+p22_s135,train,True,Gaussian+CLAHE,Niblack,0.39666885820731973,0.24740295243302352,3639
+p22_s135,train,True,Gaussian+CLAHE,Seeded region growing,0.5086505190311419,0.34106728538283065,2544
+p22_s135,train,True,Gaussian+CLAHE,Geodesic active contour,0.447878341918077,0.288558786346397,3153
+p22_s136,train,True,unenhanced,Niblack,0.299607256405461,0.17619885613726352,4496
+p22_s136,train,True,unenhanced,Seeded region growing,0.3086190917516219,0.18246575342465754,3465
+p22_s136,train,True,unenhanced,Geodesic active contour,0.3104049602790157,0.18371559633027523,4310
+p22_s136,train,True,bilateral,Niblack,0.2955791012056997,0.17341907824222938,4623
+p22_s136,train,True,bilateral,Seeded region growing,0.30963665086887837,0.18317757009345795,3580
+p22_s136,train,True,bilateral,Geodesic active contour,0.31585081585081587,0.1875432525951557,4297
+p22_s136,train,True,Gaussian,Niblack,0.2942461762563729,0.17250213492741248,4641
+p22_s136,train,True,Gaussian,Seeded region growing,0.3051527994646442,0.18004738088970781,3632
+p22_s136,train,True,Gaussian,Geodesic active contour,0.31049004594180707,0.18377520960797644,4373
+p22_s136,train,True,HE,Niblack,0.2668815471394037,0.15398921331597545,5354
+p22_s136,train,True,HE,Seeded region growing,0.30427350427350425,0.17943548387096775,4414
+p22_s136,train,True,HE,Geodesic active contour,0.274238683127572,0.15890881342998855,5224
+p22_s136,train,True,CLAHE,Niblack,0.306799026034838,0.18119469026548674,4488
+p22_s136,train,True,CLAHE,Seeded region growing,0.3502478168515459,0.2123032904148784,3386
+p22_s136,train,True,CLAHE,Geodesic active contour,0.3185703185703186,0.18946395563770796,4297
+p22_s136,train,True,butterworth,Niblack,0.2968950946169392,0.17432578209277239,4592
+p22_s136,train,True,butterworth,Seeded region growing,0.30833141010846987,0.18226466575716235,3482
+p22_s136,train,True,butterworth,Geodesic active contour,0.3126934984520124,0.1853211009174312,4317
+p22_s136,train,True,bilateral+HE,Niblack,0.2511933174224344,0.14363698396451724,5853
+p22_s136,train,True,bilateral+HE,Seeded region growing,0.29688955112683924,0.17432195975503062,4518
+p22_s136,train,True,bilateral+HE,Geodesic active contour,0.27582830096295086,0.15997728133282849,5276
+p22_s136,train,True,bilateral+CLAHE,Niblack,0.3081510934393638,0.18213866039952997,4179
+p22_s136,train,True,bilateral+CLAHE,Seeded region growing,0.347004722843649,0.20992481203007518,3172
+p22_s136,train,True,bilateral+CLAHE,Geodesic active contour,0.3366637706342311,0.20240271611386784,3753
+p22_s136,train,True,Gaussian+HE,Niblack,0.2553967771359076,0.146392471244336,5727
+p22_s136,train,True,Gaussian+HE,Seeded region growing,0.29679595278246207,0.17425742574257425,4486
+p22_s136,train,True,Gaussian+HE,Geodesic active contour,0.2750613246116108,0.15946150929086084,5264
+p22_s136,train,True,Gaussian+CLAHE,Niblack,0.31127642913077525,0.18432645490377927,4257
+p22_s136,train,True,Gaussian+CLAHE,Seeded region growing,0.35173923619557285,0.21340023612750886,3260
+p22_s136,train,True,Gaussian+CLAHE,Geodesic active contour,0.3366504340461571,0.20239307535641549,3872
+p22_s137,train,True,unenhanced,Niblack,0.06732055283102988,0.03483275663206459,4333
+p22_s137,train,True,unenhanced,Seeded region growing,0.0,0.0,2756
+p22_s137,train,True,unenhanced,Geodesic active contour,0.07129367327667611,0.03696450428396573,4083
+p22_s137,train,True,bilateral,Niblack,0.06552462526766595,0.0338720389639141,4517
+p22_s137,train,True,bilateral,Seeded region growing,0.0,0.0,2909
+p22_s137,train,True,bilateral,Geodesic active contour,0.07058823529411765,0.036585365853658534,4182
+p22_s137,train,True,Gaussian,Niblack,0.0656089193825043,0.033917091553979165,4511
+p22_s137,train,True,Gaussian,Seeded region growing,0.0,0.0,2933
+p22_s137,train,True,Gaussian,Geodesic active contour,0.07052316201889837,0.036550406115623504,4186
+p22_s137,train,True,HE,Niblack,0.057314103764749956,0.029502506748939453,5186
+p22_s137,train,True,HE,Seeded region growing,0.07124198527665637,0.036936715094804236,4058
+p22_s137,train,True,HE,Geodesic active contour,0.05834127740705434,0.0300471327572663,5092
+p22_s137,train,True,CLAHE,Niblack,0.06520349456637545,0.033700440528634364,4540
+p22_s137,train,True,CLAHE,Seeded region growing,0.08266428783823966,0.04311414392059553,3210
+p22_s137,train,True,CLAHE,Geodesic active contour,0.06751985878199471,0.03493948390043389,4379
+p22_s137,train,True,butterworth,Niblack,0.06743058616130454,0.03489167616875713,4385
+p22_s137,train,True,butterworth,Seeded region growing,0.0,0.0,2776
+p22_s137,train,True,butterworth,Geodesic active contour,0.07324919574362782,0.03801695350629335,3888
+p22_s137,train,True,bilateral+HE,Niblack,0.053637160385626645,0.02755763688760807,5552
+p22_s137,train,True,bilateral+HE,Seeded region growing,0.0,0.0,3546
+p22_s137,train,True,bilateral+HE,Geodesic active contour,0.05640552995391705,0.02902124430955994,5272
+p22_s137,train,True,bilateral+CLAHE,Niblack,0.06431273644388398,0.03322475570032573,4605
+p22_s137,train,True,bilateral+CLAHE,Seeded region growing,0.08405715886803027,0.04387247733255338,3416
+p22_s137,train,True,bilateral+CLAHE,Geodesic active contour,0.06857911250560286,0.03550707820840102,4309
+p22_s137,train,True,Gaussian+HE,Niblack,0.05451630144307857,0.028021978021978023,5460
+p22_s137,train,True,Gaussian+HE,Seeded region growing,0.0,0.0,3369
+p22_s137,train,True,Gaussian+HE,Geodesic active contour,0.05646798302269791,0.02905431067223699,5266
+p22_s137,train,True,Gaussian+CLAHE,Niblack,0.06613356386427491,0.03419758605274922,4474
+p22_s137,train,True,Gaussian+CLAHE,Seeded region growing,0.08607741190063548,0.044974343495321464,3309
+p22_s137,train,True,Gaussian+CLAHE,Geodesic active contour,0.07028020211299954,0.03641990002380385,4201
+p22_s138,train,False,unenhanced,Niblack,0.0,0.0,4249
+p22_s138,train,False,unenhanced,Seeded region growing,0.0,0.0,2870
+p22_s138,train,False,unenhanced,Geodesic active contour,0.0,0.0,4011
+p22_s138,train,False,bilateral,Niblack,0.0,0.0,4348
+p22_s138,train,False,bilateral,Seeded region growing,0.0,0.0,2999
+p22_s138,train,False,bilateral,Geodesic active contour,0.0,0.0,3502
+p22_s138,train,False,Gaussian,Niblack,0.0,0.0,4355
+p22_s138,train,False,Gaussian,Seeded region growing,0.0,0.0,3084
+p22_s138,train,False,Gaussian,Geodesic active contour,0.0,0.0,3811
+p22_s138,train,False,HE,Niblack,0.0,0.0,4925
+p22_s138,train,False,HE,Seeded region growing,0.0,0.0,4066
+p22_s138,train,False,HE,Geodesic active contour,0.0,0.0,4704
+p22_s138,train,False,CLAHE,Niblack,0.0,0.0,4025
+p22_s138,train,False,CLAHE,Seeded region growing,0.0,0.0,2391
+p22_s138,train,False,CLAHE,Geodesic active contour,0.0,0.0,3729
+p22_s138,train,False,butterworth,Niblack,0.0,0.0,4116
+p22_s138,train,False,butterworth,Seeded region growing,0.0,0.0,2804
+p22_s138,train,False,butterworth,Geodesic active contour,0.0,0.0,3870
+p22_s138,train,False,bilateral+HE,Niblack,0.0,0.0,5242
+p22_s138,train,False,bilateral+HE,Seeded region growing,0.0,0.0,3719
+p22_s138,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,4133
+p22_s138,train,False,bilateral+CLAHE,Niblack,0.0,0.0,3808
+p22_s138,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,2359
+p22_s138,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2618
+p22_s138,train,False,Gaussian+HE,Niblack,0.0,0.0,5306
+p22_s138,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,3791
+p22_s138,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,4960
+p22_s138,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,3997
+p22_s138,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,2612
+p22_s138,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,2840
+p22_s139,test,False,unenhanced,Niblack,0.0,0.0,6947
+p22_s139,test,False,unenhanced,Seeded region growing,0.0,0.0,6566
+p22_s139,test,False,unenhanced,Geodesic active contour,0.0,0.0,7775
+p22_s139,test,False,bilateral,Niblack,0.0,0.0,7118
+p22_s139,test,False,bilateral,Seeded region growing,0.0,0.0,6972
+p22_s139,test,False,bilateral,Geodesic active contour,0.0,0.0,7765
+p22_s139,test,False,Gaussian,Niblack,0.0,0.0,7147
+p22_s139,test,False,Gaussian,Seeded region growing,0.0,0.0,7006
+p22_s139,test,False,Gaussian,Geodesic active contour,0.0,0.0,7884
+p22_s139,test,False,HE,Niblack,0.0,0.0,8346
+p22_s139,test,False,HE,Seeded region growing,0.0,0.0,7942
+p22_s139,test,False,HE,Geodesic active contour,0.0,0.0,8838
+p22_s139,test,False,CLAHE,Niblack,0.0,0.0,6739
+p22_s139,test,False,CLAHE,Seeded region growing,0.0,0.0,5936
+p22_s139,test,False,CLAHE,Geodesic active contour,0.0,0.0,7334
+p22_s139,test,False,butterworth,Niblack,0.0,0.0,6950
+p22_s139,test,False,butterworth,Seeded region growing,0.0,0.0,6541
+p22_s139,test,False,butterworth,Geodesic active contour,0.0,0.0,7543
+p22_s139,test,False,bilateral+HE,Niblack,0.0,0.0,8537
+p22_s139,test,False,bilateral+HE,Seeded region growing,0.0,0.0,7135
+p22_s139,test,False,bilateral+HE,Geodesic active contour,0.0,0.0,7608
+p22_s139,test,False,bilateral+CLAHE,Niblack,0.0,0.0,6614
+p22_s139,test,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,5962
+p22_s139,test,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,6875
+p22_s139,test,False,Gaussian+HE,Niblack,0.0,0.0,8448
+p22_s139,test,False,Gaussian+HE,Seeded region growing,0.0,0.0,6894
+p22_s139,test,False,Gaussian+HE,Geodesic active contour,0.0,0.0,7495
+p22_s139,test,False,Gaussian+CLAHE,Niblack,0.0,0.0,6691
+p22_s139,test,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,5982
+p22_s139,test,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,7086
+p22_s141,test,False,unenhanced,Niblack,0.0,0.0,4944
+p22_s141,test,False,unenhanced,Seeded region growing,0.0,0.0,5017
+p22_s141,test,False,unenhanced,Geodesic active contour,0.0,0.0,5210
+p22_s141,test,False,bilateral,Niblack,0.0,0.0,5131
+p22_s141,test,False,bilateral,Seeded region growing,0.0,0.0,5313
+p22_s141,test,False,bilateral,Geodesic active contour,0.0,0.0,5274
+p22_s141,test,False,Gaussian,Niblack,0.0,0.0,5143
+p22_s141,test,False,Gaussian,Seeded region growing,0.0,0.0,5344
+p22_s141,test,False,Gaussian,Geodesic active contour,0.0,0.0,5262
+p22_s141,test,False,HE,Niblack,0.0,0.0,6254
+p22_s141,test,False,HE,Seeded region growing,0.0,0.0,5731
+p22_s141,test,False,HE,Geodesic active contour,0.0,0.0,5424
+p22_s141,test,False,CLAHE,Niblack,0.0,0.0,5332
+p22_s141,test,False,CLAHE,Seeded region growing,0.0,0.0,5247
+p22_s141,test,False,CLAHE,Geodesic active contour,0.0,0.0,5823
+p22_s141,test,False,butterworth,Niblack,0.0,0.0,4915
+p22_s141,test,False,butterworth,Seeded region growing,0.0,0.0,4908
+p22_s141,test,False,butterworth,Geodesic active contour,0.0,0.0,5043
+p22_s141,test,False,bilateral+HE,Niblack,0.0,0.0,6842
+p22_s141,test,False,bilateral+HE,Seeded region growing,0.0,0.0,5608
+p22_s141,test,False,bilateral+HE,Geodesic active contour,0.0,0.0,4959
+p22_s141,test,False,bilateral+CLAHE,Niblack,0.0,0.0,5517
+p22_s141,test,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,5430
+p22_s141,test,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,5664
+p22_s141,test,False,Gaussian+HE,Niblack,0.0,0.0,6623
+p22_s141,test,False,Gaussian+HE,Seeded region growing,0.0,0.0,5520
+p22_s141,test,False,Gaussian+HE,Geodesic active contour,0.0,0.0,5583
+p22_s141,test,False,Gaussian+CLAHE,Niblack,0.0,0.0,5591
+p22_s141,test,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,5623
+p22_s141,test,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,5857
+p22_s142,train,False,unenhanced,Niblack,0.0,0.0,4462
+p22_s142,train,False,unenhanced,Seeded region growing,0.0,0.0,4980
+p22_s142,train,False,unenhanced,Geodesic active contour,0.0,0.0,5843
+p22_s142,train,False,bilateral,Niblack,0.0,0.0,4550
+p22_s142,train,False,bilateral,Seeded region growing,0.0,0.0,5153
+p22_s142,train,False,bilateral,Geodesic active contour,0.0,0.0,5657
+p22_s142,train,False,Gaussian,Niblack,0.0,0.0,4605
+p22_s142,train,False,Gaussian,Seeded region growing,0.0,0.0,5237
+p22_s142,train,False,Gaussian,Geodesic active contour,0.0,0.0,5688
+p22_s142,train,False,HE,Niblack,0.0,0.0,6055
+p22_s142,train,False,HE,Seeded region growing,0.0,0.0,5467
+p22_s142,train,False,HE,Geodesic active contour,0.0,0.0,5554
+p22_s142,train,False,CLAHE,Niblack,0.0,0.0,5031
+p22_s142,train,False,CLAHE,Seeded region growing,0.0,0.0,5172
+p22_s142,train,False,CLAHE,Geodesic active contour,0.0,0.0,6186
+p22_s142,train,False,butterworth,Niblack,0.0,0.0,4280
+p22_s142,train,False,butterworth,Seeded region growing,0.0,0.0,4552
+p22_s142,train,False,butterworth,Geodesic active contour,0.0,0.0,5194
+p22_s142,train,False,bilateral+HE,Niblack,0.0,0.0,6071
+p22_s142,train,False,bilateral+HE,Seeded region growing,0.0,0.0,4907
+p22_s142,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,4576
+p22_s142,train,False,bilateral+CLAHE,Niblack,0.0,0.0,5467
+p22_s142,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,5666
+p22_s142,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,6217
+p22_s142,train,False,Gaussian+HE,Niblack,0.0,0.0,6136
+p22_s142,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,5102
+p22_s142,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,5348
+p22_s142,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,5508
+p22_s142,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,5642
+p22_s142,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,6232
+p22_s143,train,False,unenhanced,Niblack,0.0,0.0,1855
+p22_s143,train,False,unenhanced,Seeded region growing,0.0,0.0,1323
+p22_s143,train,False,unenhanced,Geodesic active contour,0.0,0.0,1755
+p22_s143,train,False,bilateral,Niblack,0.0,0.0,1954
+p22_s143,train,False,bilateral,Seeded region growing,0.0,0.0,1405
+p22_s143,train,False,bilateral,Geodesic active contour,0.0,0.0,1779
+p22_s143,train,False,Gaussian,Niblack,0.0,0.0,1956
+p22_s143,train,False,Gaussian,Seeded region growing,0.0,0.0,1435
+p22_s143,train,False,Gaussian,Geodesic active contour,0.0,0.0,1865
+p22_s143,train,False,HE,Niblack,0.0,0.0,2095
+p22_s143,train,False,HE,Seeded region growing,0.0,0.0,1559
+p22_s143,train,False,HE,Geodesic active contour,0.0,0.0,1867
+p22_s143,train,False,CLAHE,Niblack,0.0,0.0,1829
+p22_s143,train,False,CLAHE,Seeded region growing,0.0,0.0,1313
+p22_s143,train,False,CLAHE,Geodesic active contour,0.0,0.0,1740
+p22_s143,train,False,butterworth,Niblack,0.0,0.0,1647
+p22_s143,train,False,butterworth,Seeded region growing,0.0,0.0,1088
+p22_s143,train,False,butterworth,Geodesic active contour,0.0,0.0,1632
+p22_s143,train,False,bilateral+HE,Niblack,0.0,0.0,2408
+p22_s143,train,False,bilateral+HE,Seeded region growing,0.0,0.0,1687
+p22_s143,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,1999
+p22_s143,train,False,bilateral+CLAHE,Niblack,0.0,0.0,2082
+p22_s143,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,1639
+p22_s143,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2035
+p22_s143,train,False,Gaussian+HE,Niblack,0.0,0.0,2239
+p22_s143,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,1563
+p22_s143,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,1929
+p22_s143,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,2057
+p22_s143,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1603
+p22_s143,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,2008
+p22_s144,test,False,unenhanced,Niblack,0.0,0.0,1319
+p22_s144,test,False,unenhanced,Seeded region growing,0.0,0.0,867
+p22_s144,test,False,unenhanced,Geodesic active contour,0.0,0.0,1261
+p22_s144,test,False,bilateral,Niblack,0.0,0.0,1384
+p22_s144,test,False,bilateral,Seeded region growing,0.0,0.0,983
+p22_s144,test,False,bilateral,Geodesic active contour,0.0,0.0,1259
+p22_s144,test,False,Gaussian,Niblack,0.0,0.0,1386
+p22_s144,test,False,Gaussian,Seeded region growing,0.0,0.0,983
+p22_s144,test,False,Gaussian,Geodesic active contour,0.0,0.0,1279
+p22_s144,test,False,HE,Niblack,0.0,0.0,1706
+p22_s144,test,False,HE,Seeded region growing,0.0,0.0,1008
+p22_s144,test,False,HE,Geodesic active contour,0.0,0.0,1263
+p22_s144,test,False,CLAHE,Niblack,0.0,0.0,1082
+p22_s144,test,False,CLAHE,Seeded region growing,0.0,0.0,800
+p22_s144,test,False,CLAHE,Geodesic active contour,0.0,0.0,919
+p22_s144,test,False,butterworth,Niblack,0.0,0.0,1042
+p22_s144,test,False,butterworth,Seeded region growing,0.0,0.0,709
+p22_s144,test,False,butterworth,Geodesic active contour,0.0,0.0,983
+p22_s144,test,False,bilateral+HE,Niblack,0.0,0.0,1842
+p22_s144,test,False,bilateral+HE,Seeded region growing,0.0,0.0,988
+p22_s144,test,False,bilateral+HE,Geodesic active contour,0.0,0.0,1048
+p22_s144,test,False,bilateral+CLAHE,Niblack,0.0,0.0,1369
+p22_s144,test,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,1052
+p22_s144,test,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,1250
+p22_s144,test,False,Gaussian+HE,Niblack,0.0,0.0,1801
+p22_s144,test,False,Gaussian+HE,Seeded region growing,0.0,0.0,1023
+p22_s144,test,False,Gaussian+HE,Geodesic active contour,0.0,0.0,1404
+p22_s144,test,False,Gaussian+CLAHE,Niblack,0.0,0.0,1363
+p22_s144,test,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1035
+p22_s144,test,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,1183
+p22_s146,test,False,unenhanced,Niblack,0.0,0.0,2444
+p22_s146,test,False,unenhanced,Seeded region growing,0.0,0.0,1479
+p22_s146,test,False,unenhanced,Geodesic active contour,0.0,0.0,2186
+p22_s146,test,False,bilateral,Niblack,0.0,0.0,2405
+p22_s146,test,False,bilateral,Seeded region growing,0.0,0.0,1470
+p22_s146,test,False,bilateral,Geodesic active contour,0.0,0.0,1540
+p22_s146,test,False,Gaussian,Niblack,0.0,0.0,2462
+p22_s146,test,False,Gaussian,Seeded region growing,0.0,0.0,1559
+p22_s146,test,False,Gaussian,Geodesic active contour,0.0,0.0,2122
+p22_s146,test,False,HE,Niblack,0.0,0.0,2900
+p22_s146,test,False,HE,Seeded region growing,0.0,0.0,1864
+p22_s146,test,False,HE,Geodesic active contour,0.0,0.0,2712
+p22_s146,test,False,CLAHE,Niblack,0.0,0.0,2681
+p22_s146,test,False,CLAHE,Seeded region growing,0.0,0.0,1578
+p22_s146,test,False,CLAHE,Geodesic active contour,0.0,0.0,2476
+p22_s146,test,False,butterworth,Niblack,0.0,0.0,2131
+p22_s146,test,False,butterworth,Seeded region growing,0.0,0.0,1151
+p22_s146,test,False,butterworth,Geodesic active contour,0.0,0.0,1604
+p22_s146,test,False,bilateral+HE,Niblack,0.0,0.0,2514
+p22_s146,test,False,bilateral+HE,Seeded region growing,0.0,0.0,1257
+p22_s146,test,False,bilateral+HE,Geodesic active contour,0.0,0.0,1709
+p22_s146,test,False,bilateral+CLAHE,Niblack,0.0,0.0,2853
+p22_s146,test,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,2085
+p22_s146,test,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2508
+p22_s146,test,False,Gaussian+HE,Niblack,0.0,0.0,2717
+p22_s146,test,False,Gaussian+HE,Seeded region growing,0.0,0.0,1683
+p22_s146,test,False,Gaussian+HE,Geodesic active contour,0.0,0.0,1917
+p22_s146,test,False,Gaussian+CLAHE,Niblack,0.0,0.0,2907
+p22_s146,test,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,2183
+p22_s146,test,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,2788
+p22_s147,train,False,unenhanced,Niblack,0.0,0.0,2575
+p22_s147,train,False,unenhanced,Seeded region growing,0.0,0.0,1827
+p22_s147,train,False,unenhanced,Geodesic active contour,0.0,0.0,2655
+p22_s147,train,False,bilateral,Niblack,0.0,0.0,2539
+p22_s147,train,False,bilateral,Seeded region growing,0.0,0.0,1866
+p22_s147,train,False,bilateral,Geodesic active contour,0.0,0.0,2582
+p22_s147,train,False,Gaussian,Niblack,0.0,0.0,2603
+p22_s147,train,False,Gaussian,Seeded region growing,0.0,0.0,1954
+p22_s147,train,False,Gaussian,Geodesic active contour,0.0,0.0,2684
+p22_s147,train,False,HE,Niblack,0.0,0.0,2898
+p22_s147,train,False,HE,Seeded region growing,0.0,0.0,2018
+p22_s147,train,False,HE,Geodesic active contour,0.0,0.0,2008
+p22_s147,train,False,CLAHE,Niblack,0.0,0.0,2854
+p22_s147,train,False,CLAHE,Seeded region growing,0.0,0.0,1945
+p22_s147,train,False,CLAHE,Geodesic active contour,0.0,0.0,2896
+p22_s147,train,False,butterworth,Niblack,0.0,0.0,2289
+p22_s147,train,False,butterworth,Seeded region growing,0.0,0.0,1429
+p22_s147,train,False,butterworth,Geodesic active contour,0.0,0.0,2351
+p22_s147,train,False,bilateral+HE,Niblack,0.0,0.0,2617
+p22_s147,train,False,bilateral+HE,Seeded region growing,0.0,0.0,1487
+p22_s147,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,1331
+p22_s147,train,False,bilateral+CLAHE,Niblack,0.0,0.0,2900
+p22_s147,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,2146
+p22_s147,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2857
+p22_s147,train,False,Gaussian+HE,Niblack,0.0,0.0,2622
+p22_s147,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,1534
+p22_s147,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,1255
+p22_s147,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,3069
+p22_s147,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,2243
+p22_s147,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,3138
+p22_s148,train,False,unenhanced,Niblack,0.0,0.0,2811
+p22_s148,train,False,unenhanced,Seeded region growing,0.0,0.0,2106
+p22_s148,train,False,unenhanced,Geodesic active contour,0.0,0.0,2726
+p22_s148,train,False,bilateral,Niblack,0.0,0.0,2775
+p22_s148,train,False,bilateral,Seeded region growing,0.0,0.0,2120
+p22_s148,train,False,bilateral,Geodesic active contour,0.0,0.0,2617
+p22_s148,train,False,Gaussian,Niblack,0.0,0.0,2834
+p22_s148,train,False,Gaussian,Seeded region growing,0.0,0.0,2208
+p22_s148,train,False,Gaussian,Geodesic active contour,0.0,0.0,2736
+p22_s148,train,False,HE,Niblack,0.0,0.0,2693
+p22_s148,train,False,HE,Seeded region growing,0.0,0.0,1811
+p22_s148,train,False,HE,Geodesic active contour,0.0,0.0,2138
+p22_s148,train,False,CLAHE,Niblack,0.0,0.0,2769
+p22_s148,train,False,CLAHE,Seeded region growing,0.0,0.0,1941
+p22_s148,train,False,CLAHE,Geodesic active contour,0.0,0.0,2625
+p22_s148,train,False,butterworth,Niblack,0.0,0.0,2722
+p22_s148,train,False,butterworth,Seeded region growing,0.0,0.0,1790
+p22_s148,train,False,butterworth,Geodesic active contour,0.0,0.0,2678
+p22_s148,train,False,bilateral+HE,Niblack,0.0,0.0,2573
+p22_s148,train,False,bilateral+HE,Seeded region growing,0.0,0.0,1739
+p22_s148,train,False,bilateral+HE,Geodesic active contour,0.0,0.0,2033
+p22_s148,train,False,bilateral+CLAHE,Niblack,0.0,0.0,2870
+p22_s148,train,False,bilateral+CLAHE,Seeded region growing,0.0,0.0,2228
+p22_s148,train,False,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2758
+p22_s148,train,False,Gaussian+HE,Niblack,0.0,0.0,2617
+p22_s148,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,1820
+p22_s148,train,False,Gaussian+HE,Geodesic active contour,0.0,0.0,2215
+p22_s148,train,False,Gaussian+CLAHE,Niblack,0.0,0.0,2984
+p22_s148,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,2254
+p22_s148,train,False,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,2852
+p8_s475,extra,True,unenhanced,Niblack,0.04427171341669483,0.02263694487644721,5785
+p8_s475,extra,True,unenhanced,Seeded region growing,0.0857434501531133,0.04479203697120512,2806
+p8_s475,extra,True,unenhanced,Geodesic active contour,0.0540091400083091,0.02775405636208369,4681
+p8_s475,extra,True,bilateral,Niblack,0.04407806191117093,0.022535695854120075,5811
+p8_s475,extra,True,bilateral,Seeded region growing,0.0784196348398683,0.040809968847352024,3208
+p8_s475,extra,True,bilateral,Geodesic active contour,0.06210577389616691,0.03204807210816224,3989
+p8_s475,extra,True,Gaussian,Niblack,0.04337030292997848,0.022165820642978003,5908
+p8_s475,extra,True,Gaussian,Seeded region growing,0.07905853952926976,0.04115614200439836,3181
+p8_s475,extra,True,Gaussian,Geodesic active contour,0.05802276277616603,0.029878188922086876,4348
+p8_s475,extra,True,HE,Niblack,0.03782301140464848,0.019276044732195408,6794
+p8_s475,extra,True,HE,Seeded region growing,0.07453769559032716,0.03871158392434988,3382
+p8_s475,extra,True,HE,Geodesic active contour,0.04042917120199036,0.020631645770512616,6298
+p8_s475,extra,True,CLAHE,Niblack,0.04390150792135904,0.022443403590944575,5106
+p8_s475,extra,True,CLAHE,Seeded region growing,0.0,0.0,1758
+p8_s475,extra,True,CLAHE,Geodesic active contour,0.06364404393128696,0.032867946480511924,3418
+p8_s475,extra,True,butterworth,Niblack,0.044511378848728245,0.022762279650864282,5843
+p8_s475,extra,True,butterworth,Seeded region growing,0.0748936170212766,0.038903625110521665,3392
+p8_s475,extra,True,butterworth,Geodesic active contour,0.07085146053449347,0.03672680412371134,3085
+p8_s475,extra,True,bilateral+HE,Niblack,0.035763035763035765,0.01820708825573315,7193
+p8_s475,extra,True,bilateral+HE,Seeded region growing,0.07109905020352782,0.03685987619583568,3552
+p8_s475,extra,True,bilateral+HE,Geodesic active contour,0.04743833017077799,0.024295432458697766,5137
+p8_s475,extra,True,bilateral+CLAHE,Niblack,0.034268499340990397,0.01743295019157088,5178
+p8_s475,extra,True,bilateral+CLAHE,Seeded region growing,0.0,0.0,1643
+p8_s475,extra,True,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2401
+p8_s475,extra,True,Gaussian+HE,Niblack,0.035704551648950665,0.018176772582211738,7205
+p8_s475,extra,True,Gaussian+HE,Seeded region growing,0.07225592939878654,0.03748211731044349,3493
+p8_s475,extra,True,Gaussian+HE,Geodesic active contour,0.06530825496342738,0.033756413718606534,3695
+p8_s475,extra,True,Gaussian+CLAHE,Niblack,0.030886482150020055,0.01568547565695661,4853
+p8_s475,extra,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1530
+p8_s475,extra,True,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,1993
+p8_s476,extra,True,unenhanced,Niblack,0.0654460459680561,0.03383004430124849,4966
+p8_s476,extra,True,unenhanced,Seeded region growing,0.1368726669431771,0.07346393588601959,2243
+p8_s476,extra,True,unenhanced,Geodesic active contour,0.07663197729422895,0.03984259714707329,4060
+p8_s476,extra,True,bilateral,Niblack,0.06699900299102692,0.03466061481328657,4847
+p8_s476,extra,True,bilateral,Seeded region growing,0.12704450361354128,0.06783103168155971,2461
+p8_s476,extra,True,bilateral,Geodesic active contour,0.08417600437277944,0.043937232524964336,3491
+p8_s476,extra,True,Gaussian,Niblack,0.06492753623188406,0.033553025763930495,5007
+p8_s476,extra,True,Gaussian,Seeded region growing,0.11781405251951739,0.06259426847662142,2650
+p8_s476,extra,True,Gaussian,Geodesic active contour,0.08093716719914804,0.042175360710321866,3588
+p8_s476,extra,True,HE,Niblack,0.0551543007222587,0.02835921674544227,5924
+p8_s476,extra,True,HE,Seeded region growing,0.11678832116788321,0.06201550387596899,2709
+p8_s476,extra,True,HE,Geodesic active contour,0.061200923787528866,0.03156640857653365,5028
+p8_s476,extra,True,CLAHE,Niblack,0.06517651974096511,0.03368602893543511,4619
+p8_s476,extra,True,CLAHE,Seeded region growing,0.07870081199250469,0.04096228868660598,1433
+p8_s476,extra,True,CLAHE,Geodesic active contour,0.09859154929577464,0.05185185185185185,2814
+p8_s476,extra,True,butterworth,Niblack,0.06693227091633466,0.03462489694971146,4852
+p8_s476,extra,True,butterworth,Seeded region growing,0.12632375189107414,0.06742026645135245,2476
+p8_s476,extra,True,butterworth,Geodesic active contour,0.12121212121212122,0.06451612903225806,2373
+p8_s476,extra,True,bilateral+HE,Niblack,0.05309734513274336,0.02727272727272727,6160
+p8_s476,extra,True,bilateral+HE,Seeded region growing,0.11674239776301992,0.061989606533036375,2693
+p8_s476,extra,True,bilateral+HE,Geodesic active contour,0.06836461126005362,0.03539208882720333,4308
+p8_s476,extra,True,bilateral+CLAHE,Niblack,0.050514081358962896,0.025911488190781932,4306
+p8_s476,extra,True,bilateral+CLAHE,Seeded region growing,0.0,0.0,1273
+p8_s476,extra,True,bilateral+CLAHE,Geodesic active contour,0.0,0.0,1282
+p8_s476,extra,True,Gaussian+HE,Niblack,0.053240373950245605,0.027348201204623147,6143
+p8_s476,extra,True,Gaussian+HE,Seeded region growing,0.11279229711141678,0.0597667638483965,2740
+p8_s476,extra,True,Gaussian+HE,Geodesic active contour,0.08942390369733448,0.046804680468046804,3321
+p8_s476,extra,True,Gaussian+CLAHE,Niblack,0.04434285714285714,0.022674146797568958,4207
+p8_s476,extra,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1179
+p8_s476,extra,True,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,463
+p8_s477,extra,True,unenhanced,Niblack,0.062279427029271334,0.03214056138847225,4663
+p8_s477,extra,True,unenhanced,Seeded region growing,0.11397058823529412,0.06042884990253411,2022
+p8_s477,extra,True,unenhanced,Geodesic active contour,0.10619469026548672,0.056074766355140186,2671
+p8_s477,extra,True,bilateral,Niblack,0.06248698187877526,0.03225112878950763,4647
+p8_s477,extra,True,bilateral,Seeded region growing,0.11230175739391342,0.059491371480472295,2179
+p8_s477,extra,True,bilateral,Geodesic active contour,0.11759581881533102,0.06247107820453494,2142
+p8_s477,extra,True,Gaussian,Niblack,0.06096807415036045,0.031442532398555344,4701
+p8_s477,extra,True,Gaussian,Seeded region growing,0.10094876660341556,0.05315747402078337,2481
+p8_s477,extra,True,Gaussian,Geodesic active contour,0.1163979551710578,0.061795407098121084,2389
+p8_s477,extra,True,HE,Niblack,0.05123883364233946,0.026293028887735687,5779
+p8_s477,extra,True,HE,Seeded region growing,0.1125506072874494,0.05963105963105963,2316
+p8_s477,extra,True,HE,Geodesic active contour,0.06364022061943148,0.03286590709903593,4560
+p8_s477,extra,True,CLAHE,Niblack,0.04884856943475227,0.02503576537911302,4145
+p8_s477,extra,True,CLAHE,Seeded region growing,0.05559232296492389,0.02859087814840027,1357
+p8_s477,extra,True,CLAHE,Geodesic active contour,0.03456328818309201,0.01758555133079848,1987
+p8_s477,extra,True,butterworth,Niblack,0.06302611698683358,0.03253844439491865,4479
+p8_s477,extra,True,butterworth,Seeded region growing,0.1093687173301166,0.0578477243726074,2333
+p8_s477,extra,True,butterworth,Geodesic active contour,0.2392086330935252,0.13585291113381,958
+p8_s477,extra,True,bilateral+HE,Niblack,0.04849068721901092,0.024847786736876747,6074
+p8_s477,extra,True,bilateral+HE,Seeded region growing,0.03668261562998405,0.01868399675060926,2354
+p8_s477,extra,True,bilateral+HE,Geodesic active contour,0.09336297237218165,0.048967355096602265,2995
+p8_s477,extra,True,bilateral+CLAHE,Niblack,0.024627042386928723,0.012467034284344283,4069
+p8_s477,extra,True,bilateral+CLAHE,Seeded region growing,0.0,0.0,1191
+p8_s477,extra,True,bilateral+CLAHE,Geodesic active contour,0.0,0.0,1002
+p8_s477,extra,True,Gaussian+HE,Niblack,0.04905166775670373,0.025142474019443514,5962
+p8_s477,extra,True,Gaussian+HE,Seeded region growing,0.03759705762157744,0.019158683881715953,2293
+p8_s477,extra,True,Gaussian+HE,Geodesic active contour,0.10067114093959731,0.053003533568904596,2826
+p8_s477,extra,True,Gaussian+CLAHE,Niblack,0.018437900128040974,0.009304729904368054,3751
+p8_s477,extra,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1060
+p8_s477,extra,True,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,494
+p8_s478,extra,True,unenhanced,Niblack,0.05555555555555555,0.02857142857142857,4893
+p8_s478,extra,True,unenhanced,Seeded region growing,0.11021619330224672,0.05832211754149843,2212
+p8_s478,extra,True,unenhanced,Geodesic active contour,0.0757370841222613,0.03935901040202418,3550
+p8_s478,extra,True,bilateral,Niblack,0.05770012190166599,0.029707112970711297,4775
+p8_s478,extra,True,bilateral,Seeded region growing,0.10014947683109118,0.05271439811172305,2529
+p8_s478,extra,True,bilateral,Geodesic active contour,0.10245310245310245,0.05399239543726236,2625
+p8_s478,extra,True,Gaussian,Niblack,0.05652435357787132,0.029084158415841586,4842
+p8_s478,extra,True,Gaussian,Seeded region growing,0.09147609147609148,0.04793028322440087,2739
+p8_s478,extra,True,Gaussian,Geodesic active contour,0.06157561122849381,0.031765805045157275,3166
+p8_s478,extra,True,HE,Niblack,0.04849101390301797,0.02484795829713293,5751
+p8_s478,extra,True,HE,Seeded region growing,0.10007358351729213,0.052672347017815646,2571
+p8_s478,extra,True,HE,Geodesic active contour,0.05690409868682849,0.029285275445422896,4879
+p8_s478,extra,True,CLAHE,Niblack,0.05032618825722274,0.02581261950286807,4145
+p8_s478,extra,True,CLAHE,Seeded region growing,0.08599348534201955,0.044928522804629,1388
+p8_s478,extra,True,CLAHE,Geodesic active contour,0.09523809523809523,0.05,1533
+p8_s478,extra,True,butterworth,Niblack,0.062062937062937064,0.032025259359494816,4429
+p8_s478,extra,True,butterworth,Seeded region growing,0.08856088560885608,0.04633204633204633,2834
+p8_s478,extra,True,butterworth,Geodesic active contour,0.09214795587280987,0.04829931972789116,2935
+p8_s478,extra,True,bilateral+HE,Niblack,0.04768211920529802,0.024423337856173677,5893
+p8_s478,extra,True,bilateral+HE,Seeded region growing,0.07758919293384135,0.04036036036036036,2740
+p8_s478,extra,True,bilateral+HE,Geodesic active contour,0.07309644670050762,0.037934668071654375,3793
+p8_s478,extra,True,bilateral+CLAHE,Niblack,0.03596631003869793,0.018312471024571165,4246
+p8_s478,extra,True,bilateral+CLAHE,Seeded region growing,0.0,0.0,1081
+p8_s478,extra,True,bilateral+CLAHE,Geodesic active contour,0.0,0.0,483
+p8_s478,extra,True,Gaussian+HE,Niblack,0.04615634649764343,0.023623357178506072,6006
+p8_s478,extra,True,Gaussian+HE,Seeded region growing,0.07258330583965687,0.03765833618623759,2884
+p8_s478,extra,True,Gaussian+HE,Geodesic active contour,0.07219115404168785,0.037447257383966245,3787
+p8_s478,extra,True,Gaussian+CLAHE,Niblack,0.03752436647173489,0.019120933697541594,3957
+p8_s478,extra,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,1047
+p8_s478,extra,True,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,483
+p8_s479,extra,True,unenhanced,Niblack,0.034482758620689655,0.017543859649122806,8204
+p8_s479,extra,True,unenhanced,Seeded region growing,0.039603960396039604,0.020202020202020204,6316
+p8_s479,extra,True,unenhanced,Geodesic active contour,0.0344559585492228,0.01752998550151575,7572
+p8_s479,extra,True,bilateral,Niblack,0.03475742215785663,0.017686072218128224,8138
+p8_s479,extra,True,bilateral,Seeded region growing,0.039623717217787915,0.020212301875817944,6868
+p8_s479,extra,True,bilateral,Geodesic active contour,0.03867243867243867,0.01971748087110065,6782
+p8_s479,extra,True,Gaussian,Niblack,0.03410705826622454,0.017349397590361446,8296
+p8_s479,extra,True,Gaussian,Seeded region growing,0.0383871858602596,0.019569196114317892,7094
+p8_s479,extra,True,Gaussian,Geodesic active contour,0.038702167903390074,0.01973293768545994,6725
+p8_s479,extra,True,HE,Niblack,0.030752802989855846,0.015616527491595271,9217
+p8_s479,extra,True,HE,Seeded region growing,0.03684950773558369,0.018770597506806132,6962
+p8_s479,extra,True,HE,Geodesic active contour,0.031054461181923523,0.015772128060263655,8482
+p8_s479,extra,True,CLAHE,Niblack,0.03648190045248869,0.01857986461183926,6924
+p8_s479,extra,True,CLAHE,Seeded region growing,0.050110864745011086,0.02569934045940414,4362
+p8_s479,extra,True,CLAHE,Geodesic active contour,0.04570273003033367,0.023385761589403975,4797
+p8_s479,extra,True,butterworth,Niblack,0.0345252774352651,0.01756587202007528,7962
+p8_s479,extra,True,butterworth,Seeded region growing,0.036177851422259044,0.018422162846294474,7094
+p8_s479,extra,True,butterworth,Geodesic active contour,0.03880121615752136,0.019784438210541856,6759
+p8_s479,extra,True,bilateral+HE,Niblack,0.029533731162132093,0.01498819423057181,9739
+p8_s479,extra,True,bilateral+HE,Seeded region growing,0.03589177250138045,0.018273826258082652,7096
+p8_s479,extra,True,bilateral+HE,Geodesic active contour,0.03394360550581318,0.017264817835780315,7335
+p8_s479,extra,True,bilateral+CLAHE,Niblack,0.03291697281410728,0.01673390109069177,6657
+p8_s479,extra,True,bilateral+CLAHE,Seeded region growing,0.0,0.0,3846
+p8_s479,extra,True,bilateral+CLAHE,Geodesic active contour,0.045817140519533645,0.02344567720326565,4741
+p8_s479,extra,True,Gaussian+HE,Niblack,0.02890405459654757,0.014663951120162933,9816
+p8_s479,extra,True,Gaussian+HE,Seeded region growing,0.03467128950526737,0.01764147102727643,7351
+p8_s479,extra,True,Gaussian+HE,Geodesic active contour,0.03553299492385787,0.01808785529715762,7338
+p8_s479,extra,True,Gaussian+CLAHE,Niblack,0.03304347826086956,0.016799292661361626,6752
+p8_s479,extra,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,3796
+p8_s479,extra,True,Gaussian+CLAHE,Geodesic active contour,0.06767586821015138,0.035023041474654376,3221
+p8_s480,extra,True,unenhanced,Niblack,0.03624841571609633,0.01845875822899187,7729
+p8_s480,extra,True,unenhanced,Seeded region growing,0.042826552462526764,0.02188183807439825,5910
+p8_s480,extra,True,unenhanced,Geodesic active contour,0.038751958968514036,0.01975882609327328,6858
+p8_s480,extra,True,bilateral,Niblack,0.03811276120383756,0.01942658092175777,7448
+p8_s480,extra,True,bilateral,Seeded region growing,0.041253101736972705,0.021060965954077592,6287
+p8_s480,extra,True,bilateral,Geodesic active contour,0.045629927864452274,0.02334763948497854,5800
+p8_s480,extra,True,Gaussian,Niblack,0.03712237583205325,0.018912221207773576,7651
+p8_s480,extra,True,Gaussian,Seeded region growing,0.03869047619047619,0.019726858877086494,6559
+p8_s480,extra,True,Gaussian,Geodesic active contour,0.045965927354548373,0.023523605856226353,6061
+p8_s480,extra,True,HE,Niblack,0.032511210762331835,0.016524216524216526,8759
+p8_s480,extra,True,HE,Seeded region growing,0.041666666666666664,0.02127659574468085,6415
+p8_s480,extra,True,HE,Geodesic active contour,0.03195252767317129,0.016235648846109244,8602
+p8_s480,extra,True,CLAHE,Niblack,0.031176714029521314,0.015835201793721974,7088
+p8_s480,extra,True,CLAHE,Seeded region growing,0.033905768383971815,0.017245240761478164,4381
+p8_s480,extra,True,CLAHE,Geodesic active contour,0.04213873981315842,0.02152284263959391,4870
+p8_s480,extra,True,butterworth,Niblack,0.03816691304932133,0.019454719824633513,7280
+p8_s480,extra,True,butterworth,Seeded region growing,0.0392993145468393,0.020043505282784337,6404
+p8_s480,extra,True,butterworth,Geodesic active contour,0.049606299212598425,0.025433992733144933,4919
+p8_s480,extra,True,bilateral+HE,Niblack,0.03177988695744908,0.016146510619852623,9216
+p8_s480,extra,True,bilateral+HE,Seeded region growing,0.03929273084479371,0.02004008016032064,6456
+p8_s480,extra,True,bilateral+HE,Geodesic active contour,0.0429438767954983,0.021943099273607748,6592
+p8_s480,extra,True,bilateral+CLAHE,Niblack,0.01841055538508745,0.009290802105915144,6357
+p8_s480,extra,True,bilateral+CLAHE,Seeded region growing,0.0,0.0,3759
+p8_s480,extra,True,bilateral+CLAHE,Geodesic active contour,0.0,0.0,2991
+p8_s480,extra,True,Gaussian+HE,Niblack,0.03170212765957447,0.016106366879256297,9239
+p8_s480,extra,True,Gaussian+HE,Seeded region growing,0.03869992441421013,0.01973177123477725,6454
+p8_s480,extra,True,Gaussian+HE,Geodesic active contour,0.042096341291142814,0.0215007215007215,6918
+p8_s480,extra,True,Gaussian+CLAHE,Niblack,0.020814748736247397,0.010516826923076924,6565
+p8_s480,extra,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,3713
+p8_s480,extra,True,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,3093
+p8_s481,extra,True,unenhanced,Niblack,0.06647714848020993,0.03438136168287718,4412
+p8_s481,extra,True,unenhanced,Seeded region growing,0.1396508728179551,0.07506702412868632,1844
+p8_s481,extra,True,unenhanced,Geodesic active contour,0.09721733004579076,0.05109218807848945,2678
+p8_s481,extra,True,bilateral,Niblack,0.07028753993610223,0.03642384105960265,4221
+p8_s481,extra,True,bilateral,Seeded region growing,0.13730196831493038,0.07371134020618557,1922
+p8_s481,extra,True,bilateral,Geodesic active contour,0.18120805369127516,0.0996309963099631,1329
+p8_s481,extra,True,Gaussian,Niblack,0.06741081199387175,0.03488108720271801,4408
+p8_s481,extra,True,Gaussian,Seeded region growing,0.12059447983014862,0.06416629010393131,2194
+p8_s481,extra,True,Gaussian,Geodesic active contour,0.1834360027378508,0.10097965335342879,1300
+p8_s481,extra,True,HE,Niblack,0.05688954562246029,0.029277566539923954,5253
+p8_s481,extra,True,HE,Seeded region growing,0.13649025069637882,0.07324364723467862,1993
+p8_s481,extra,True,HE,Geodesic active contour,0.06821140328039572,0.035309973045822104,3680
+p8_s481,extra,True,CLAHE,Niblack,0.05263157894736842,0.02702702702702703,3449
+p8_s481,extra,True,CLAHE,Seeded region growing,0.0,0.0,965
+p8_s481,extra,True,CLAHE,Geodesic active contour,0.0,0.0,507
+p8_s481,extra,True,butterworth,Niblack,0.07468683526353108,0.03879204517554628,4070
+p8_s481,extra,True,butterworth,Seeded region growing,0.10333790580704161,0.05448408871745419,2026
+p8_s481,extra,True,butterworth,Geodesic active contour,0.2687830687830688,0.1552567237163814,784
+p8_s481,extra,True,bilateral+HE,Niblack,0.054484344595789845,0.028005091834879068,5492
+p8_s481,extra,True,bilateral+HE,Seeded region growing,0.11810639336261591,0.06275933609958506,1888
+p8_s481,extra,True,bilateral+HE,Geodesic active contour,0.16098081023454158,0.08753623188405797,1715
+p8_s481,extra,True,bilateral+CLAHE,Niblack,0.023218142548596114,0.011745424747336794,3543
+p8_s481,extra,True,bilateral+CLAHE,Seeded region growing,0.0,0.0,935
+p8_s481,extra,True,bilateral+CLAHE,Geodesic active contour,0.0,0.0,489
+p8_s481,extra,True,Gaussian+HE,Niblack,0.05353728489483748,0.0275049115913556,5592
+p8_s481,extra,True,Gaussian+HE,Seeded region growing,0.11054813450023031,0.05850804485616772,2010
+p8_s481,extra,True,Gaussian+HE,Geodesic active contour,0.1601708489054992,0.08705745792222867,1712
+p8_s481,extra,True,Gaussian+CLAHE,Niblack,0.019807748325080105,0.010002942041776994,3272
+p8_s481,extra,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,777
+p8_s481,extra,True,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,494
+p8_s482,extra,True,unenhanced,Niblack,0.06415822479498312,0.03314228756541241,3999
+p8_s482,extra,True,unenhanced,Seeded region growing,0.13599568267674042,0.07295888824551244,1706
+p8_s482,extra,True,unenhanced,Geodesic active contour,0.11543876114500234,0.061254980079681276,1984
+p8_s482,extra,True,bilateral,Niblack,0.06560587515299877,0.03391546443938243,3938
+p8_s482,extra,True,bilateral,Seeded region growing,0.12668329177057355,0.06762513312034078,1858
+p8_s482,extra,True,bilateral,Geodesic active contour,0.15308641975308643,0.08288770053475936,1473
+p8_s482,extra,True,Gaussian,Niblack,0.06352216164968003,0.03280293757649939,4072
+p8_s482,extra,True,Gaussian,Seeded region growing,0.11446597566471384,0.0607074569789675,2072
+p8_s482,extra,True,Gaussian,Geodesic active contour,0.1440185830429733,0.07759699624530664,1575
+p8_s482,extra,True,HE,Niblack,0.05369928400954654,0.027590435315757205,4881
+p8_s482,extra,True,HE,Seeded region growing,0.11813186813186813,0.06277372262773723,2037
+p8_s482,extra,True,HE,Geodesic active contour,0.05771848625102096,0.02971684889262686,3526
+p8_s482,extra,True,CLAHE,Niblack,0.05421160011658409,0.02786099460754943,3284
+p8_s482,extra,True,CLAHE,Seeded region growing,0.0,0.0,911
+p8_s482,extra,True,CLAHE,Geodesic active contour,0.0,0.0,578
+p8_s482,extra,True,butterworth,Niblack,0.06929450163193572,0.03589076723016905,3836
+p8_s482,extra,True,butterworth,Seeded region growing,0.11894882434301521,0.06323529411764706,2022
+p8_s482,extra,True,butterworth,Geodesic active contour,0.1657142857142857,0.09034267912772585,1253
+p8_s482,extra,True,bilateral+HE,Niblack,0.05112668055292558,0.026233968130586864,5134
+p8_s482,extra,True,bilateral+HE,Seeded region growing,0.08624229979466119,0.045064377682403435,1801
+p8_s482,extra,True,bilateral+HE,Geodesic active contour,0.16655823031880287,0.0908445706174592,1390
+p8_s482,extra,True,bilateral+CLAHE,Niblack,0.0196078431372549,0.009900990099009901,3321
+p8_s482,extra,True,bilateral+CLAHE,Seeded region growing,0.0,0.0,757
+p8_s482,extra,True,bilateral+CLAHE,Geodesic active contour,0.0,0.0,269
+p8_s482,extra,True,Gaussian+HE,Niblack,0.05082831325301205,0.02607687850106239,5165
+p8_s482,extra,True,Gaussian+HE,Seeded region growing,0.0851063829787234,0.044444444444444446,1827
+p8_s482,extra,True,Gaussian+HE,Geodesic active contour,0.16850291639662995,0.09200283085633404,1396
+p8_s482,extra,True,Gaussian+CLAHE,Niblack,0.021449275362318842,0.010840902431878113,3303
+p8_s482,extra,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,724
+p8_s482,extra,True,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,267
+p8_s483,extra,True,unenhanced,Niblack,0.0615890926187118,0.03177298083919476,4113
+p8_s483,extra,True,unenhanced,Seeded region growing,0.12790697674418605,0.06832298136645963,1751
+p8_s483,extra,True,unenhanced,Geodesic active contour,0.1617161716171617,0.08797127468581688,1071
+p8_s483,extra,True,bilateral,Niblack,0.06510480887792848,0.033647718582717305,3914
+p8_s483,extra,True,bilateral,Seeded region growing,0.11982464685825621,0.06373056994818653,1912
+p8_s483,extra,True,bilateral,Geodesic active contour,0.21656050955414013,0.12142857142857143,801
+p8_s483,extra,True,Gaussian,Niblack,0.06269294704345761,0.03236087276293209,4070
+p8_s483,extra,True,Gaussian,Seeded region growing,0.10422049956933678,0.05497501135847342,2181
+p8_s483,extra,True,Gaussian,Geodesic active contour,0.20996818663838812,0.11729857819905214,802
+p8_s483,extra,True,HE,Niblack,0.053176930596285435,0.02731472183169311,4974
+p8_s483,extra,True,HE,Seeded region growing,0.1170018281535649,0.062135922330097085,2047
+p8_s483,extra,True,HE,Geodesic active contour,0.06344485749690211,0.032761709751727666,3894
+p8_s483,extra,True,CLAHE,Niblack,0.054490413723511606,0.028008298755186723,2832
+p8_s483,extra,True,CLAHE,Seeded region growing,0.0,0.0,884
+p8_s483,extra,True,CLAHE,Geodesic active contour,0.050697084917617236,0.02600780234070221,648
+p8_s483,extra,True,butterworth,Niblack,0.07177549919050188,0.037223621606493146,3565
+p8_s483,extra,True,butterworth,Seeded region growing,0.11692015209125475,0.06208985360928824,1963
+p8_s483,extra,True,butterworth,Geodesic active contour,0.28450704225352114,0.16584564860426929,569
+p8_s483,extra,True,bilateral+HE,Niblack,0.05240346729708432,0.026906736799514466,4935
+p8_s483,extra,True,bilateral+HE,Seeded region growing,0.12242849974912193,0.06520577231427044,1852
+p8_s483,extra,True,bilateral+HE,Geodesic active contour,0.15138971023063277,0.0818937939859245,1550
+p8_s483,extra,True,bilateral+CLAHE,Niblack,0.029830957905203844,0.015141318977119785,2876
+p8_s483,extra,True,bilateral+CLAHE,Seeded region growing,0.0,0.0,713
+p8_s483,extra,True,bilateral+CLAHE,Geodesic active contour,0.0,0.0,567
+p8_s483,extra,True,Gaussian+HE,Niblack,0.05107370864770749,0.026206075044669448,5028
+p8_s483,extra,True,Gaussian+HE,Seeded region growing,0.12097174020823004,0.06437994722955145,1876
+p8_s483,extra,True,Gaussian+HE,Geodesic active contour,0.16296296296296298,0.08870967741935484,1479
+p8_s483,extra,True,Gaussian+CLAHE,Niblack,0.028124001278363696,0.01426256077795786,2988
+p8_s483,extra,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,676
+p8_s483,extra,True,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,340
+p8_s484,extra,True,unenhanced,Niblack,0.07089201877934272,0.03674860063275736,4101
+p8_s484,extra,True,unenhanced,Seeded region growing,0.13631937682570594,0.07314524555903866,1895
+p8_s484,extra,True,unenhanced,Geodesic active contour,0.08313397129186603,0.04336973478939157,3185
+p8_s484,extra,True,bilateral,Niblack,0.07249466950959488,0.03761061946902655,4062
+p8_s484,extra,True,bilateral,Seeded region growing,0.12810103743797926,0.06843373493975903,2058
+p8_s484,extra,True,bilateral,Geodesic active contour,0.22058823529411764,0.12396694214876033,929
+p8_s484,extra,True,Gaussian,Niblack,0.06977277943539133,0.0361474435196195,4198
+p8_s484,extra,True,Gaussian,Seeded region growing,0.11639344262295082,0.06179286335944299,2281
+p8_s484,extra,True,Gaussian,Geodesic active contour,0.259656652360515,0.14919852034525277,773
+p8_s484,extra,True,HE,Niblack,0.06036848294786358,0.03112368633791431,4943
+p8_s484,extra,True,HE,Seeded region growing,0.12569474134245404,0.06706204379562043,2180
+p8_s484,extra,True,HE,Geodesic active contour,0.07005917159763314,0.03630120186411577,4066
+p8_s484,extra,True,CLAHE,Niblack,0.07545787545787545,0.03920822230681385,2571
+p8_s484,extra,True,CLAHE,Seeded region growing,0.0,0.0,959
+p8_s484,extra,True,CLAHE,Geodesic active contour,0.27146814404432135,0.15705128205128205,563
+p8_s484,extra,True,butterworth,Niblack,0.07669172932330827,0.0398749022673964,3831
+p8_s484,extra,True,butterworth,Seeded region growing,0.12846458424989002,0.0686412787964269,2114
+p8_s484,extra,True,butterworth,Geodesic active contour,0.28205128205128205,0.16417910447761194,699
+p8_s484,extra,True,bilateral+HE,Niblack,0.05986394557823129,0.030855539971949508,4986
+p8_s484,extra,True,bilateral+HE,Seeded region growing,0.12805158912943343,0.06840551181102363,2012
+p8_s484,extra,True,bilateral+HE,Geodesic active contour,0.15969162995594713,0.08677438659485338,1657
+p8_s484,extra,True,bilateral+CLAHE,Niblack,0.04775086505190312,0.02445941155618575,2731
+p8_s484,extra,True,bilateral+CLAHE,Seeded region growing,0.0,0.0,713
+p8_s484,extra,True,bilateral+CLAHE,Geodesic active contour,0.0,0.0,588
+p8_s484,extra,True,Gaussian+HE,Niblack,0.059898872034227925,0.030874097834803528,4983
+p8_s484,extra,True,Gaussian+HE,Seeded region growing,0.1267092069279854,0.06763990267639902,2035
+p8_s484,extra,True,Gaussian+HE,Geodesic active contour,0.15789473684210525,0.08571428571428572,1779
+p8_s484,extra,True,Gaussian+CLAHE,Niblack,0.04172461752433936,0.02130681818181818,2717
+p8_s484,extra,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,678
+p8_s484,extra,True,Gaussian+CLAHE,Geodesic active contour,0.0,0.0,538

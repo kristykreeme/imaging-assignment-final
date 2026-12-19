@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiTS CAD · liver and tumour pipeline</title>
+<style>
+  :root {
+    --ink:#0f1d26; --muted:#5c6b76; --faint:#8a97a1; --line:#e2e7eb; --bg:#f4f6f8; --card:#fff;
+    --teal:#0e7c74; --teal-soft:#e3f2f0; --red:#cf2e2e; --red-soft:#fbe9e9; --green:#1b8a4c; --green-soft:#e6f4ec;
+    --radius:14px;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:var(--ink); color:#fff; padding:14px 32px; display:flex; align-items:center; gap:16px; }
+  header .brand { font-weight:750; font-size:18px; letter-spacing:.2px; }
+  header .brand span { color:#7fd6cc; }
+  header .live { margin-left:auto; font-size:13px; background:rgba(255,255,255,.1); padding:5px 12px; border-radius:999px; }
+  header .live::before { content:''; display:inline-block; width:8px; height:8px; border-radius:50%; background:#3ddc97; margin-right:8px; }
+  main { max-width:1440px; margin:0 auto; padding:24px 32px 60px; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 12px; font-weight:650; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:20px; }
+  .setup { display:grid; grid-template-columns: 1fr 1.3fr; gap:18px; margin-bottom:22px; }
+  .members { display:grid; grid-template-columns:1fr; gap:10px; }
+  .member { font:inherit; color:inherit; text-align:left; border:1.5px solid var(--line); border-radius:12px; padding:12px 14px; cursor:pointer; transition:.15s; background:#fff; }
+  .member:hover { border-color:#b9c6cf; }
+  .member.on { border-color:var(--teal); background:var(--teal-soft); box-shadow:0 0 0 3px rgba(14,124,116,.12); }
+  .member .name { font-weight:700; font-size:16px; }
+  .member .tag { font-size:11.5px; font-weight:700; border-radius:999px; padding:2px 9px; margin-left:8px; vertical-align:2px; }
+  .tag.liver { background:#e7eefc; color:#2a55b8; } .tag.tumour { background:var(--red-soft); color:var(--red); }
+  .member .algo { font-size:12.5px; color:var(--muted); margin-top:4px; line-height:1.4; }
+  .drop { border:2px dashed #c3ced6; border-radius:12px; padding:18px; text-align:center; cursor:pointer; transition:.15s; display:block; }
+  .drop:hover, .drop.over { border-color:var(--teal); background:var(--teal-soft); }
+  .drop input { display:none; }
+  .drop .big { font-weight:650; font-size:15px; }
+  .drop .hint { font-size:12.5px; color:var(--muted); margin-top:4px; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 0; max-height:58px; overflow:auto; }
+  .chip { font-size:12px; background:#eef2f5; border-radius:6px; padding:2px 8px; color:var(--muted); }
+  .run { width:100%; margin-top:14px; padding:13px; font-size:16px; font-weight:700; border:0; border-radius:10px; background:var(--teal); color:#fff; cursor:pointer; }
+  .run:disabled { background:#9bbfbb; cursor:default; }
+  .status { font-size:13px; color:var(--muted); margin-top:10px; min-height:20px; }
+  .error { color:var(--red); font-weight:600; }
+  .kpis { display:grid; grid-template-columns:repeat(6,1fr); gap:12px; margin-bottom:18px; }
+  .kpi { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .kpi .v { font-size:28px; font-weight:750; line-height:1.15; }
+  .kpi .l { font-size:12.5px; color:var(--muted); }
+  .kpi .s { font-size:12px; color:var(--faint); margin-top:2px; }
+  .strip { display:flex; gap:12px; overflow-x:auto; padding:4px 2px 12px; margin-bottom:18px; }
+  .thumb { flex:0 0 150px; background:#fff; border:1.5px solid var(--line); border-radius:12px; padding:8px; cursor:pointer; transition:.15s; }
+  .thumb:hover { border-color:#b9c6cf; }
+  .thumb.on { border-color:var(--teal); box-shadow:0 0 0 3px rgba(14,124,116,.14); }
+  .thumb img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:8px; display:block; background:#000; }
+  .thumb .fn { font-size:12px; font-weight:600; margin-top:6px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .thumb .row { display:flex; justify-content:space-between; align-items:center; margin-top:3px; font-size:12px; color:var(--muted); }
+  .pill { display:inline-block; font-weight:750; border-radius:999px; padding:2px 10px; font-size:12px; }
+  .pill.t { background:var(--red-soft); color:var(--red); } .pill.n { background:var(--green-soft); color:var(--green); }
+  .ok { color:var(--green); font-weight:800; } .bad { color:var(--red); font-weight:800; }
+  .detail-head { display:flex; align-items:center; gap:22px; flex-wrap:wrap; }
+  .detail-head .file { font-size:20px; font-weight:750; }
+  .verdict { font-size:30px; font-weight:850; letter-spacing:.5px; padding:4px 18px; border-radius:12px; }
+  .verdict.t { background:var(--red-soft); color:var(--red); } .verdict.n { background:var(--green-soft); color:var(--green); }
+  .facts { display:flex; gap:22px; flex-wrap:wrap; color:var(--muted); font-size:14px; }
+  .facts b { color:var(--ink); }
+  .step { background:#fff; border:1px solid var(--line); border-radius:var(--radius); margin-bottom:16px; overflow:hidden; }
+  .step-head { display:flex; gap:14px; align-items:flex-start; padding:16px 20px; border-bottom:1px solid var(--line); background:#fbfcfd; }
+  .num { flex:0 0 38px; height:38px; border-radius:10px; background:var(--ink); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:17px; }
+  .step-title { font-weight:750; font-size:17px; }
+  .algo-line { font-size:13px; color:var(--muted); margin-top:2px; line-height:1.45; }
+  .metrics { display:flex; gap:10px; flex-wrap:wrap; padding:14px 20px 0; }
+  .metric { background:var(--bg); border-radius:10px; padding:8px 14px; min-width:120px; }
+  .metric .mv { font-size:20px; font-weight:750; } .metric .ml { font-size:12px; color:var(--muted); }
+  .metric.hl { background:var(--teal-soft); } .metric.hl .mv { color:var(--teal); }
+  .panels { display:grid; gap:14px; padding:14px 20px 20px; }
+  .panels.c3 { grid-template-columns:repeat(3,1fr); } .panels.c4 { grid-template-columns:repeat(4,1fr); }
+  .panel { margin:0; }
+  .panel figcaption { font-size:12.5px; font-weight:600; margin-bottom:6px; color:var(--ink); min-height:36px; }
+  .panel figcaption i { font-style:normal; color:var(--faint); font-weight:700; margin-right:4px; }
+  .panel img { width:100%; aspect-ratio:1; border-radius:8px; display:block; background:#000; }
+  .panel .none { aspect-ratio:1; border:1.5px dashed var(--line); border-radius:8px; display:flex; align-items:center; justify-content:center; color:var(--faint); font-size:13px; text-align:center; padding:12px; }
+  .overlay-wrap { padding:0 20px 20px; }
+  .tabs { display:flex; gap:6px; margin-bottom:10px; }
+  .tabs button { font:inherit; font-size:13px; border:1px solid var(--line); background:#fff; border-radius:8px; padding:6px 12px; cursor:pointer; }
+  .tabs button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .ov { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .ov img { width:100%; border-radius:10px; display:block; }
+  .legend { font-size:12.5px; color:var(--muted); margin-top:8px; }
+  .legend .r { color:var(--red); font-weight:800; } .legend .g { color:var(--green); font-weight:800; }
+  .cls { display:grid; grid-template-columns: 1fr 1.4fr; gap:18px; padding:16px 20px 20px; }
+  .cls .big { font-size:34px; font-weight:850; }
+  .cls .big.t { color:var(--red); } .cls .big.n { color:var(--green); }
+  .bar { height:8px; background:#eef2f5; border-radius:99px; overflow:hidden; margin-top:6px; width:220px; }
+  .bar div { height:100%; background:var(--teal); }
+  table.feat { border-collapse:collapse; width:100%; font-size:13.5px; }
+  table.feat td { padding:6px 4px; border-bottom:1px solid var(--line); }
+  table.feat td:last-child { text-align:right; font-variant-numeric:tabular-nums; font-weight:650; }
+  .src-tabs { display:flex; gap:6px; margin-bottom:12px; }
+  .src-tabs button { font:inherit; font-size:13.5px; font-weight:600; border:1px solid var(--line); background:#fff; border-radius:8px; padding:7px 14px; cursor:pointer; }
+  .src-tabs button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .gal { max-height:380px; overflow:auto; padding-right:4px; }
+  .gal-head { display:flex; justify-content:space-between; align-items:center; margin:10px 0 6px; font-size:13px; font-weight:700; color:var(--muted); }
+  .gal-head button { font:inherit; font-size:12px; border:0; background:none; color:var(--teal); cursor:pointer; font-weight:600; }
+  .gal-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(84px,1fr)); gap:10px; }
+  .gt { position:relative; border:2px solid transparent; border-radius:8px; cursor:pointer; padding:0; background:none; }
+  .gt img { width:100%; aspect-ratio:1; border-radius:6px; display:block; background:#000; }
+  .gt span { display:block; font-size:11px; line-height:1.3; color:var(--muted); text-align:center; padding:3px 0 2px; }
+  .gt.on { border-color:var(--teal); }
+  .gt.on::after { content:'✓'; position:absolute; top:4px; right:4px; width:20px; height:20px; border-radius:50%; background:var(--teal); color:#fff; font-size:12px; font-weight:800; display:flex; align-items:center; justify-content:center; }
+  .result { display:grid; grid-template-columns:420px 1fr; gap:24px; align-items:start; }
+  .result img { width:100%; border-radius:10px; display:block; }
+  .rbig { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:14px; }
+  .timing { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:14px; font-size:12.5px; color:var(--muted); }
+  .timing .chip { background:var(--bg); border-radius:99px; padding:4px 10px; font-variant-numeric:tabular-nums; }
+  .timing .chip b { color:var(--ink); }
+  .tchip { margin-left:auto; align-self:center; font-size:12.5px; color:var(--muted); background:#fff; border:1px solid var(--line); border-radius:99px; padding:4px 10px; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .compare-wrap { padding:0 20px 20px; }
+  .compare { position:relative; width:min(100%,460px); aspect-ratio:1; border-radius:10px; overflow:hidden; background:#000; cursor:ew-resize; user-select:none; touch-action:none; --x:50%; }
+  .compare img { position:absolute; inset:0; width:100%; height:100%; display:block; pointer-events:none; }
+  .compare .top { clip-path:inset(0 calc(100% - var(--x)) 0 0); }
+  .compare .line { position:absolute; top:0; bottom:0; left:var(--x); width:3px; margin-left:-1.5px; background:#fff; box-shadow:0 0 6px rgba(0,0,0,.6); pointer-events:none; }
+  .compare .knob { position:absolute; top:50%; left:var(--x); width:36px; height:36px; margin:-18px 0 0 -18px; border-radius:50%; background:#fff; color:var(--ink); font-weight:800; font-size:14px; display:flex; align-items:center; justify-content:center; box-shadow:0 1px 6px rgba(0,0,0,.5); pointer-events:none; }
+  .compare .tag { position:absolute; top:10px; font-size:12px; font-weight:700; color:#fff; background:rgba(0,0,0,.55); padding:3px 8px; border-radius:6px; pointer-events:none; }
+  .compare .tag.l { left:10px; } .compare .tag.r { right:10px; }
+  .stepper { display:flex; gap:8px; flex-wrap:wrap; margin:18px 0 14px; align-items:center; }
+  .stepper button { font:inherit; font-size:14px; font-weight:650; border:1.5px solid var(--line); background:#fff; border-radius:10px; padding:9px 16px; cursor:pointer; }
+  .stepper button.on { background:var(--teal); color:#fff; border-color:var(--teal); }
+  .stepper .next { margin-left:auto; background:var(--ink); color:#fff; border-color:var(--ink); }
+  .empty { text-align:center; color:var(--muted); padding:60px 20px; }
+  @media (max-width:1100px) { .setup{grid-template-columns:1fr} .kpis{grid-template-columns:repeat(3,1fr)} .panels.c4{grid-template-columns:repeat(2,1fr)} .cls{grid-template-columns:1fr} }
+  @media (max-width:760px) {
+    main,header { padding:14px; }
+    header,.detail-head,.step-head { flex-wrap:wrap; }
+    .result,.panels.c3,.panels.c4,.ov { grid-template-columns:1fr; }
+    .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .kpi .v { font-size:22px; }
+    .card,.step,.cls > div,.result > div { min-width:0; overflow-wrap:anywhere; }
+    .bar { max-width:100%; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">LiTS <span>CAD</span> · liver and tumour pipeline</div>
+  <div class="live">Coursework demo · masks and predictions computed live</div>
+</header>
+<main>
+  <section class="setup" id="setup">
+    <div class="card">
+      <h2>1 · Choose a member's pipeline</h2>
+      <div class="members" id="members"></div>
+    </div>
+    <div class="card">
+      <h2>2 · Pick slices and process</h2>
+      <div class="src-tabs"><button id="tabGal" class="on">From the dataset</button><button id="tabUp">Upload your own</button></div>
+      <div id="galWrap"><div class="gal" id="gal"><div class="hint">Loading images…</div></div></div>
+      <div id="upWrap" hidden>
+      <label class="drop" id="drop">
+        <input id="files" type="file" accept="image/png" multiple>
+        <div class="big">Drop 8-bit grayscale PNGs here or click to choose</div>
+        <div class="hint">512 × 512 CT slices, up to 50. Use the <b>images</b> folder, not liver/ or tumour/ (those are answer masks).</div>
+      </label>
+      <div class="chips" id="chips"></div>
+      </div>
+      <button class="run" id="run" disabled>Pick slices to process</button>
+      <div class="status" id="status" role="status"></div>
+    </div>
+  </section>
+
+  <section id="results" hidden>
+    <h2>Batch summary</h2>
+    <div class="kpis" id="kpis"></div>
+    <h2>Images · click one to see every step</h2>
+    <div class="strip" id="strip"></div>
+    <div id="detail"></div>
+  </section>
+  <div class="empty" id="empty">Pick a pipeline, click slices in the gallery (or upload your own) and press <b>Process</b>.</div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let info = null, member = 'kritikaa', data = null, active = 0, organ = null, picked = new Map(), shown = 1;
+const f3 = v => v === null || v === undefined ? '—' : (typeof v === 'number' ? v.toFixed(3) : v);
+const cls = p => p === 'Tumour' ? 't' : 'n';
+
+// File names can contain characters that have a special meaning in HTML.
+function fileLabel(name) {
+  const span = document.createElement('span');
+  span.textContent = name;
+  return span.innerHTML;
+}
+
+async function loadJSON(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error('Unable to load the dataset. Check the local server.');
+  return response.json();
+}
+
+loadJSON('/members').then(m => { info = m; drawMembers(); count(); })
+  .catch(error => { $('members').textContent = error.message; });
+
+function drawMembers() {
+  $('members').innerHTML = Object.entries(info).map(([k, m]) => `
+    <button class="member ${k === member ? 'on' : ''}" data-k="${k}" aria-pressed="${k === member}">
+      <span class="name">${m.name}</span><span class="tag ${m.target}">${m.target}</span><br>
+      <span class="algo">${m.summary}</span>
+    </button>`).join('');
+  document.querySelectorAll('.member').forEach(el => el.onclick = () => {
+    if (member === el.dataset.k) return;
+    member = el.dataset.k; picked.clear(); loadGallery();
+    drawMembers(); count();
+  });
+}
+
+const galCache = {};
+async function loadGallery() {
+  const requested = member;
+  $('gal').innerHTML = '<div class="hint">Loading images…</div>';
+  try {
+    if (!galCache[requested]) galCache[requested] = await loadJSON('/gallery?member=' + requested);
+    if (requested === member) drawGallery();
+  } catch (error) {
+    if (requested === member) $('gal').textContent = error.message;
+  }
+}
+function drawGallery() {
+  const items = galCache[member], sets = [...new Set(items.map(x => x.set))];
+  $('gal').innerHTML = sets.map(set => {
+    const group = items.filter(x => x.set === set);
+    const all = group.every(x => picked.has(x.set + '/' + x.id));
+    return `<div class="gal-head"><span>${group[0].set_title} · ${group.length} slices</span><button data-all="${set}">${all ? 'Clear set' : 'Select all'}</button></div>
+      <div class="gal-grid">${group.map(x => `<button class="gt ${picked.has(x.set + '/' + x.id) ? 'on' : ''}" data-k="${x.set}/${x.id}" title="${x.id}">
+        <img src="${x.thumb}" alt="${x.id}"><span>${x.id}</span></button>`).join('')}</div>`;
+  }).join('');
+  document.querySelectorAll('.gt').forEach(el => el.onclick = () => {
+    const [set, id] = el.dataset.k.split('/');
+    picked.has(el.dataset.k) ? picked.delete(el.dataset.k) : picked.set(el.dataset.k, {set, id});
+    el.classList.toggle('on');
+    const group = galCache[member].filter(x => x.set === set);
+    document.querySelector(`[data-all="${set}"]`).textContent = group.every(x => picked.has(set + '/' + x.id)) ? 'Clear set' : 'Select all';
+    count();
+  });
+  document.querySelectorAll('[data-all]').forEach(b => b.onclick = () => {
+    const group = galCache[member].filter(x => x.set === b.dataset.all);
+    const all = group.every(x => picked.has(x.set + '/' + x.id));
+    group.forEach(x => all ? picked.delete(x.set + '/' + x.id) : picked.set(x.set + '/' + x.id, {set: x.set, id: x.id}));
+    drawGallery(); count();
+  });
+}
+function count(reset = true) {
+  const files = $('upWrap').hidden ? [] : [...$('files').files];
+  const n = $('upWrap').hidden ? picked.size : files.length;
+  const tooLarge = files.some(file => file.size > 2 * 1024 * 1024);
+  if (reset) {
+    $('results').hidden = true;
+    $('empty').hidden = false;
+    $('status').classList.remove('error');
+    $('status').textContent = n > 50 ? 'Choose up to 50 images.' : tooLarge ? 'Each PNG must be 2 MB or smaller.' : '';
+  }
+  $('run').disabled = !info || !n || n > 50 || tooLarge;
+  $('run').textContent = n ? `Process ${n} image${n > 1 ? 's' : ''}` : 'Pick slices to process';
+}
+$('tabGal').onclick = () => { $('tabGal').classList.add('on'); $('tabUp').classList.remove('on'); $('galWrap').hidden = false; $('upWrap').hidden = true; count(); };
+$('tabUp').onclick = () => { $('tabUp').classList.add('on'); $('tabGal').classList.remove('on'); $('galWrap').hidden = true; $('upWrap').hidden = false; count(); };
+loadGallery();
+
+function setFiles(list) {
+  $('chips').innerHTML = [...list].slice(0, 50).map(f => `<span class="chip">${fileLabel(f.name)}</span>`).join('');
+  count();
+}
+$('files').addEventListener('change', () => setFiles($('files').files));
+const drop = $('drop');
+['dragenter', 'dragover'].forEach(e => drop.addEventListener(e, ev => { ev.preventDefault(); drop.classList.add('over'); }));
+['dragleave', 'drop'].forEach(e => drop.addEventListener(e, ev => { ev.preventDefault(); drop.classList.remove('over'); }));
+drop.addEventListener('drop', ev => { $('files').files = ev.dataTransfer.files; setFiles($('files').files); });
+
+const read = file => new Promise((ok, fail) => {
+  const r = new FileReader(); r.onload = () => ok({name: file.name, data: r.result.split(',')[1]}); r.onerror = fail; r.readAsDataURL(file);
+});
+
+$('run').addEventListener('click', async () => {
+  count();
+  $('setup').inert = true;
+  $('run').disabled = true;
+  $('status').textContent = 'Running the pipeline on these pixels now…';
+  try {
+    const files = $('upWrap').hidden ? [] : await Promise.all([...$('files').files].map(read));
+    const samples = $('galWrap').hidden ? [] : [...picked.values()];
+    const res = await fetch('/analyse', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({member, files, samples})});
+    if (!res.ok) throw new Error(await res.text());
+    data = await res.json(); active = 0; organ = null; shown = 1;
+    $('status').textContent = `Processed ${data.rows.length} image(s) at ${data.ran_at} in ${data.seconds} s with ${data.member}'s pipeline.`;
+    draw();
+  } catch (e) {
+    $('status').classList.add('error');
+    $('status').textContent = e.message;
+  } finally { $('setup').inert = false; count(false); }
+});
+
+function kpi(label, value, sub) { return `<div class="kpi"><div class="l">${label}</div><div class="v">${value}</div><div class="s">${sub || ''}</div></div>`; }
+
+function draw() {
+  $('results').hidden = false; $('empty').hidden = true;
+  const c = data.classification, t = data.study_test;
+  const v = x => typeof x === 'number' ? x.toFixed(3) : (x ? 'n/a' : '—');
+  const tumours = data.rows.filter(r => r.prediction === 'Tumour').length;
+  $('kpis').innerHTML = [
+    kpi('Images processed', data.rows.length, `${tumours} predicted tumour`),
+    kpi(`Average ${data.target} Dice`, data.scored ? data.mean_dice.toFixed(3) : '—', `${data.scored} image(s) with ${data.target}`),
+    kpi('Average IoU', data.scored ? data.mean_iou.toFixed(3) : '—', 'same images'),
+    kpi('Accuracy · this batch', c ? v(c.accuracy) : '—', `held-out test (40): ${v(t.accuracy)}`),
+    kpi('Recall · this batch', c ? v(c.recall) : '—', `held-out test (40): ${v(t.recall)}`),
+    kpi('F1 · this batch', c ? v(c.F1) : '—', `held-out test (40): ${v(t.F1)}`),
+  ].join('');
+  $('strip').innerHTML = data.rows.map((r, i) => `
+    <div class="thumb ${i === active ? 'on' : ''}" data-i="${i}">
+      <img src="${r.views[data.target].zoomed}" alt="">
+      <div class="fn">${fileLabel(r.name)}</div>
+      <div class="row"><span class="pill ${cls(r.prediction)}">${r.prediction}</span>
+        <span>${r.correct === null ? '' : (r.correct ? '<span class="ok">✓</span>' : '<span class="bad">✗</span>')}</span></div>
+      <div class="row"><span>Dice</span><b>${r.dice !== null ? r.dice.toFixed(3) : (r.false_alarm ? '<span class="bad">false mask</span>' : '—')}</b></div>
+    </div>`).join('');
+  document.querySelectorAll('.thumb').forEach(el => el.onclick = () => { active = +el.dataset.i; shown = 1; organ = null; draw(); });
+  detail();
+}
+
+function panels(list, cols) {
+  return `<div class="panels c${cols}">${list.map((p, i) => `
+    <figure class="panel"><figcaption><i>${String.fromCharCode(97 + i)}</i>${p.title}</figcaption>
+      ${p.image ? `<img src="${p.image}" alt="">` : `<div class="none">${p.note || 'not shown'}</div>`}</figure>`).join('')}</div>`;
+}
+function metrics(list, highlight) {
+  return `<div class="metrics">${list.map(([l, val]) => `
+    <div class="metric ${highlight.includes(l) ? 'hl' : ''}"><div class="mv">${val ?? '—'}</div><div class="ml">${l}</div></div>`).join('')}</div>`;
+}
+function ms(v) { return v >= 1000 ? `${(v / 1000).toFixed(2)} s` : `${Math.round(v)} ms`; }
+function stepHead(n, title, algo, time) {
+  return `<div class="step-head"><div class="num">${n}</div><div><div class="step-title">${title}</div><div class="algo-line">${algo}</div></div>${time ? `<div class="tchip">ran in <b>${time}</b></div>` : ''}</div>`;
+}
+function compare(s1) {
+  // Before/after: original vs the last picture step 1 shows (enhanced, or normalized when HE is hidden).
+  const after = [...s1.panels].reverse().find(p => p.image);
+  const before = s1.panels[0];
+  if (!before.image || after === before) return '';
+  const label = after.title.split(' · ')[0];
+  return `<div class="compare-wrap"><div class="algo-line" style="margin-bottom:8px">Drag across the image to compare the original with the ${label.toLowerCase()} slice</div>
+    <div class="compare" id="compare" role="slider" tabindex="0" aria-label="Before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+      <img src="${after.image}" alt="${label}"><img class="top" src="${before.image}" alt="Original">
+      <div class="line"></div><div class="knob">⇆</div>
+      <div class="tag l">Original</div><div class="tag r">${label}</div>
+    </div></div>`;
+}
+function wireCompare() {
+  const c = $('compare'); if (!c) return;
+  const set = pct => { pct = Math.max(0, Math.min(100, pct)); c.style.setProperty('--x', pct + '%'); c.setAttribute('aria-valuenow', Math.round(pct)); };
+  const at = e => { const b = c.getBoundingClientRect(); set(100 * (e.clientX - b.left) / b.width); };
+  c.onpointerdown = e => { c.setPointerCapture(e.pointerId); at(e); };
+  c.onpointermove = e => { if (c.hasPointerCapture(e.pointerId)) at(e); };
+  c.onkeydown = e => { const now = +c.getAttribute('aria-valuenow');
+    if (e.key === 'ArrowLeft') set(now - 5); if (e.key === 'ArrowRight') set(now + 5); };
+}
+
+function detail() {
+  const r = data.rows[active];
+  const [s1, s2, s3] = r.phases;
+  if (!organ) organ = data.target;
+  const o = r.views[organ];
+  const organNote = organ === 'all' ? 'Liver and tumour together'
+    : `${o.member}'s ${organ} pipeline · Dice ${f3(o.dice)} · IoU ${f3(o.iou)}`;
+  const tgt = r.views[data.target];
+  const step = (n, html) => (shown === 'all' || shown === n) ? html : '';
+  $('detail').innerHTML = `
+    <div class="card" style="margin-bottom:16px">
+      <div class="detail-head" style="margin-bottom:16px">
+        <div class="file">${fileLabel(r.name)}</div>
+        <div class="verdict ${cls(r.prediction)}">${r.prediction.toUpperCase()}</div>
+        <div class="facts">
+          <div>True label <b>${r.truth ?? 'unknown (not a dataset image)'}</b> ${r.correct === null ? '' : (r.correct ? '<span class="ok">✓ correct</span>' : '<span class="bad">✗ wrong</span>')}</div>
+          <div>Confidence <b>${(s3.confidence * 100).toFixed(0)}%</b></div>
+          <div>${r.classifier_training === null ? 'External upload' : r.classifier_training ? 'Classifier training slice' : 'Held-out classifier test slice'}</div>
+        </div>
+      </div>
+      <div class="result">
+        <img src="${tgt.zoomed}" alt="prediction overlay">
+        <div>
+          <div class="algo-line">Segmentation algorithm</div>
+          <div style="font-size:18px;font-weight:700;margin:2px 0 4px">${s2.algorithm}</div>
+          <div class="rbig">
+            <div class="metric hl"><div class="mv">${f3(r.dice)}</div><div class="ml">${data.target} Dice · this image</div></div>
+            <div class="metric"><div class="mv">${data.scored ? data.mean_dice.toFixed(3) : '—'}</div><div class="ml">Average Dice · ${data.scored} image(s) in this run</div></div>
+            <div class="metric"><div class="mv">${f3(r.iou)}</div><div class="ml">IoU · this image</div></div>
+            <div class="metric"><div class="mv">${r.prediction}</div><div class="ml">Classifier · ${data.classifier}</div></div>
+          </div>
+          <div class="timing">Ran live at ${data.ran_at}:
+            <span class="chip">Enhancement <b>${ms(r.timing.enhancement)}</b></span>
+            <span class="chip">Segmentation <b>${ms(r.timing.segmentation)}</b></span>
+            <span class="chip">Classification <b>${ms(r.timing.classification)}</b></span>
+          </div>
+          <div class="legend" style="margin-top:12px"><span class="r">Red</span> = prediction · <span class="g">Green</span> = reference annotation${r.false_alarm ? ' · <span class="bad">no ' + data.target + ' in the reference, so any red is a false mask</span>' : ''}</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stepper">
+      ${[[1, '1 · Enhancement'], [2, '2 · Segmentation'], [3, '3 · Classification'], ['all', 'Show all steps']].map(([k, n]) =>
+        `<button class="${shown === k ? 'on' : ''}" data-s="${k}">${n}</button>`).join('')}
+      ${shown !== 'all' && shown < 3 ? `<button class="next" data-s="${shown + 1}">Next step →</button>` : ''}
+    </div>
+
+    ${step(1, `<div class="step">${stepHead(1, 'Step 1 · Enhancement', s1.algorithm, ms(r.timing.enhancement))}
+      ${metrics(s1.metrics, [])}${panels(s1.panels, 3)}${compare(s1)}</div>`)}
+
+    ${step(2, `<div class="step">${stepHead(2, 'Step 2 · Segmentation', s2.algorithm, ms(r.timing.segmentation) + ' avg')}
+      ${metrics(s2.metrics, ['Dice', 'IoU'])}${panels(s2.panels, 4)}
+      <div class="overlay-wrap">
+        <div class="tabs">${[['liver', 'Liver'], ['tumour', 'Tumour'], ['all', 'All organs']].map(([k, n]) =>
+          `<button class="${organ === k ? 'on' : ''}" data-o="${k}">${n}</button>`).join('')}</div>
+        <div class="algo-line" style="margin-bottom:8px">${organNote}</div>
+        <div class="ov"><img src="${o.overlay}" alt="overlay"><img src="${o.zoomed}" alt="zoomed overlay"></div>
+        <div class="legend"><span class="r">Red</span> = prediction · <span class="g">Green</span> = reference annotation (only for dataset images, matched by exact pixels)</div>
+      </div></div>`)}
+
+    ${step(3, `<div class="step">${stepHead(3, 'Step 3 · Classification', s3.algorithm, ms(r.timing.classification))}
+      <div class="cls">
+        <div>
+          <div class="algo-line">Prediction for this slice</div>
+          <div class="big ${cls(s3.prediction)}">${s3.prediction.toUpperCase()}</div>
+          <div class="algo-line">True label: <b>${s3.truth ?? 'unknown'}</b></div>
+          <div class="algo-line" style="margin-top:10px">Model confidence ${(s3.confidence * 100).toFixed(0)}%</div>
+          <div class="bar"><div style="width:${(s3.confidence * 100).toFixed(0)}%"></div></div>
+        </div>
+        <div><div class="algo-line" style="margin-bottom:6px">Key features for this slice (6 of 16)</div>
+          <table class="feat">${s3.features.map(([l, val]) => `<tr><td>${l}</td><td>${val}</td></tr>`).join('')}</table></div>
+      </div></div>`)}`;
+  document.querySelectorAll('.tabs button[data-o]').forEach(b => b.onclick = () => { organ = b.dataset.o; detail(); });
+  document.querySelectorAll('.stepper button[data-s]').forEach(b => b.onclick = () => { shown = b.dataset.s === 'all' ? 'all' : +b.dataset.s; detail(); });
+  wireCompare();
+}
+</script>
+</body>
+</html>

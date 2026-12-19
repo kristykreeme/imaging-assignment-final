@@ -1,0 +1,1001 @@
+id,set,has_target,path,strategy,Dice,IoU,pred_pixels
+p1_s039,train,False,unenhanced,Adaptive mean,0.0,0.0,3246
+p1_s039,train,False,unenhanced,Seeded region growing,0.0,0.0,2917
+p1_s039,train,False,diffusion,Adaptive mean,0.0,0.0,3257
+p1_s039,train,False,diffusion,Seeded region growing,0.0,0.0,2885
+p1_s039,train,False,Gaussian,Adaptive mean,0.0,0.0,3250
+p1_s039,train,False,Gaussian,Seeded region growing,0.0,0.0,2884
+p1_s039,train,False,HE,Adaptive mean,0.0,0.0,3375
+p1_s039,train,False,HE,Seeded region growing,0.0,0.0,3058
+p1_s039,train,False,CLAHE,Adaptive mean,0.0,0.0,3086
+p1_s039,train,False,CLAHE,Seeded region growing,0.0,0.0,2720
+p1_s039,train,False,homomorphic,Adaptive mean,0.0,0.0,5107
+p1_s039,train,False,homomorphic,Seeded region growing,0.0,0.0,3838
+p1_s039,train,False,diffusion+HE,Adaptive mean,0.0,0.0,3449
+p1_s039,train,False,diffusion+HE,Seeded region growing,0.0,0.0,3069
+p1_s039,train,False,diffusion+CLAHE,Adaptive mean,0.0,0.0,3270
+p1_s039,train,False,diffusion+CLAHE,Seeded region growing,0.0,0.0,2836
+p1_s039,train,False,Gaussian+HE,Adaptive mean,0.0,0.0,3361
+p1_s039,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,2979
+p1_s039,train,False,Gaussian+CLAHE,Adaptive mean,0.0,0.0,3343
+p1_s039,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,2939
+p1_s040,train,False,unenhanced,Adaptive mean,0.0,0.0,7213
+p1_s040,train,False,unenhanced,Seeded region growing,0.0,0.0,5333
+p1_s040,train,False,diffusion,Adaptive mean,0.0,0.0,6974
+p1_s040,train,False,diffusion,Seeded region growing,0.0,0.0,5051
+p1_s040,train,False,Gaussian,Adaptive mean,0.0,0.0,7070
+p1_s040,train,False,Gaussian,Seeded region growing,0.0,0.0,5132
+p1_s040,train,False,HE,Adaptive mean,0.0,0.0,7660
+p1_s040,train,False,HE,Seeded region growing,0.0,0.0,5961
+p1_s040,train,False,CLAHE,Adaptive mean,0.0,0.0,7211
+p1_s040,train,False,CLAHE,Seeded region growing,0.0,0.0,5274
+p1_s040,train,False,homomorphic,Adaptive mean,0.0,0.0,9068
+p1_s040,train,False,homomorphic,Seeded region growing,0.0,0.0,6522
+p1_s040,train,False,diffusion+HE,Adaptive mean,0.0,0.0,6983
+p1_s040,train,False,diffusion+HE,Seeded region growing,0.0,0.0,4832
+p1_s040,train,False,diffusion+CLAHE,Adaptive mean,0.0,0.0,7160
+p1_s040,train,False,diffusion+CLAHE,Seeded region growing,0.0,0.0,5282
+p1_s040,train,False,Gaussian+HE,Adaptive mean,0.0,0.0,7161
+p1_s040,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,5073
+p1_s040,train,False,Gaussian+CLAHE,Adaptive mean,0.0,0.0,7223
+p1_s040,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,5324
+p1_s041,train,False,unenhanced,Adaptive mean,0.0,0.0,4057
+p1_s041,train,False,unenhanced,Seeded region growing,0.0,0.0,2857
+p1_s041,train,False,diffusion,Adaptive mean,0.0,0.0,4054
+p1_s041,train,False,diffusion,Seeded region growing,0.0,0.0,2914
+p1_s041,train,False,Gaussian,Adaptive mean,0.0,0.0,4057
+p1_s041,train,False,Gaussian,Seeded region growing,0.0,0.0,2899
+p1_s041,train,False,HE,Adaptive mean,0.0,0.0,4009
+p1_s041,train,False,HE,Seeded region growing,0.0,0.0,2282
+p1_s041,train,False,CLAHE,Adaptive mean,0.0,0.0,4308
+p1_s041,train,False,CLAHE,Seeded region growing,0.0,0.0,3099
+p1_s041,train,False,homomorphic,Adaptive mean,0.0,0.0,5377
+p1_s041,train,False,homomorphic,Seeded region growing,0.0,0.0,4521
+p1_s041,train,False,diffusion+HE,Adaptive mean,0.0,0.0,4724
+p1_s041,train,False,diffusion+HE,Seeded region growing,0.0,0.0,2881
+p1_s041,train,False,diffusion+CLAHE,Adaptive mean,0.0,0.0,5620
+p1_s041,train,False,diffusion+CLAHE,Seeded region growing,0.0,0.0,4292
+p1_s041,train,False,Gaussian+HE,Adaptive mean,0.0,0.0,4727
+p1_s041,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,2905
+p1_s041,train,False,Gaussian+CLAHE,Adaptive mean,0.0,0.0,5588
+p1_s041,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,4330
+p1_s042,train,False,unenhanced,Adaptive mean,0.0,0.0,5396
+p1_s042,train,False,unenhanced,Seeded region growing,0.0,0.0,3602
+p1_s042,train,False,diffusion,Adaptive mean,0.0,0.0,5539
+p1_s042,train,False,diffusion,Seeded region growing,0.0,0.0,3870
+p1_s042,train,False,Gaussian,Adaptive mean,0.0,0.0,5464
+p1_s042,train,False,Gaussian,Seeded region growing,0.0,0.0,3827
+p1_s042,train,False,HE,Adaptive mean,0.0,0.0,4680
+p1_s042,train,False,HE,Seeded region growing,0.0,0.0,2354
+p1_s042,train,False,CLAHE,Adaptive mean,0.0,0.0,6252
+p1_s042,train,False,CLAHE,Seeded region growing,0.0,0.0,5227
+p1_s042,train,False,homomorphic,Adaptive mean,0.0,0.0,6883
+p1_s042,train,False,homomorphic,Seeded region growing,0.0,0.0,6131
+p1_s042,train,False,diffusion+HE,Adaptive mean,0.0,0.0,4735
+p1_s042,train,False,diffusion+HE,Seeded region growing,0.0,0.0,3362
+p1_s042,train,False,diffusion+CLAHE,Adaptive mean,0.0,0.0,7030
+p1_s042,train,False,diffusion+CLAHE,Seeded region growing,0.0,0.0,6718
+p1_s042,train,False,Gaussian+HE,Adaptive mean,0.0,0.0,4713
+p1_s042,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,2365
+p1_s042,train,False,Gaussian+CLAHE,Adaptive mean,0.0,0.0,6924
+p1_s042,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,6489
+p1_s043,train,False,unenhanced,Adaptive mean,0.0,0.0,3112
+p1_s043,train,False,unenhanced,Seeded region growing,0.0,0.0,2364
+p1_s043,train,False,diffusion,Adaptive mean,0.0,0.0,2885
+p1_s043,train,False,diffusion,Seeded region growing,0.0,0.0,2193
+p1_s043,train,False,Gaussian,Adaptive mean,0.0,0.0,2881
+p1_s043,train,False,Gaussian,Seeded region growing,0.0,0.0,2184
+p1_s043,train,False,HE,Adaptive mean,0.0,0.0,2468
+p1_s043,train,False,HE,Seeded region growing,0.0,0.0,1963
+p1_s043,train,False,CLAHE,Adaptive mean,0.0,0.0,3371
+p1_s043,train,False,CLAHE,Seeded region growing,0.0,0.0,2710
+p1_s043,train,False,homomorphic,Adaptive mean,0.0,0.0,3765
+p1_s043,train,False,homomorphic,Seeded region growing,0.0,0.0,3222
+p1_s043,train,False,diffusion+HE,Adaptive mean,0.0,0.0,2297
+p1_s043,train,False,diffusion+HE,Seeded region growing,0.0,0.0,1812
+p1_s043,train,False,diffusion+CLAHE,Adaptive mean,0.0,0.0,2808
+p1_s043,train,False,diffusion+CLAHE,Seeded region growing,0.0,0.0,2024
+p1_s043,train,False,Gaussian+HE,Adaptive mean,0.0,0.0,2283
+p1_s043,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,1774
+p1_s043,train,False,Gaussian+CLAHE,Adaptive mean,0.0,0.0,2967
+p1_s043,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,2129
+p1_s044,train,False,unenhanced,Adaptive mean,0.0,0.0,5287
+p1_s044,train,False,unenhanced,Seeded region growing,0.0,0.0,3889
+p1_s044,train,False,diffusion,Adaptive mean,0.0,0.0,5325
+p1_s044,train,False,diffusion,Seeded region growing,0.0,0.0,3906
+p1_s044,train,False,Gaussian,Adaptive mean,0.0,0.0,5309
+p1_s044,train,False,Gaussian,Seeded region growing,0.0,0.0,3906
+p1_s044,train,False,HE,Adaptive mean,0.0,0.0,5425
+p1_s044,train,False,HE,Seeded region growing,0.0,0.0,3922
+p1_s044,train,False,CLAHE,Adaptive mean,0.0,0.0,5323
+p1_s044,train,False,CLAHE,Seeded region growing,0.0,0.0,3777
+p1_s044,train,False,homomorphic,Adaptive mean,0.0,0.0,6427
+p1_s044,train,False,homomorphic,Seeded region growing,0.0,0.0,5868
+p1_s044,train,False,diffusion+HE,Adaptive mean,0.0,0.0,5834
+p1_s044,train,False,diffusion+HE,Seeded region growing,0.0,0.0,4313
+p1_s044,train,False,diffusion+CLAHE,Adaptive mean,0.0,0.0,5857
+p1_s044,train,False,diffusion+CLAHE,Seeded region growing,0.0,0.0,4248
+p1_s044,train,False,Gaussian+HE,Adaptive mean,0.0,0.0,5875
+p1_s044,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,4376
+p1_s044,train,False,Gaussian+CLAHE,Adaptive mean,0.0,0.0,5817
+p1_s044,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,4205
+p1_s045,train,True,unenhanced,Adaptive mean,0.0,0.0,3374
+p1_s045,train,True,unenhanced,Seeded region growing,0.0,0.0,1588
+p1_s045,train,True,diffusion,Adaptive mean,0.0,0.0,3404
+p1_s045,train,True,diffusion,Seeded region growing,0.0,0.0,1697
+p1_s045,train,True,Gaussian,Adaptive mean,0.0,0.0,3399
+p1_s045,train,True,Gaussian,Seeded region growing,0.0,0.0,1659
+p1_s045,train,True,HE,Adaptive mean,0.0,0.0,2780
+p1_s045,train,True,HE,Seeded region growing,0.0,0.0,1317
+p1_s045,train,True,CLAHE,Adaptive mean,0.0,0.0,2688
+p1_s045,train,True,CLAHE,Seeded region growing,0.0,0.0,1272
+p1_s045,train,True,homomorphic,Adaptive mean,0.0,0.0,4433
+p1_s045,train,True,homomorphic,Seeded region growing,0.0,0.0,3989
+p1_s045,train,True,diffusion+HE,Adaptive mean,0.0,0.0,2971
+p1_s045,train,True,diffusion+HE,Seeded region growing,0.0,0.0,1483
+p1_s045,train,True,diffusion+CLAHE,Adaptive mean,0.0,0.0,1555
+p1_s045,train,True,diffusion+CLAHE,Seeded region growing,0.0,0.0,937
+p1_s045,train,True,Gaussian+HE,Adaptive mean,0.0,0.0,2948
+p1_s045,train,True,Gaussian+HE,Seeded region growing,0.0,0.0,1480
+p1_s045,train,True,Gaussian+CLAHE,Adaptive mean,0.0,0.0,1554
+p1_s045,train,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,920
+p1_s046,train,True,unenhanced,Adaptive mean,0.0012507817385866166,0.0006257822277847309,5249
+p1_s046,train,True,unenhanced,Seeded region growing,0.0,0.0,4685
+p1_s046,train,True,diffusion,Adaptive mean,0.0006343165239454488,0.00031725888324873094,5159
+p1_s046,train,True,diffusion,Seeded region growing,0.0,0.0,4610
+p1_s046,train,True,Gaussian,Adaptive mean,0.0006360311655271108,0.0003181167488468268,5142
+p1_s046,train,True,Gaussian,Seeded region growing,0.0,0.0,4610
+p1_s046,train,True,HE,Adaptive mean,0.0003228410008071025,0.00016144656118824668,5048
+p1_s046,train,True,HE,Seeded region growing,0.0,0.0,4600
+p1_s046,train,True,CLAHE,Adaptive mean,0.002591419522027066,0.0012973908029407526,5799
+p1_s046,train,True,CLAHE,Seeded region growing,0.0,0.0,4695
+p1_s046,train,True,homomorphic,Adaptive mean,0.0031246512665997097,0.0015647703140717558,7814
+p1_s046,train,True,homomorphic,Seeded region growing,0.0,0.0,5573
+p1_s046,train,True,diffusion+HE,Adaptive mean,0.0020054433462254693,0.0010037281330656726,5834
+p1_s046,train,True,diffusion+HE,Seeded region growing,0.0,0.0,4831
+p1_s046,train,True,diffusion+CLAHE,Adaptive mean,0.002725909772386534,0.0013648150675583458,6190
+p1_s046,train,True,diffusion+CLAHE,Seeded region growing,0.0,0.0,4791
+p1_s046,train,True,Gaussian+HE,Adaptive mean,0.002501737317581654,0.0012524352908433063,6048
+p1_s046,train,True,Gaussian+HE,Seeded region growing,0.0,0.0,4876
+p1_s046,train,True,Gaussian+CLAHE,Adaptive mean,0.002698327037236913,0.0013509862199405566,6265
+p1_s046,train,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,4814
+p1_s047,test,True,unenhanced,Adaptive mean,0.11023622047244094,0.058333333333333334,5317
+p1_s047,test,True,unenhanced,Seeded region growing,0.0,0.0,4030
+p1_s047,test,True,diffusion,Adaptive mean,0.1051650692225772,0.05550091330616833,5209
+p1_s047,test,True,diffusion,Seeded region growing,0.0,0.0,3888
+p1_s047,test,True,Gaussian,Adaptive mean,0.10599017133749503,0.055960729312762976,5226
+p1_s047,test,True,Gaussian,Seeded region growing,0.0,0.0,3911
+p1_s047,test,True,HE,Adaptive mean,0.1141156682623884,0.060510428100987924,5426
+p1_s047,test,True,HE,Seeded region growing,0.0,0.0,4206
+p1_s047,test,True,CLAHE,Adaptive mean,0.10045056983832494,0.052881261336682014,5243
+p1_s047,test,True,CLAHE,Seeded region growing,0.0,0.0,3928
+p1_s047,test,True,homomorphic,Adaptive mean,0.10268622594779958,0.05412189978913545,8195
+p1_s047,test,True,homomorphic,Seeded region growing,0.0,0.0,4835
+p1_s047,test,True,diffusion+HE,Adaptive mean,0.11257941550190598,0.05964723306853373,5567
+p1_s047,test,True,diffusion+HE,Seeded region growing,0.0,0.0,4305
+p1_s047,test,True,diffusion+CLAHE,Adaptive mean,0.10286720321931589,0.05422245790799417,5649
+p1_s047,test,True,diffusion+CLAHE,Seeded region growing,0.0,0.0,3817
+p1_s047,test,True,Gaussian+HE,Adaptive mean,0.11314945477870429,0.05996736469948327,5492
+p1_s047,test,True,Gaussian+HE,Seeded region growing,0.0,0.0,4258
+p1_s047,test,True,Gaussian+CLAHE,Adaptive mean,0.10427840838218785,0.05500723779444664,5714
+p1_s047,test,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,3842
+p1_s048,test,True,unenhanced,Adaptive mean,0.17495415812749435,0.0958628841607565,5345
+p1_s048,test,True,unenhanced,Seeded region growing,0.0,0.0,3898
+p1_s048,test,True,diffusion,Adaptive mean,0.1658065224552542,0.09039750957854406,5181
+p1_s048,test,True,diffusion,Seeded region growing,0.0,0.0,3776
+p1_s048,test,True,Gaussian,Adaptive mean,0.16932140519310496,0.09249106078665077,5240
+p1_s048,test,True,Gaussian,Seeded region growing,0.0,0.0,3801
+p1_s048,test,True,HE,Adaptive mean,0.1774564574433125,0.09736747205192932,5203
+p1_s048,test,True,HE,Seeded region growing,0.0,0.0,3841
+p1_s048,test,True,CLAHE,Adaptive mean,0.1661057431332103,0.09057542031730997,5285
+p1_s048,test,True,CLAHE,Seeded region growing,0.0,0.0,3844
+p1_s048,test,True,homomorphic,Adaptive mean,0.19437299035369776,0.10764847297658267,8514
+p1_s048,test,True,homomorphic,Seeded region growing,0.0,0.0,4836
+p1_s048,test,True,diffusion+HE,Adaptive mean,0.19003863422783754,0.104995961693781,5651
+p1_s048,test,True,diffusion+HE,Seeded region growing,0.0,0.0,4111
+p1_s048,test,True,diffusion+CLAHE,Adaptive mean,0.18425357873210635,0.10147539137290236,5854
+p1_s048,test,True,diffusion+CLAHE,Seeded region growing,0.0,0.0,3842
+p1_s048,test,True,Gaussian+HE,Adaptive mean,0.18662982251036242,0.10291876685031064,5483
+p1_s048,test,True,Gaussian+HE,Seeded region growing,0.0,0.0,4014
+p1_s048,test,True,Gaussian+CLAHE,Adaptive mean,0.1836673044003625,0.10111985807739217,6005
+p1_s048,test,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,3896
+p1_s049,test,True,unenhanced,Adaptive mean,0.8185553148576977,0.6928426909458776,7703
+p1_s049,test,True,unenhanced,Seeded region growing,0.9345085940943146,0.8770681667769689,5661
+p1_s049,test,True,diffusion,Adaptive mean,0.8179775280898877,0.6920152091254753,7666
+p1_s049,test,True,diffusion,Seeded region growing,0.9291199576308589,0.8676228156940323,5645
+p1_s049,test,True,Gaussian,Adaptive mean,0.8179028515829654,0.6919083196150437,7677
+p1_s049,test,True,Gaussian,Seeded region growing,0.9302161446846052,0.8695365330694376,5651
+p1_s049,test,True,HE,Adaptive mean,0.8445772135092523,0.7309681126113186,6367
+p1_s049,test,True,HE,Seeded region growing,0.9029574861367837,0.823083403538332,5136
+p1_s049,test,True,CLAHE,Adaptive mean,0.7528558724946987,0.6036638876700308,8935
+p1_s049,test,True,CLAHE,Seeded region growing,0.8930890924229808,0.8068301489393711,6326
+p1_s049,test,True,homomorphic,Adaptive mean,0.6800720288115246,0.5152341973624375,10976
+p1_s049,test,True,homomorphic,Seeded region growing,0.7237473603378768,0.5670878459687124,9943
+p1_s049,test,True,diffusion+HE,Adaptive mean,0.82452465356107,0.7014393420150788,6728
+p1_s049,test,True,diffusion+HE,Seeded region growing,0.8904172397982577,0.8024793388429752,5221
+p1_s049,test,True,diffusion+CLAHE,Adaptive mean,0.672576902481109,0.5066786194531601,11123
+p1_s049,test,True,diffusion+CLAHE,Seeded region growing,0.6996527777777778,0.5380507343124166,10444
+p1_s049,test,True,Gaussian+HE,Adaptive mean,0.8234635083226632,0.6999047748605632,6812
+p1_s049,test,True,Gaussian+HE,Seeded region growing,0.893908907993415,0.8081693401686787,5250
+p1_s049,test,True,Gaussian+CLAHE,Adaptive mean,0.6738573386568143,0.5081333692819269,11097
+p1_s049,test,True,Gaussian+CLAHE,Seeded region growing,0.7013923421183491,0.540111047290829,10404
+p1_s050,test,True,unenhanced,Adaptive mean,0.6469570233631382,0.47814964826263057,17636
+p1_s050,test,True,unenhanced,Seeded region growing,0.707696123005704,0.5476236167082453,14094
+p1_s050,test,True,diffusion,Adaptive mean,0.6449197090804349,0.47592730364544583,17674
+p1_s050,test,True,diffusion,Seeded region growing,0.7037450858679909,0.542906397650364,14065
+p1_s050,test,True,Gaussian,Adaptive mean,0.6456681562635145,0.47674294837679615,17648
+p1_s050,test,True,Gaussian,Seeded region growing,0.7051128130821775,0.5445360956582902,14055
+p1_s050,test,True,HE,Adaptive mean,0.6450667167825597,0.4760874389702619,16505
+p1_s050,test,True,HE,Seeded region growing,0.7112559756627553,0.5518985634315775,12910
+p1_s050,test,True,CLAHE,Adaptive mean,0.6014684287812041,0.4300713985720286,20545
+p1_s050,test,True,CLAHE,Seeded region growing,0.6660206477581901,0.499273580688422,16731
+p1_s050,test,True,homomorphic,Adaptive mean,0.5719523373052245,0.40051347881899874,22630
+p1_s050,test,True,homomorphic,Seeded region growing,0.5834740766705968,0.4119049761540538,21281
+p1_s050,test,True,diffusion+HE,Adaptive mean,0.6260004936356264,0.4556045986450421,18261
+p1_s050,test,True,diffusion+HE,Seeded region growing,0.6504685872960777,0.48199588477366256,15829
+p1_s050,test,True,diffusion+CLAHE,Adaptive mean,0.5527614432197631,0.3819421757595557,23741
+p1_s050,test,True,diffusion+CLAHE,Seeded region growing,0.5449413162977269,0.3745150091892996,23555
+p1_s050,test,True,Gaussian+HE,Adaptive mean,0.624222082371862,0.45372299872935196,18502
+p1_s050,test,True,Gaussian+HE,Seeded region growing,0.6478594029964546,0.47913612270215405,16131
+p1_s050,test,True,Gaussian+CLAHE,Adaptive mean,0.5533274179236912,0.3824828263002944,23710
+p1_s050,test,True,Gaussian+CLAHE,Seeded region growing,0.5452058867251375,0.3747649799722063,23535
+p1_s051,train,True,unenhanced,Adaptive mean,0.8326281473260734,0.7132501485442662,16105
+p1_s051,train,True,unenhanced,Seeded region growing,0.9050283641415505,0.8265313315006696,13184
+p1_s051,train,True,diffusion,Adaptive mean,0.833112951492797,0.7139619490666189,16009
+p1_s051,train,True,diffusion,Seeded region growing,0.9100615696360377,0.8349660350375402,12933
+p1_s051,train,True,Gaussian,Adaptive mean,0.8331015299026425,0.7139451728247914,16031
+p1_s051,train,True,Gaussian,Seeded region growing,0.9030837004405287,0.8232931726907631,13149
+p1_s051,train,True,HE,Adaptive mean,0.8568438364356732,0.7495422443107507,14025
+p1_s051,train,True,HE,Seeded region growing,0.9254679144385026,0.8612752721617418,11207
+p1_s051,train,True,CLAHE,Adaptive mean,0.7847095389150566,0.6456971103142797,18480
+p1_s051,train,True,CLAHE,Seeded region growing,0.896167971213414,0.8118698749831966,14228
+p1_s051,train,True,homomorphic,Adaptive mean,0.7466619191739363,0.5957386363636363,20973
+p1_s051,train,True,homomorphic,Seeded region growing,0.7881917441751952,0.6504261217784166,19418
+p1_s051,train,True,diffusion+HE,Adaptive mean,0.8378625739228386,0.7209668625431636,15679
+p1_s051,train,True,diffusion+HE,Seeded region growing,0.9115377003760142,0.8374545454545455,12536
+p1_s051,train,True,diffusion+CLAHE,Adaptive mean,0.7436904761904762,0.5919643703212357,20871
+p1_s051,train,True,diffusion+CLAHE,Seeded region growing,0.7733863205936229,0.6305052141338463,19480
+p1_s051,train,True,Gaussian+HE,Adaptive mean,0.8455063223125694,0.7323611542041576,15188
+p1_s051,train,True,Gaussian+HE,Seeded region growing,0.915129151291513,0.8435374149659864,12203
+p1_s051,train,True,Gaussian+CLAHE,Adaptive mean,0.7452596374929081,0.5939552594002856,20760
+p1_s051,train,True,Gaussian+CLAHE,Seeded region growing,0.7700074331020813,0.626026086518608,19559
+p1_s052,train,True,unenhanced,Adaptive mean,0.8372549019607843,0.7200674536256324,19040
+p1_s052,train,True,unenhanced,Seeded region growing,0.9084507042253521,0.832258064516129,16336
+p1_s052,train,True,diffusion,Adaptive mean,0.8390928081169801,0.7227906020256027,18890
+p1_s052,train,True,diffusion,Seeded region growing,0.9034821370889592,0.8239556943380664,16338
+p1_s052,train,True,Gaussian,Adaptive mean,0.8384310688864401,0.7218091379929235,18957
+p1_s052,train,True,Gaussian,Seeded region growing,0.9046819502744592,0.8259536583927835,16350
+p1_s052,train,True,HE,Adaptive mean,0.861793787556036,0.7571508379888268,16833
+p1_s052,train,True,HE,Seeded region growing,0.9411515813969888,0.8888444888444889,13741
+p1_s052,train,True,CLAHE,Adaptive mean,0.7916018662519441,0.6550836550836551,21388
+p1_s052,train,True,CLAHE,Seeded region growing,0.8927270443411631,0.8062393647192286,17224
+p1_s052,train,True,homomorphic,Adaptive mean,0.7609236979371445,0.6141056016246403,23531
+p1_s052,train,True,homomorphic,Seeded region growing,0.7834294141305805,0.6439654412412942,22675
+p1_s052,train,True,diffusion+HE,Adaptive mean,0.8187923365409774,0.6931823775535318,19777
+p1_s052,train,True,diffusion+HE,Seeded region growing,0.8595705237138884,0.7537252777025196,17745
+p1_s052,train,True,diffusion+CLAHE,Adaptive mean,0.758713490409224,0.6112315606002636,23281
+p1_s052,train,True,diffusion+CLAHE,Seeded region growing,0.7894304940095191,0.652114967462039,21938
+p1_s052,train,True,Gaussian+HE,Adaptive mean,0.8254005655042412,0.7027081243731194,19332
+p1_s052,train,True,Gaussian+HE,Seeded region growing,0.8711474893750983,0.77171063639913,17145
+p1_s052,train,True,Gaussian+CLAHE,Adaptive mean,0.7588170172386526,0.6113659531090724,23318
+p1_s052,train,True,Gaussian+CLAHE,Seeded region growing,0.7871262865544846,0.6489762931034483,22106
+p1_s053,test,True,unenhanced,Adaptive mean,0.8347016504443504,0.7162986635676932,19792
+p1_s053,test,True,unenhanced,Seeded region growing,0.9344308827703661,0.876931273308471,16054
+p1_s053,test,True,diffusion,Adaptive mean,0.8382390508359115,0.7215245541167847,19578
+p1_s053,test,True,diffusion,Seeded region growing,0.9299719887955182,0.8691099476439791,16120
+p1_s053,test,True,Gaussian,Adaptive mean,0.8369919274890242,0.7196785192401364,19652
+p1_s053,test,True,Gaussian,Seeded region growing,0.9315404962841668,0.8718538166814029,16103
+p1_s053,test,True,HE,Adaptive mean,0.8739444562997287,0.7761113216741566,17150
+p1_s053,test,True,HE,Seeded region growing,0.9400131406044678,0.8868158433025476,14787
+p1_s053,test,True,CLAHE,Adaptive mean,0.8101375972154239,0.6808666240058506,21121
+p1_s053,test,True,CLAHE,Seeded region growing,0.9301714428732324,0.869458416189028,16311
+p1_s053,test,True,homomorphic,Adaptive mean,0.7622695952836994,0.6158607661079626,24548
+p1_s053,test,True,homomorphic,Seeded region growing,0.8066301199834506,0.6759263271939329,23019
+p1_s053,test,True,diffusion+HE,Adaptive mean,0.8273027235613221,0.7054699794935381,20109
+p1_s053,test,True,diffusion+HE,Seeded region growing,0.9191994530424513,0.8504801886249929,16525
+p1_s053,test,True,diffusion+CLAHE,Adaptive mean,0.7684260343238598,0.6239381927028558,24494
+p1_s053,test,True,diffusion+CLAHE,Seeded region growing,0.8283242135906628,0.7069568418146682,21446
+p1_s053,test,True,Gaussian+HE,Adaptive mean,0.8347533696178725,0.7163748410447032,19440
+p1_s053,test,True,Gaussian+HE,Seeded region growing,0.9414607429363059,0.8893961529096664,15386
+p1_s053,test,True,Gaussian+CLAHE,Adaptive mean,0.7683300530655971,0.6238116428658117,24486
+p1_s053,test,True,Gaussian+CLAHE,Seeded region growing,0.8265648937027978,0.70439761795694,21554
+p1_s054,test,True,unenhanced,Adaptive mean,0.8519264330782655,0.7420486435921422,20333
+p1_s054,test,True,unenhanced,Seeded region growing,0.9320702538907358,0.8727823691460055,17079
+p1_s054,test,True,diffusion,Adaptive mean,0.8540656973613355,0.7453007518796992,20228
+p1_s054,test,True,diffusion,Seeded region growing,0.927942518919874,0.8655716090754271,17047
+p1_s054,test,True,Gaussian,Adaptive mean,0.8530741897275762,0.7437919541848566,20236
+p1_s054,test,True,Gaussian,Seeded region growing,0.9291834751626866,0.8677335973161745,17049
+p1_s054,test,True,HE,Adaptive mean,0.8825289827701427,0.789755590223609,17505
+p1_s054,test,True,HE,Seeded region growing,0.9228280114781122,0.8567137108201553,15846
+p1_s054,test,True,CLAHE,Adaptive mean,0.8595617258745066,0.7537117486990977,19823
+p1_s054,test,True,CLAHE,Seeded region growing,0.9274313178662552,0.8646824518698827,16794
+p1_s054,test,True,homomorphic,Adaptive mean,0.7843043654676946,0.6451486237091137,24985
+p1_s054,test,True,homomorphic,Seeded region growing,0.8376894797804301,0.7207105719237435,22802
+p1_s054,test,True,diffusion+HE,Adaptive mean,0.8555817035894939,0.7476127446345845,20057
+p1_s054,test,True,diffusion+HE,Seeded region growing,0.9305204272919332,0.8700684436035836,16695
+p1_s054,test,True,diffusion+CLAHE,Adaptive mean,0.8287817258883249,0.7076236293503229,22488
+p1_s054,test,True,diffusion+CLAHE,Seeded region growing,0.9097428079387934,0.8344295406287223,18509
+p1_s054,test,True,Gaussian+HE,Adaptive mean,0.8578764784615804,0.7511240792117095,19697
+p1_s054,test,True,Gaussian+HE,Seeded region growing,0.9299591154615178,0.8690874609549308,16597
+p1_s054,test,True,Gaussian+CLAHE,Adaptive mean,0.8255799246161241,0.7029681643906431,22619
+p1_s054,test,True,Gaussian+CLAHE,Seeded region growing,0.9100121034705998,0.8348827600454498,18615
+p1_s055,train,True,unenhanced,Adaptive mean,0.8024416283711646,0.6700647311911314,23169
+p1_s055,train,True,unenhanced,Seeded region growing,0.8629184781273794,0.758888840886508,20796
+p1_s055,train,True,diffusion,Adaptive mean,0.8042318178640505,0.6725649920099778,22996
+p1_s055,train,True,diffusion,Seeded region growing,0.8569814009483796,0.7497528051244573,20784
+p1_s055,train,True,Gaussian,Adaptive mean,0.8029587588099835,0.670786211184952,23074
+p1_s055,train,True,Gaussian,Seeded region growing,0.8586945837019562,0.7523793118298092,20775
+p1_s055,train,True,HE,Adaptive mean,0.8083420943253221,0.6783340172343044,20984
+p1_s055,train,True,HE,Seeded region growing,0.8727319922128488,0.7742009763286359,18608
+p1_s055,train,True,CLAHE,Adaptive mean,0.8004021886545386,0.6672254493002222,22849
+p1_s055,train,True,CLAHE,Seeded region growing,0.870563989142455,0.7707953179936802,19871
+p1_s055,train,True,homomorphic,Adaptive mean,0.7474482475917196,0.5967404110485666,28873
+p1_s055,train,True,homomorphic,Seeded region growing,0.7997314738620123,0.6662937971349187,26261
+p1_s055,train,True,diffusion+HE,Adaptive mean,0.7875296194768387,0.6495248313917842,23129
+p1_s055,train,True,diffusion+HE,Seeded region growing,0.8589530849298537,0.7527763088313062,19857
+p1_s055,train,True,diffusion+CLAHE,Adaptive mean,0.7624426253780908,0.6160866889997949,27360
+p1_s055,train,True,diffusion+CLAHE,Seeded region growing,0.8372669065756881,0.7200852124281523,22877
+p1_s055,train,True,Gaussian+HE,Adaptive mean,0.7867016864805088,0.6483992252478068,23487
+p1_s055,train,True,Gaussian+HE,Seeded region growing,0.8540556615697257,0.7452854671280277,20434
+p1_s055,train,True,Gaussian+CLAHE,Adaptive mean,0.761729258011904,0.615155661991105,27294
+p1_s055,train,True,Gaussian+CLAHE,Seeded region growing,0.8376371702077983,0.7206331351438213,22913
+p1_s056,train,True,unenhanced,Adaptive mean,0.8395607899404157,0.7234853688693502,27168
+p1_s056,train,True,unenhanced,Seeded region growing,0.8940005553063796,0.8083191719450024,23808
+p1_s056,train,True,diffusion,Adaptive mean,0.8415940522823567,0.7265104723784549,27023
+p1_s056,train,True,diffusion,Seeded region growing,0.8908323023761785,0.8031538461538461,23869
+p1_s056,train,True,Gaussian,Adaptive mean,0.8405808681061862,0.7250017228309559,27050
+p1_s056,train,True,Gaussian,Seeded region growing,0.8916634652324241,0.8045060658578856,23841
+p1_s056,train,True,HE,Adaptive mean,0.8369762454635434,0.719655331371228,25483
+p1_s056,train,True,HE,Seeded region growing,0.8831590256309062,0.7907652440221445,22596
+p1_s056,train,True,CLAHE,Adaptive mean,0.8348690298957873,0.7165452222260593,26693
+p1_s056,train,True,CLAHE,Seeded region growing,0.8875035054037147,0.7977584735903204,23344
+p1_s056,train,True,homomorphic,Adaptive mean,0.7776417931323869,0.6361815945304231,34183
+p1_s056,train,True,homomorphic,Seeded region growing,0.8365902219600324,0.7190847436141218,31231
+p1_s056,train,True,diffusion+HE,Adaptive mean,0.8240282685512368,0.7007211538461539,29342
+p1_s056,train,True,diffusion+HE,Seeded region growing,0.8752692142022029,0.778203304519094,25740
+p1_s056,train,True,diffusion+CLAHE,Adaptive mean,0.7964020818598916,0.6616844960072322,32130
+p1_s056,train,True,diffusion+CLAHE,Seeded region growing,0.8431105047748977,0.7287735849056604,28297
+p1_s056,train,True,Gaussian+HE,Adaptive mean,0.822764724999522,0.6988957453718739,29296
+p1_s056,train,True,Gaussian+HE,Seeded region growing,0.8763510326298735,0.7799153099218807,25746
+p1_s056,train,True,Gaussian+CLAHE,Adaptive mean,0.7943354647592211,0.6588362198118296,32349
+p1_s056,train,True,Gaussian+CLAHE,Seeded region growing,0.8411569831644613,0.7258593018590344,28604
+p1_s057,test,True,unenhanced,Adaptive mean,0.7989455433282615,0.6652034292784963,32189
+p1_s057,test,True,unenhanced,Seeded region growing,0.8598474091743814,0.7541511689691818,28488
+p1_s057,test,True,diffusion,Adaptive mean,0.7992126682389659,0.6655738673282533,32060
+p1_s057,test,True,diffusion,Seeded region growing,0.8541996830427893,0.7455048409405256,28671
+p1_s057,test,True,Gaussian,Adaptive mean,0.7989859774149515,0.6652594910550865,32076
+p1_s057,test,True,Gaussian,Seeded region growing,0.8559764118847811,0.7482157018239493,28575
+p1_s057,test,True,HE,Adaptive mean,0.7987507392075694,0.6649333866650257,29779
+p1_s057,test,True,HE,Seeded region growing,0.8632058648702199,0.7593334960086451,26137
+p1_s057,test,True,CLAHE,Adaptive mean,0.7909393038306805,0.654176673128671,32837
+p1_s057,test,True,CLAHE,Seeded region growing,0.8503201506591337,0.7396147293932643,28767
+p1_s057,test,True,homomorphic,Adaptive mean,0.7407912264940054,0.5882989716085224,40225
+p1_s057,test,True,homomorphic,Seeded region growing,0.7801520839349312,0.6395486467292669,38001
+p1_s057,test,True,diffusion+HE,Adaptive mean,0.7777569870889822,0.6363358013694818,34454
+p1_s057,test,True,diffusion+HE,Seeded region growing,0.8312659613279825,0.7112533166848759,30487
+p1_s057,test,True,diffusion+CLAHE,Adaptive mean,0.7511753549970517,0.6015058703420112,38414
+p1_s057,test,True,diffusion+CLAHE,Seeded region growing,0.7951396506623913,0.6599434126117041,34922
+p1_s057,test,True,Gaussian+HE,Adaptive mean,0.777682960131076,0.6362367002708816,34259
+p1_s057,test,True,Gaussian+HE,Seeded region growing,0.838785648574057,0.7223348966915959,30017
+p1_s057,test,True,Gaussian+CLAHE,Adaptive mean,0.7490958695514244,0.5988435494915169,38711
+p1_s057,test,True,Gaussian+CLAHE,Seeded region growing,0.7873714342775355,0.6493096538662129,35753
+p1_s058,test,True,unenhanced,Adaptive mean,0.8713557904341875,0.7720376209340556,33251
+p1_s058,test,True,unenhanced,Seeded region growing,0.9272488467452589,0.8643652760772838,29928
+p1_s058,test,True,diffusion,Adaptive mean,0.8728778720099882,0.7744306054629454,33173
+p1_s058,test,True,diffusion,Seeded region growing,0.9281668959779861,0.8659621469938504,30002
+p1_s058,test,True,Gaussian,Adaptive mean,0.8719900149167402,0.7730339504506936,33194
+p1_s058,test,True,Gaussian,Seeded region growing,0.9280752856822765,0.8658026755852842,29978
+p1_s058,test,True,HE,Adaptive mean,0.8656403517006164,0.7631092599233167,31414
+p1_s058,test,True,HE,Seeded region growing,0.9145979136405652,0.8426351166398005,28080
+p1_s058,test,True,CLAHE,Adaptive mean,0.8581464469062415,0.751538097491718,34114
+p1_s058,test,True,CLAHE,Seeded region growing,0.9243705616526792,0.8593764066860727,29456
+p1_s058,test,True,homomorphic,Adaptive mean,0.8370112377894479,0.7197070728340469,40998
+p1_s058,test,True,homomorphic,Seeded region growing,0.8832477499861963,0.7909075177375096,39940
+p1_s058,test,True,diffusion+HE,Adaptive mean,0.8611228612687253,0.7561156791926023,36053
+p1_s058,test,True,diffusion+HE,Seeded region growing,0.9326779492284719,0.8738486650343943,31784
+p1_s058,test,True,diffusion+CLAHE,Adaptive mean,0.8398630553024655,0.7239344106237654,39934
+p1_s058,test,True,diffusion+CLAHE,Seeded region growing,0.8829481863782656,0.790427243939158,36474
+p1_s058,test,True,Gaussian+HE,Adaptive mean,0.8613479288030639,0.756462795432872,35645
+p1_s058,test,True,Gaussian+HE,Seeded region growing,0.9333562457039305,0.8750402765165939,31508
+p1_s058,test,True,Gaussian+CLAHE,Adaptive mean,0.8389118162620254,0.7225220513064359,39947
+p1_s058,test,True,Gaussian+CLAHE,Seeded region growing,0.8817247865721314,0.7884685057709229,36606
+p1_s059,test,True,unenhanced,Adaptive mean,0.884048092123392,0.7921919268058119,35702
+p1_s059,test,True,unenhanced,Seeded region growing,0.9486266995163792,0.9022739107793786,32505
+p1_s059,test,True,diffusion,Adaptive mean,0.884997318102086,0.7937176586837247,35732
+p1_s059,test,True,diffusion,Seeded region growing,0.9479171415978966,0.9009909571548262,32550
+p1_s059,test,True,Gaussian,Adaptive mean,0.8840399002493765,0.7921787709497207,35723
+p1_s059,test,True,Gaussian,Seeded region growing,0.948051750611916,0.9012342110587623,32528
+p1_s059,test,True,HE,Adaptive mean,0.8842292842292843,0.7924829642248722,34091
+p1_s059,test,True,HE,Seeded region growing,0.9404924336392955,0.8876693885913308,31247
+p1_s059,test,True,CLAHE,Adaptive mean,0.8689756691341949,0.7683085548380638,37402
+p1_s059,test,True,CLAHE,Seeded region growing,0.9453515494835055,0.8963665086887835,32773
+p1_s059,test,True,homomorphic,Adaptive mean,0.8400093882021593,0.7241518850745262,43443
+p1_s059,test,True,homomorphic,Seeded region growing,0.882752919844275,0.7901143225375308,41755
+p1_s059,test,True,diffusion+HE,Adaptive mean,0.8533627342888643,0.7442307692307693,41125
+p1_s059,test,True,diffusion+HE,Seeded region growing,0.9478117186014886,0.9008004891878371,35138
+p1_s059,test,True,diffusion+CLAHE,Adaptive mean,0.8502777591861321,0.7395505879613459,41456
+p1_s059,test,True,diffusion+CLAHE,Seeded region growing,0.903365140308283,0.8237611018149054,37595
+p1_s059,test,True,Gaussian+HE,Adaptive mean,0.8576281401528641,0.7507434052757794,39757
+p1_s059,test,True,Gaussian+HE,Seeded region growing,0.9500339804390864,0.904823549276749,34437
+p1_s059,test,True,Gaussian+CLAHE,Adaptive mean,0.8475993873609908,0.7355075813609467,41836
+p1_s059,test,True,Gaussian+CLAHE,Seeded region growing,0.9018783291281188,0.82129180495277,38091
+p1_s060,test,True,unenhanced,Adaptive mean,0.8884118433310381,0.7992275178545402,37875
+p1_s060,test,True,unenhanced,Seeded region growing,0.9496346039897294,0.9040992854456562,34690
+p1_s060,test,True,diffusion,Adaptive mean,0.8897722678884248,0.8014322126471659,38018
+p1_s060,test,True,diffusion,Seeded region growing,0.948978873735028,0.9029113212095241,34857
+p1_s060,test,True,Gaussian,Adaptive mean,0.8892186888652033,0.8005344345924936,37927
+p1_s060,test,True,Gaussian,Seeded region growing,0.9491181608159126,0.9031635388739946,34796
+p1_s060,test,True,HE,Adaptive mean,0.8861029829840935,0.7954981200667314,35917
+p1_s060,test,True,HE,Seeded region growing,0.9407712900658418,0.8881663433427143,32913
+p1_s060,test,True,CLAHE,Adaptive mean,0.883070001751054,0.7906225127227997,38049
+p1_s060,test,True,CLAHE,Seeded region growing,0.9459677533513582,0.8974751544453398,34451
+p1_s060,test,True,homomorphic,Adaptive mean,0.8560670382812212,0.7483542016264361,45075
+p1_s060,test,True,homomorphic,Seeded region growing,0.8791444641799881,0.78435127104655,44880
+p1_s060,test,True,diffusion+HE,Adaptive mean,0.8638803098577287,0.7603779050335346,42812
+p1_s060,test,True,diffusion+HE,Seeded region growing,0.9507083704058586,0.906047797954498,36863
+p1_s060,test,True,diffusion+CLAHE,Adaptive mean,0.8637268776535123,0.7601401992769597,43655
+p1_s060,test,True,diffusion+CLAHE,Seeded region growing,0.914867617107943,0.8430930930930931,39913
+p1_s060,test,True,Gaussian+HE,Adaptive mean,0.864226349271496,0.7609142444158367,41776
+p1_s060,test,True,Gaussian+HE,Seeded region growing,0.950207811510831,0.905138961719979,36470
+p1_s060,test,True,Gaussian+CLAHE,Adaptive mean,0.8622863862686716,0.7579116359877724,43742
+p1_s060,test,True,Gaussian+CLAHE,Seeded region growing,0.9137774979339656,0.8412433881602782,40041
+p1_s061,train,True,unenhanced,Adaptive mean,0.8865879898285193,0.7962802464219625,39326
+p1_s061,train,True,unenhanced,Seeded region growing,0.9466713708035932,0.8987426569102339,36335
+p1_s061,train,True,diffusion,Adaptive mean,0.8872350963167636,0.7973248377802244,39367
+p1_s061,train,True,diffusion,Seeded region growing,0.9454959596507403,0.8966262085990537,36397
+p1_s061,train,True,Gaussian,Adaptive mean,0.8866283240085032,0.7963453203701535,39318
+p1_s061,train,True,Gaussian,Seeded region growing,0.945824570924632,0.8972174315941208,36346
+p1_s061,train,True,HE,Adaptive mean,0.8831837347060193,0.790804863925883,39959
+p1_s061,train,True,HE,Seeded region growing,0.9479478669149195,0.9010464758387196,36759
+p1_s061,train,True,CLAHE,Adaptive mean,0.8811372533718314,0.7875293515913794,39528
+p1_s061,train,True,CLAHE,Seeded region growing,0.9410032715376226,0.8885799608691175,36001
+p1_s061,train,True,homomorphic,Adaptive mean,0.851144446959858,0.7408628915162829,46568
+p1_s061,train,True,homomorphic,Seeded region growing,0.8844481806172692,0.7928346897472334,45911
+p1_s061,train,True,diffusion+HE,Adaptive mean,0.8509450171821306,0.7405607476635514,46449
+p1_s061,train,True,diffusion+HE,Seeded region growing,0.9080505227772697,0.8315865721982026,43555
+p1_s061,train,True,diffusion+CLAHE,Adaptive mean,0.8606540405578224,0.7553930686507173,44746
+p1_s061,train,True,diffusion+CLAHE,Seeded region growing,0.9173606336109201,0.8473372224313135,41175
+p1_s061,train,True,Gaussian+HE,Adaptive mean,0.8513188872339403,0.7411272613196696,45893
+p1_s061,train,True,Gaussian+HE,Seeded region growing,0.937553530111087,0.8824477813071518,40868
+p1_s061,train,True,Gaussian+CLAHE,Adaptive mean,0.8580651424688122,0.751413390010627,45045
+p1_s061,train,True,Gaussian+CLAHE,Seeded region growing,0.9148263388226962,0.843022984754534,41703
+p1_s062,train,True,unenhanced,Adaptive mean,0.8949171256853913,0.8098190158275995,40455
+p1_s062,train,True,unenhanced,Seeded region growing,0.9514849033737734,0.9074594218388805,37495
+p1_s062,train,True,diffusion,Adaptive mean,0.8957578341505009,0.8111969111969112,40503
+p1_s062,train,True,diffusion,Seeded region growing,0.9509852409089726,0.9065508684863524,37590
+p1_s062,train,True,Gaussian,Adaptive mean,0.8951494549878956,0.8101995867487114,40479
+p1_s062,train,True,Gaussian,Seeded region growing,0.9509660955158585,0.9065160729800174,37560
+p1_s062,train,True,HE,Adaptive mean,0.8932750177563455,0.8071336891170708,41009
+p1_s062,train,True,HE,Seeded region growing,0.9573947238209328,0.9182715124266267,37554
+p1_s062,train,True,CLAHE,Adaptive mean,0.8890055103647336,0.8001889466225791,40787
+p1_s062,train,True,CLAHE,Seeded region growing,0.9464602693954265,0.8983621992616269,37372
+p1_s062,train,True,homomorphic,Adaptive mean,0.8691615965379649,0.7685992922393219,46717
+p1_s062,train,True,homomorphic,Seeded region growing,0.9015432243538628,0.8207361858399522,46032
+p1_s062,train,True,diffusion+HE,Adaptive mean,0.8664657470731425,0.7643930872277329,47026
+p1_s062,train,True,diffusion+HE,Seeded region growing,0.9138779878701392,0.841413743266325,44846
+p1_s062,train,True,diffusion+CLAHE,Adaptive mean,0.8725781428519886,0.7739588667008022,43905
+p1_s062,train,True,diffusion+CLAHE,Seeded region growing,0.9292511895817681,0.8678517132499123,40616
+p1_s062,train,True,Gaussian+HE,Adaptive mean,0.8657738441830675,0.763316768655797,46626
+p1_s062,train,True,Gaussian+HE,Seeded region growing,0.9180826114009477,0.8485699750049769,44328
+p1_s062,train,True,Gaussian+CLAHE,Adaptive mean,0.871364814281601,0.7720517890171567,44108
+p1_s062,train,True,Gaussian+CLAHE,Seeded region growing,0.9282173581890147,0.8660500011649852,40845
+p1_s063,train,True,unenhanced,Adaptive mean,0.9054796207363626,0.8272843867425691,41247
+p1_s063,train,True,unenhanced,Seeded region growing,0.9616320705429616,0.9260995483997644,38514
+p1_s063,train,True,diffusion,Adaptive mean,0.9067103916758102,0.8293414524131709,41150
+p1_s063,train,True,diffusion,Seeded region growing,0.9613801715021087,0.9256324067031431,38520
+p1_s063,train,True,Gaussian,Adaptive mean,0.9059144093604744,0.8280105479050689,41144
+p1_s063,train,True,Gaussian,Seeded region growing,0.961324277139908,0.9255287824508024,38510
+p1_s063,train,True,HE,Adaptive mean,0.9077565822521165,0.8310936623667975,41658
+p1_s063,train,True,HE,Seeded region growing,0.9664665174028089,0.9351090542070799,38645
+p1_s063,train,True,CLAHE,Adaptive mean,0.8994978549141965,0.8173522050191596,42085
+p1_s063,train,True,CLAHE,Seeded region growing,0.961394579463036,0.9256591198667059,38627
+p1_s063,train,True,homomorphic,Adaptive mean,0.8852024652957778,0.794047742068823,46842
+p1_s063,train,True,homomorphic,Seeded region growing,0.9038614626717584,0.8245868855909905,46714
+p1_s063,train,True,diffusion+HE,Adaptive mean,0.8862979093080942,0.795812378117623,47520
+p1_s063,train,True,diffusion+HE,Seeded region growing,0.9098256900976647,0.8345690059227066,46148
+p1_s063,train,True,diffusion+CLAHE,Adaptive mean,0.8889883827791786,0.8001611945363536,44911
+p1_s063,train,True,diffusion+CLAHE,Seeded region growing,0.9338558107470701,0.8759188674108358,42720
+p1_s063,train,True,Gaussian+HE,Adaptive mean,0.8849948766363103,0.7937137310782066,46894
+p1_s063,train,True,Gaussian+HE,Seeded region growing,0.9213308347770746,0.8541366199029763,44886
+p1_s063,train,True,Gaussian+CLAHE,Adaptive mean,0.8880662996451602,0.7986683912554865,44864
+p1_s063,train,True,Gaussian+CLAHE,Seeded region growing,0.9330979102167183,0.8745862616186806,42725
+p1_s064,train,True,unenhanced,Adaptive mean,0.9101808104115543,0.8351668048305065,41784
+p1_s064,train,True,unenhanced,Seeded region growing,0.9616592069595915,0.9261498858613822,39190
+p1_s064,train,True,diffusion,Adaptive mean,0.9123321481372872,0.8387966478689703,41718
+p1_s064,train,True,diffusion,Seeded region growing,0.9565053709466921,0.9166366019674339,39563
+p1_s064,train,True,Gaussian,Adaptive mean,0.9115774293291617,0.8375216151272205,41698
+p1_s064,train,True,Gaussian,Seeded region growing,0.9576689660371669,0.9187762187183567,39462
+p1_s064,train,True,HE,Adaptive mean,0.9152624796362487,0.8437640096834932,42129
+p1_s064,train,True,HE,Seeded region growing,0.9623111448258423,0.9273600077976509,38970
+p1_s064,train,True,CLAHE,Adaptive mean,0.9072419181560699,0.8302312590771981,41787
+p1_s064,train,True,CLAHE,Seeded region growing,0.9603359303855105,0.923698296836983,38939
+p1_s064,train,True,homomorphic,Adaptive mean,0.8855415490462748,0.7945935968168674,47374
+p1_s064,train,True,homomorphic,Seeded region growing,0.9043777339196473,0.8254466543064217,46518
+p1_s064,train,True,diffusion+HE,Adaptive mean,0.8860632690928546,0.7954341072596468,47722
+p1_s064,train,True,diffusion+HE,Seeded region growing,0.9104241719930273,0.8355766974551505,45925
+p1_s064,train,True,diffusion+CLAHE,Adaptive mean,0.8997191947075341,0.8177177956570637,43919
+p1_s064,train,True,diffusion+CLAHE,Seeded region growing,0.9445069458031696,0.894849039553259,41651
+p1_s064,train,True,Gaussian+HE,Adaptive mean,0.8883566902336454,0.7991382509380283,47144
+p1_s064,train,True,Gaussian+HE,Seeded region growing,0.9197425549188718,0.851410521729659,44864
+p1_s064,train,True,Gaussian+CLAHE,Adaptive mean,0.8973755484855295,0.8138542068906337,44426
+p1_s064,train,True,Gaussian+CLAHE,Seeded region growing,0.9380861220830203,0.8833919036100589,42409
+p1_s065,train,True,unenhanced,Adaptive mean,0.9062044191569126,0.828495228019132,41783
+p1_s065,train,True,unenhanced,Seeded region growing,0.9594993272518547,0.922151568357614,39837
+p1_s065,train,True,diffusion,Adaptive mean,0.9072100388983224,0.8301778669193979,41863
+p1_s065,train,True,diffusion,Seeded region growing,0.9590988167651667,0.9214119766725143,39875
+p1_s065,train,True,Gaussian,Adaptive mean,0.9065441965308164,0.8290634094717347,41785
+p1_s065,train,True,Gaussian,Seeded region growing,0.9589534740219672,0.9211437242164161,39856
+p1_s065,train,True,HE,Adaptive mean,0.910641989589358,0.8359437217945315,41818
+p1_s065,train,True,HE,Seeded region growing,0.961452499937219,0.9257665151368605,38468
+p1_s065,train,True,CLAHE,Adaptive mean,0.9048493229067328,0.8262327201480353,42714
+p1_s065,train,True,CLAHE,Seeded region growing,0.9558514022808478,0.915436178690292,40550
+p1_s065,train,True,homomorphic,Adaptive mean,0.8871011296638013,0.797108482458801,47702
+p1_s065,train,True,homomorphic,Seeded region growing,0.9062896789406857,0.8286377676887037,47034
+p1_s065,train,True,diffusion+HE,Adaptive mean,0.8883046544428773,0.7990540375949008,47451
+p1_s065,train,True,diffusion+HE,Seeded region growing,0.9243911768455948,0.85941204362257,45099
+p1_s065,train,True,diffusion+CLAHE,Adaptive mean,0.8933213702348909,0.8072093796773657,45760
+p1_s065,train,True,diffusion+CLAHE,Seeded region growing,0.9375940473228356,0.8825195726362278,43225
+p1_s065,train,True,Gaussian+HE,Adaptive mean,0.8878911595399387,0.7983851285388871,47249
+p1_s065,train,True,Gaussian+HE,Seeded region growing,0.9256653197714922,0.8616172751442838,44950
+p1_s065,train,True,Gaussian+CLAHE,Adaptive mean,0.8921349865427527,0.8052740863787375,45768
+p1_s065,train,True,Gaussian+CLAHE,Seeded region growing,0.9375836303567834,0.8825011145786893,43275
+p1_s066,train,True,unenhanced,Adaptive mean,0.9016319735578968,0.820883303093331,41752
+p1_s066,train,True,unenhanced,Seeded region growing,0.9486694381519006,0.9023512419198257,39801
+p1_s066,train,True,diffusion,Adaptive mean,0.9037963919091295,0.8244785779196312,41774
+p1_s066,train,True,diffusion,Seeded region growing,0.9442736737729301,0.8944303559688175,40139
+p1_s066,train,True,Gaussian,Adaptive mean,0.9029457892113357,0.8230639656013121,41712
+p1_s066,train,True,Gaussian,Seeded region growing,0.9445774167545111,0.8949755593156609,40094
+p1_s066,train,True,HE,Adaptive mean,0.9046119475704388,0.8258369676061533,43610
+p1_s066,train,True,HE,Seeded region growing,0.9492373155498046,0.9033793544414711,39833
+p1_s066,train,True,CLAHE,Adaptive mean,0.895637611791394,0.810999741891078,43656
+p1_s066,train,True,CLAHE,Seeded region growing,0.9436446007497772,0.8933021986914202,41350
+p1_s066,train,True,homomorphic,Adaptive mean,0.8843515748524109,0.7926794453507341,47372
+p1_s066,train,True,homomorphic,Seeded region growing,0.8937285605205876,0.8078745673314653,47206
+p1_s066,train,True,diffusion+HE,Adaptive mean,0.8752469911981319,0.7781681705661583,48531
+p1_s066,train,True,diffusion+HE,Seeded region growing,0.8855325734554862,0.7945791436912099,47982
+p1_s066,train,True,diffusion+CLAHE,Adaptive mean,0.8905082428722036,0.8026271823573636,45776
+p1_s066,train,True,diffusion+CLAHE,Seeded region growing,0.9199006739978716,0.8516815554387809,44029
+p1_s066,train,True,Gaussian+HE,Adaptive mean,0.8763428160046794,0.7799022944780363,48358
+p1_s066,train,True,Gaussian+HE,Seeded region growing,0.8881307521421771,0.798772655915513,47687
+p1_s066,train,True,Gaussian+CLAHE,Adaptive mean,0.889233009372147,0.8005576478911338,45992
+p1_s066,train,True,Gaussian+CLAHE,Seeded region growing,0.9171808034663025,0.8470304242872366,44391
+p1_s067,test,True,unenhanced,Adaptive mean,0.909778872300036,0.8344902232993717,39228
+p1_s067,test,True,unenhanced,Seeded region growing,0.944283902349726,0.8944487106443063,37741
+p1_s067,test,True,diffusion,Adaptive mean,0.9122361244786654,0.8386343258930679,39189
+p1_s067,test,True,diffusion,Seeded region growing,0.9437428844367091,0.8934783686010208,37681
+p1_s067,test,True,Gaussian,Adaptive mean,0.9115087413036224,0.8374056603773585,39170
+p1_s067,test,True,Gaussian,Seeded region growing,0.9439210760454284,0.8937978541516961,37692
+p1_s067,test,True,HE,Adaptive mean,0.9042862624237248,0.8252942638320945,42057
+p1_s067,test,True,HE,Seeded region growing,0.9449780300968231,0.8956951201533245,38415
+p1_s067,test,True,CLAHE,Adaptive mean,0.9072919558797546,0.830315069758847,40502
+p1_s067,test,True,CLAHE,Seeded region growing,0.9440220071107882,0.8939788645858934,38330
+p1_s067,test,True,homomorphic,Adaptive mean,0.8919832950210016,0.8050269377824122,44353
+p1_s067,test,True,homomorphic,Seeded region growing,0.8968701283127474,0.8130231546907273,44654
+p1_s067,test,True,diffusion+HE,Adaptive mean,0.8828185443075641,0.7902194758150437,45279
+p1_s067,test,True,diffusion+HE,Seeded region growing,0.882266224806293,0.7893348527053262,46057
+p1_s067,test,True,diffusion+CLAHE,Adaptive mean,0.9044887440684896,0.8256316301372961,41977
+p1_s067,test,True,diffusion+CLAHE,Seeded region growing,0.9343651108861927,0.8768154275271713,39317
+p1_s067,test,True,Gaussian+HE,Adaptive mean,0.8843589345992819,0.7926912714365137,45101
+p1_s067,test,True,Gaussian+HE,Seeded region growing,0.8868940328242102,0.7967741248162273,45592
+p1_s067,test,True,Gaussian+CLAHE,Adaptive mean,0.9022977861737724,0.8219877620804463,42255
+p1_s067,test,True,Gaussian+CLAHE,Seeded region growing,0.9311270922166359,0.8711298466228447,39829
+p1_s068,test,True,unenhanced,Adaptive mean,0.9050606086293126,0.8265851203839901,35370
+p1_s068,test,True,unenhanced,Seeded region growing,0.9515784580070605,0.9076296316825098,33421
+p1_s068,test,True,diffusion,Adaptive mean,0.9072570377705474,0.8302565828651322,35278
+p1_s068,test,True,diffusion,Seeded region growing,0.9524905665875085,0.9092906815020863,33227
+p1_s068,test,True,Gaussian,Adaptive mean,0.9067911714770798,0.8294766268054046,35268
+p1_s068,test,True,Gaussian,Seeded region growing,0.9523865010122784,0.9091010204932848,33245
+p1_s068,test,True,HE,Adaptive mean,0.9025531383192881,0.8224116992207267,36617
+p1_s068,test,True,HE,Seeded region growing,0.9504117698777879,0.9055091726468042,32830
+p1_s068,test,True,CLAHE,Adaptive mean,0.9067200201474682,0.8293575633478372,36061
+p1_s068,test,True,CLAHE,Seeded region growing,0.9526109528423305,0.9095101342022422,33739
+p1_s068,test,True,homomorphic,Adaptive mean,0.8948556430446194,0.8097183299292262,40788
+p1_s068,test,True,homomorphic,Seeded region growing,0.9190813192682601,0.8502779493514515,39478
+p1_s068,test,True,diffusion+HE,Adaptive mean,0.8852973603995071,0.7942004701063557,41683
+p1_s068,test,True,diffusion+HE,Seeded region growing,0.9159003065440491,0.8448487828866487,39618
+p1_s068,test,True,diffusion+CLAHE,Adaptive mean,0.9047625592742767,0.8260880477887657,37343
+p1_s068,test,True,diffusion+CLAHE,Seeded region growing,0.9408216683737339,0.8882561512839798,34884
+p1_s068,test,True,Gaussian+HE,Adaptive mean,0.885937296734747,0.7952310890025456,41458
+p1_s068,test,True,Gaussian+HE,Seeded region growing,0.9209755048264365,0.8535260403688014,38970
+p1_s068,test,True,Gaussian+CLAHE,Adaptive mean,0.9043191361727655,0.8253490281960033,37936
+p1_s068,test,True,Gaussian+CLAHE,Seeded region growing,0.9408471413221738,0.8883015644188157,35320
+p1_s069,train,True,unenhanced,Adaptive mean,0.9230592294422082,0.8571123451516446,30040
+p1_s069,train,True,unenhanced,Seeded region growing,0.9389282832271689,0.8848867313915858,27418
+p1_s069,train,True,diffusion,Adaptive mean,0.923748496878449,0.8583017019713481,29882
+p1_s069,train,True,diffusion,Seeded region growing,0.9361306645095778,0.8799301129194034,27278
+p1_s069,train,True,Gaussian,Adaptive mean,0.9238269347958562,0.8584371460928653,29892
+p1_s069,train,True,Gaussian,Seeded region growing,0.937123791834348,0.8816866768065759,27321
+p1_s069,train,True,HE,Adaptive mean,0.9247737825459962,0.8600736919675755,32278
+p1_s069,train,True,HE,Seeded region growing,0.9384924381576915,0.8841128145416909,27428
+p1_s069,train,True,CLAHE,Adaptive mean,0.9174518165889781,0.8474928235509681,29673
+p1_s069,train,True,CLAHE,Seeded region growing,0.9425259805851838,0.8912994203930965,27584
+p1_s069,train,True,homomorphic,Adaptive mean,0.9150843402683141,0.8434612700628054,35217
+p1_s069,train,True,homomorphic,Seeded region growing,0.9330705654093527,0.8745382170165239,34632
+p1_s069,train,True,diffusion+HE,Adaptive mean,0.9128674108276924,0.8397020013195513,36096
+p1_s069,train,True,diffusion+HE,Seeded region growing,0.9399384063017472,0.8866828228561418,33792
+p1_s069,train,True,diffusion+CLAHE,Adaptive mean,0.9205528711091134,0.8528003331251301,31468
+p1_s069,train,True,diffusion+CLAHE,Seeded region growing,0.9488829609869956,0.9027376835961044,29155
+p1_s069,train,True,Gaussian+HE,Adaptive mean,0.9130233045456586,0.8399658505686982,35986
+p1_s069,train,True,Gaussian+HE,Seeded region growing,0.9453626894530032,0.8963865397125791,33307
+p1_s069,train,True,Gaussian+CLAHE,Adaptive mean,0.919226758642817,0.8505269407748256,31510
+p1_s069,train,True,Gaussian+CLAHE,Seeded region growing,0.9497076413067017,0.9042316964852176,29204
+p1_s070,train,True,unenhanced,Adaptive mean,0.8849081581995698,0.7935742375899681,24674
+p1_s070,train,True,unenhanced,Seeded region growing,0.9030925086643562,0.8233078138291409,21342
+p1_s070,train,True,diffusion,Adaptive mean,0.8878525979813053,0.7983227730152814,24579
+p1_s070,train,True,diffusion,Seeded region growing,0.9022435897435898,0.8218978102189781,21258
+p1_s070,train,True,Gaussian,Adaptive mean,0.8868937776026872,0.7967737128380895,24559
+p1_s070,train,True,Gaussian,Seeded region growing,0.9019651481094073,0.8214358101260691,21263
+p1_s070,train,True,HE,Adaptive mean,0.8726942263815306,0.7741415388837433,28048
+p1_s070,train,True,HE,Seeded region growing,0.9423934746590764,0.8910624623418357,23408
+p1_s070,train,True,CLAHE,Adaptive mean,0.8831152699569393,0.7906950880444856,24634
+p1_s070,train,True,CLAHE,Seeded region growing,0.9295731839694326,0.8684135804973026,22392
+p1_s070,train,True,homomorphic,Adaptive mean,0.8609932524625707,0.7559158488955988,29831
+p1_s070,train,True,homomorphic,Seeded region growing,0.8786558331589063,0.7835737315459019,28883
+p1_s070,train,True,diffusion+HE,Adaptive mean,0.8576611261244586,0.750793959427053,30356
+p1_s070,train,True,diffusion+HE,Seeded region growing,0.8844121026426657,0.7927767096951387,28550
+p1_s070,train,True,diffusion+CLAHE,Adaptive mean,0.8718290784872557,0.7727810226824811,25803
+p1_s070,train,True,diffusion+CLAHE,Seeded region growing,0.9297993346925636,0.8688084065294991,22925
+p1_s070,train,True,Gaussian+HE,Adaptive mean,0.8583500111185235,0.7518504090377873,30294
+p1_s070,train,True,Gaussian+HE,Seeded region growing,0.8932320923565645,0.8070636004060345,27956
+p1_s070,train,True,Gaussian+CLAHE,Adaptive mean,0.8706325210740243,0.7709027728529891,26273
+p1_s070,train,True,Gaussian+CLAHE,Seeded region growing,0.9330773333333333,0.8745501079740862,23205
+p1_s071,train,True,unenhanced,Adaptive mean,0.8635624919386045,0.7598855949516502,20984
+p1_s071,train,True,unenhanced,Seeded region growing,0.9112952223142778,0.8370453046522246,18429
+p1_s071,train,True,diffusion,Adaptive mean,0.8646254071661238,0.761533165021804,20594
+p1_s071,train,True,diffusion,Seeded region growing,0.9074032779574088,0.8305015562018471,18095
+p1_s071,train,True,Gaussian,Adaptive mean,0.8644208775213142,0.7612158945248123,20691
+p1_s071,train,True,Gaussian,Seeded region growing,0.9074718241268958,0.8306164034640856,18154
+p1_s071,train,True,HE,Adaptive mean,0.8500514467839486,0.7392082405831261,22066
+p1_s071,train,True,HE,Seeded region growing,0.8873865579376562,0.7975695101191602,20234
+p1_s071,train,True,CLAHE,Adaptive mean,0.8623862777299862,0.7580659945004583,20580
+p1_s071,train,True,CLAHE,Seeded region growing,0.9093040129485963,0.8336915361784873,18053
+p1_s071,train,True,homomorphic,Adaptive mean,0.8322563723503184,0.7127047004533017,24158
+p1_s071,train,True,homomorphic,Seeded region growing,0.8559896909723066,0.7482359942191618,23348
+p1_s071,train,True,diffusion+HE,Adaptive mean,0.8339844218094667,0.715242949930116,23944
+p1_s071,train,True,diffusion+HE,Seeded region growing,0.881383192601528,0.787922358015816,22011
+p1_s071,train,True,diffusion+CLAHE,Adaptive mean,0.8495758328160563,0.7384892086330935,20883
+p1_s071,train,True,diffusion+CLAHE,Seeded region growing,0.900403281880128,0.8188486442735734,18174
+p1_s071,train,True,Gaussian+HE,Adaptive mean,0.8335090577973737,0.714543960558751,23951
+p1_s071,train,True,Gaussian+HE,Seeded region growing,0.8813968094460495,0.787944122535148,22024
+p1_s071,train,True,Gaussian+CLAHE,Adaptive mean,0.8487684475754615,0.7372699660532428,21113
+p1_s071,train,True,Gaussian+CLAHE,Seeded region growing,0.9015153613873729,0.8206900030263291,18316
+p1_s072,train,True,unenhanced,Adaptive mean,0.7465621126070285,0.5956115736694421,21045
+p1_s072,train,True,unenhanced,Seeded region growing,0.7780074906367042,0.636671243624951,19733
+p1_s072,train,True,diffusion,Adaptive mean,0.7489873857192455,0.598704902867715,20922
+p1_s072,train,True,diffusion,Seeded region growing,0.7783995186522262,0.6371964734275722,19598
+p1_s072,train,True,Gaussian,Adaptive mean,0.7484953703703704,0.59807638953112,20918
+p1_s072,train,True,Gaussian,Seeded region growing,0.7778980278980279,0.6365246482337892,19622
+p1_s072,train,True,HE,Adaptive mean,0.7418365608495656,0.5896185962536673,21576
+p1_s072,train,True,HE,Seeded region growing,0.7800035559770047,0.6393490405635172,20104
+p1_s072,train,True,CLAHE,Adaptive mean,0.750434313784221,0.6005561148664845,19744
+p1_s072,train,True,CLAHE,Seeded region growing,0.771483766436094,0.62798011565385,18452
+p1_s072,train,True,homomorphic,Adaptive mean,0.72828156448893,0.5726751646847463,23124
+p1_s072,train,True,homomorphic,Seeded region growing,0.749003095284571,0.598724978823949,22219
+p1_s072,train,True,diffusion+HE,Adaptive mean,0.7307933222582315,0.5757874860526994,23077
+p1_s072,train,True,diffusion+HE,Seeded region growing,0.7614998724598249,0.6148565151723191,21641
+p1_s072,train,True,diffusion+CLAHE,Adaptive mean,0.7371769383697813,0.5837531486146096,21568
+p1_s072,train,True,diffusion+CLAHE,Seeded region growing,0.7721522719900923,0.6288664745437079,20271
+p1_s072,train,True,Gaussian+HE,Adaptive mean,0.731273920174959,0.5763843999138116,22938
+p1_s072,train,True,Gaussian+HE,Seeded region growing,0.7628044616435238,0.616559337626495,21502
+p1_s072,train,True,Gaussian+CLAHE,Adaptive mean,0.7336810940363739,0.5793809841906035,21823
+p1_s072,train,True,Gaussian+CLAHE,Seeded region growing,0.7693254049620668,0.6251249583472176,20497
+p1_s073,train,True,unenhanced,Adaptive mean,0.0,0.0,7722
+p1_s073,train,True,unenhanced,Seeded region growing,0.0,0.0,6612
+p1_s073,train,True,diffusion,Adaptive mean,0.0,0.0,7621
+p1_s073,train,True,diffusion,Seeded region growing,0.0,0.0,6496
+p1_s073,train,True,Gaussian,Adaptive mean,0.0,0.0,7670
+p1_s073,train,True,Gaussian,Seeded region growing,0.0,0.0,6567
+p1_s073,train,True,HE,Adaptive mean,0.0,0.0,7552
+p1_s073,train,True,HE,Seeded region growing,0.0,0.0,6288
+p1_s073,train,True,CLAHE,Adaptive mean,0.0,0.0,7944
+p1_s073,train,True,CLAHE,Seeded region growing,0.0,0.0,6849
+p1_s073,train,True,homomorphic,Adaptive mean,0.0015946137491141034,0.000797943080060289,11077
+p1_s073,train,True,homomorphic,Seeded region growing,0.0,0.0,9439
+p1_s073,train,True,diffusion+HE,Adaptive mean,0.0,0.0,9057
+p1_s073,train,True,diffusion+HE,Seeded region growing,0.0,0.0,7163
+p1_s073,train,True,diffusion+CLAHE,Adaptive mean,0.0,0.0,8021
+p1_s073,train,True,diffusion+CLAHE,Seeded region growing,0.0,0.0,6642
+p1_s073,train,True,Gaussian+HE,Adaptive mean,0.0,0.0,8804
+p1_s073,train,True,Gaussian+HE,Seeded region growing,0.0,0.0,7048
+p1_s073,train,True,Gaussian+CLAHE,Adaptive mean,0.00023693875133278048,0.00011848341232227489,8230
+p1_s073,train,True,Gaussian+CLAHE,Seeded region growing,0.0,0.0,6729
+p1_s074,train,False,unenhanced,Adaptive mean,0.0,0.0,12431
+p1_s074,train,False,unenhanced,Seeded region growing,0.0,0.0,11530
+p1_s074,train,False,diffusion,Adaptive mean,0.0,0.0,12369
+p1_s074,train,False,diffusion,Seeded region growing,0.0,0.0,11429
+p1_s074,train,False,Gaussian,Adaptive mean,0.0,0.0,12385
+p1_s074,train,False,Gaussian,Seeded region growing,0.0,0.0,11453
+p1_s074,train,False,HE,Adaptive mean,0.0,0.0,12923
+p1_s074,train,False,HE,Seeded region growing,0.0,0.0,11907
+p1_s074,train,False,CLAHE,Adaptive mean,0.0,0.0,11974
+p1_s074,train,False,CLAHE,Seeded region growing,0.0,0.0,11071
+p1_s074,train,False,homomorphic,Adaptive mean,0.0,0.0,13023
+p1_s074,train,False,homomorphic,Seeded region growing,0.0,0.0,12192
+p1_s074,train,False,diffusion+HE,Adaptive mean,0.0,0.0,13069
+p1_s074,train,False,diffusion+HE,Seeded region growing,0.0,0.0,11955
+p1_s074,train,False,diffusion+CLAHE,Adaptive mean,0.0,0.0,11851
+p1_s074,train,False,diffusion+CLAHE,Seeded region growing,0.0,0.0,10587
+p1_s074,train,False,Gaussian+HE,Adaptive mean,0.0,0.0,13092
+p1_s074,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,12010
+p1_s074,train,False,Gaussian+CLAHE,Adaptive mean,0.0,0.0,11868
+p1_s074,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,10616
+p1_s075,train,False,unenhanced,Adaptive mean,0.0,0.0,9231
+p1_s075,train,False,unenhanced,Seeded region growing,0.0,0.0,7469
+p1_s075,train,False,diffusion,Adaptive mean,0.0,0.0,9190
+p1_s075,train,False,diffusion,Seeded region growing,0.0,0.0,7472
+p1_s075,train,False,Gaussian,Adaptive mean,0.0,0.0,9191
+p1_s075,train,False,Gaussian,Seeded region growing,0.0,0.0,6257
+p1_s075,train,False,HE,Adaptive mean,0.0,0.0,9578
+p1_s075,train,False,HE,Seeded region growing,0.0,0.0,7705
+p1_s075,train,False,CLAHE,Adaptive mean,0.0,0.0,9451
+p1_s075,train,False,CLAHE,Seeded region growing,0.0,0.0,7651
+p1_s075,train,False,homomorphic,Adaptive mean,0.0,0.0,12073
+p1_s075,train,False,homomorphic,Seeded region growing,0.0,0.0,11489
+p1_s075,train,False,diffusion+HE,Adaptive mean,0.0,0.0,9937
+p1_s075,train,False,diffusion+HE,Seeded region growing,0.0,0.0,7887
+p1_s075,train,False,diffusion+CLAHE,Adaptive mean,0.0,0.0,9717
+p1_s075,train,False,diffusion+CLAHE,Seeded region growing,0.0,0.0,8631
+p1_s075,train,False,Gaussian+HE,Adaptive mean,0.0,0.0,9966
+p1_s075,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,7969
+p1_s075,train,False,Gaussian+CLAHE,Adaptive mean,0.0,0.0,9792
+p1_s075,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,8719
+p1_s076,train,False,unenhanced,Adaptive mean,0.0,0.0,11595
+p1_s076,train,False,unenhanced,Seeded region growing,0.0,0.0,8726
+p1_s076,train,False,diffusion,Adaptive mean,0.0,0.0,11447
+p1_s076,train,False,diffusion,Seeded region growing,0.0,0.0,8593
+p1_s076,train,False,Gaussian,Adaptive mean,0.0,0.0,11457
+p1_s076,train,False,Gaussian,Seeded region growing,0.0,0.0,8597
+p1_s076,train,False,HE,Adaptive mean,0.0,0.0,11595
+p1_s076,train,False,HE,Seeded region growing,0.0,0.0,8619
+p1_s076,train,False,CLAHE,Adaptive mean,0.0,0.0,11855
+p1_s076,train,False,CLAHE,Seeded region growing,0.0,0.0,8954
+p1_s076,train,False,homomorphic,Adaptive mean,0.0,0.0,13533
+p1_s076,train,False,homomorphic,Seeded region growing,0.0,0.0,13121
+p1_s076,train,False,diffusion+HE,Adaptive mean,0.0,0.0,12586
+p1_s076,train,False,diffusion+HE,Seeded region growing,0.0,0.0,11897
+p1_s076,train,False,diffusion+CLAHE,Adaptive mean,0.0,0.0,12124
+p1_s076,train,False,diffusion+CLAHE,Seeded region growing,0.0,0.0,11311
+p1_s076,train,False,Gaussian+HE,Adaptive mean,0.0,0.0,12445
+p1_s076,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,11747
+p1_s076,train,False,Gaussian+CLAHE,Adaptive mean,0.0,0.0,12078
+p1_s076,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,10682
+p1_s077,train,False,unenhanced,Adaptive mean,0.0,0.0,14650
+p1_s077,train,False,unenhanced,Seeded region growing,0.0,0.0,13109
+p1_s077,train,False,diffusion,Adaptive mean,0.0,0.0,14614
+p1_s077,train,False,diffusion,Seeded region growing,0.0,0.0,13071
+p1_s077,train,False,Gaussian,Adaptive mean,0.0,0.0,14568
+p1_s077,train,False,Gaussian,Seeded region growing,0.0,0.0,13050
+p1_s077,train,False,HE,Adaptive mean,0.0,0.0,15642
+p1_s077,train,False,HE,Seeded region growing,0.0,0.0,14660
+p1_s077,train,False,CLAHE,Adaptive mean,0.0,0.0,14876
+p1_s077,train,False,CLAHE,Seeded region growing,0.0,0.0,13281
+p1_s077,train,False,homomorphic,Adaptive mean,0.0,0.0,17069
+p1_s077,train,False,homomorphic,Seeded region growing,0.0,0.0,16116
+p1_s077,train,False,diffusion+HE,Adaptive mean,0.0,0.0,16738
+p1_s077,train,False,diffusion+HE,Seeded region growing,0.0,0.0,15810
+p1_s077,train,False,diffusion+CLAHE,Adaptive mean,0.0,0.0,14979
+p1_s077,train,False,diffusion+CLAHE,Seeded region growing,0.0,0.0,13176
+p1_s077,train,False,Gaussian+HE,Adaptive mean,0.0,0.0,16650
+p1_s077,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,15699
+p1_s077,train,False,Gaussian+CLAHE,Adaptive mean,0.0,0.0,15019
+p1_s077,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,13222
+p1_s078,train,False,unenhanced,Adaptive mean,0.0,0.0,11377
+p1_s078,train,False,unenhanced,Seeded region growing,0.0,0.0,10365
+p1_s078,train,False,diffusion,Adaptive mean,0.0,0.0,11295
+p1_s078,train,False,diffusion,Seeded region growing,0.0,0.0,10279
+p1_s078,train,False,Gaussian,Adaptive mean,0.0,0.0,11348
+p1_s078,train,False,Gaussian,Seeded region growing,0.0,0.0,10331
+p1_s078,train,False,HE,Adaptive mean,0.0,0.0,10914
+p1_s078,train,False,HE,Seeded region growing,0.0,0.0,8738
+p1_s078,train,False,CLAHE,Adaptive mean,0.0,0.0,11884
+p1_s078,train,False,CLAHE,Seeded region growing,0.0,0.0,10982
+p1_s078,train,False,homomorphic,Adaptive mean,0.0,0.0,12375
+p1_s078,train,False,homomorphic,Seeded region growing,0.0,0.0,11975
+p1_s078,train,False,diffusion+HE,Adaptive mean,0.0,0.0,11677
+p1_s078,train,False,diffusion+HE,Seeded region growing,0.0,0.0,10133
+p1_s078,train,False,diffusion+CLAHE,Adaptive mean,0.0,0.0,12001
+p1_s078,train,False,diffusion+CLAHE,Seeded region growing,0.0,0.0,11208
+p1_s078,train,False,Gaussian+HE,Adaptive mean,0.0,0.0,11499
+p1_s078,train,False,Gaussian+HE,Seeded region growing,0.0,0.0,9969
+p1_s078,train,False,Gaussian+CLAHE,Adaptive mean,0.0,0.0,12114
+p1_s078,train,False,Gaussian+CLAHE,Seeded region growing,0.0,0.0,11424
+p6_s419,extra,True,unenhanced,Adaptive mean,0.9195072478108148,0.851007326007326,20612
+p6_s419,extra,True,unenhanced,Seeded region growing,0.9576646798104845,0.9187683284457479,19444
+p6_s419,extra,True,diffusion,Adaptive mean,0.9277151095148971,0.8651759599962261,19724
+p6_s419,extra,True,diffusion,Seeded region growing,0.9519975224527718,0.9083924349881797,18934
+p6_s419,extra,True,Gaussian,Adaptive mean,0.9253972257250945,0.861152835148329,19836
+p6_s419,extra,True,Gaussian,Seeded region growing,0.951602927533244,0.9076741556462318,18990
+p6_s419,extra,True,HE,Adaptive mean,0.9224653069287372,0.8560887300059581,20684
+p6_s419,extra,True,HE,Seeded region growing,0.9568950279033358,0.9173525709305703,19787
+p6_s419,extra,True,CLAHE,Adaptive mean,0.9031503613443412,0.8234039831122862,22943
+p6_s419,extra,True,CLAHE,Seeded region growing,0.9377647285329226,0.8828220580905343,21738
+p6_s419,extra,True,homomorphic,Adaptive mean,0.8988790841879323,0.8163309508338749,22116
+p6_s419,extra,True,homomorphic,Seeded region growing,0.9329805996472663,0.8743801652892562,21010
+p6_s419,extra,True,diffusion+HE,Adaptive mean,0.9104382206018135,0.8356003650428057,22425
+p6_s419,extra,True,diffusion+HE,Seeded region growing,0.9506294742039003,0.9059044930604564,20696
+p6_s419,extra,True,diffusion+CLAHE,Adaptive mean,0.9037984657813622,0.8244820295983086,23335
+p6_s419,extra,True,diffusion+CLAHE,Seeded region growing,0.9312403377333809,0.8713281110913299,22231
+p6_s419,extra,True,Gaussian+HE,Adaptive mean,0.9073778877495182,0.8304590192491943,22217
+p6_s419,extra,True,Gaussian+HE,Seeded region growing,0.9500520291363164,0.9048562933597621,20548
+p6_s419,extra,True,Gaussian+CLAHE,Adaptive mean,0.9037699562064092,0.824434580426971,23343
+p6_s419,extra,True,Gaussian+CLAHE,Seeded region growing,0.931173896499239,0.8712117840772551,22234
+p6_s420,extra,True,unenhanced,Adaptive mean,0.9260106788710908,0.8622159090909091,20616
+p6_s420,extra,True,unenhanced,Seeded region growing,0.960854272628356,0.9246578678225296,19494
+p6_s420,extra,True,diffusion,Adaptive mean,0.9355553317893465,0.8789140100274335,19699
+p6_s420,extra,True,diffusion,Seeded region growing,0.953635594740754,0.9113800029393034,18992
+p6_s420,extra,True,Gaussian,Adaptive mean,0.9327108902442085,0.8739064998589032,19818
+p6_s420,extra,True,Gaussian,Seeded region growing,0.9540444467176431,0.9121271393643032,19078
+p6_s420,extra,True,HE,Adaptive mean,0.9294149419361174,0.8681374122827133,20706
+p6_s420,extra,True,HE,Seeded region growing,0.9606405944073497,0.9242621842245086,19813
+p6_s420,extra,True,CLAHE,Adaptive mean,0.9045379786420811,0.8257136815394375,23144
+p6_s420,extra,True,CLAHE,Seeded region growing,0.9397383248973356,0.8863267879661322,21859
+p6_s420,extra,True,homomorphic,Adaptive mean,0.9016288801153691,0.8208781747739992,22274
+p6_s420,extra,True,homomorphic,Seeded region growing,0.9379007680117031,0.8830632202378219,20990
+p6_s420,extra,True,diffusion+HE,Adaptive mean,0.9131486832522846,0.8401781082483141,22542
+p6_s420,extra,True,diffusion+HE,Seeded region growing,0.9562373998131485,0.9161445329062043,20649
+p6_s420,extra,True,diffusion+CLAHE,Adaptive mean,0.9049971280873061,0.8264792278640369,23500
+p6_s420,extra,True,diffusion+CLAHE,Seeded region growing,0.9265499601070071,0.8631514515564883,22589
+p6_s420,extra,True,Gaussian+HE,Adaptive mean,0.9099322426045282,0.8347483323226198,22332
+p6_s420,extra,True,Gaussian+HE,Seeded region growing,0.9560347379848021,0.9157725575459659,20507
+p6_s420,extra,True,Gaussian+CLAHE,Adaptive mean,0.9047706590679291,0.8261015526647083,23491
+p6_s420,extra,True,Gaussian+CLAHE,Seeded region growing,0.9265499601070071,0.8631514515564883,22589
+p6_s421,extra,True,unenhanced,Adaptive mean,0.9272462360369111,0.8643607388627309,20735
+p6_s421,extra,True,unenhanced,Seeded region growing,0.9588175280563366,0.9208928827493905,19742
+p6_s421,extra,True,diffusion,Adaptive mean,0.9340623834969554,0.8762824099981347,19790
+p6_s421,extra,True,diffusion,Seeded region growing,0.9514636544716472,0.9074207666041456,19216
+p6_s421,extra,True,Gaussian,Adaptive mean,0.9322407347807788,0.8730813818687688,19948
+p6_s421,extra,True,Gaussian,Seeded region growing,0.9519736345568443,0.9083489365788084,19304
+p6_s421,extra,True,HE,Adaptive mean,0.9309055596018451,0.870742120083568,20745
+p6_s421,extra,True,HE,Seeded region growing,0.9599506172839506,0.9229856132187455,20055
+p6_s421,extra,True,CLAHE,Adaptive mean,0.912453194275344,0.8390013096193655,23086
+p6_s421,extra,True,CLAHE,Seeded region growing,0.9479048697621744,0.9009687836383208,21939
+p6_s421,extra,True,homomorphic,Adaptive mean,0.9081141945623871,0.8316933785932196,22184
+p6_s421,extra,True,homomorphic,Seeded region growing,0.9431367363131447,0.8923923923923924,21146
+p6_s421,extra,True,diffusion+HE,Adaptive mean,0.919722635889799,0.8513763839228019,22531
+p6_s421,extra,True,diffusion+HE,Seeded region growing,0.9589917595734367,0.9212143788414975,20815
+p6_s421,extra,True,diffusion+CLAHE,Adaptive mean,0.9152125941260778,0.843679221541817,23512
+p6_s421,extra,True,diffusion+CLAHE,Seeded region growing,0.9337938708331401,0.875809888246293,22693
+p6_s421,extra,True,Gaussian+HE,Adaptive mean,0.9165848412587085,0.8460144145699365,22329
+p6_s421,extra,True,Gaussian+HE,Seeded region growing,0.958216727909863,0.9197850969399674,20648
+p6_s421,extra,True,Gaussian+CLAHE,Adaptive mean,0.9149488054607509,0.8432310015098138,23505
+p6_s421,extra,True,Gaussian+CLAHE,Seeded region growing,0.9337938708331401,0.875809888246293,22693
+p6_s422,extra,True,unenhanced,Adaptive mean,0.9303487366701892,0.8697682773486618,20881
+p6_s422,extra,True,unenhanced,Seeded region growing,0.9613681403371419,0.9256101008197494,20118
+p6_s422,extra,True,diffusion,Adaptive mean,0.9367889368379757,0.8810940454776072,20029
+p6_s422,extra,True,diffusion,Seeded region growing,0.9547987616099072,0.9135071090047393,19620
+p6_s422,extra,True,Gaussian,Adaptive mean,0.9343404713014569,0.8767720328485571,20153
+p6_s422,extra,True,Gaussian,Seeded region growing,0.9550467335937887,0.913961192617132,19687
+p6_s422,extra,True,HE,Adaptive mean,0.9344466242403943,0.8769590013022588,21043
+p6_s422,extra,True,HE,Seeded region growing,0.9649514563106796,0.9322765219022606,20445
+p6_s422,extra,True,CLAHE,Adaptive mean,0.9167555303460011,0.8463052949061662,23320
+p6_s422,extra,True,CLAHE,Seeded region growing,0.9448247155674776,0.8954196800350647,22489
+p6_s422,extra,True,homomorphic,Adaptive mean,0.9110132158590308,0.8365695792880259,22375
+p6_s422,extra,True,homomorphic,Seeded region growing,0.9435068311823382,0.8930553069625917,21551
+p6_s422,extra,True,diffusion+HE,Adaptive mean,0.9256476445100028,0.8615866477882181,22633
+p6_s422,extra,True,diffusion+HE,Seeded region growing,0.9626740680480452,0.9280343220925404,21039
+p6_s422,extra,True,diffusion+CLAHE,Adaptive mean,0.9184885290148448,0.8492637883703519,23705
+p6_s422,extra,True,diffusion+CLAHE,Seeded region growing,0.9346788739468938,0.8773681954564938,23044
+p6_s422,extra,True,Gaussian+HE,Adaptive mean,0.9236747155148487,0.8581743166580712,22481
+p6_s422,extra,True,Gaussian+HE,Seeded region growing,0.961229529815139,0.9253531529867972,20952
+p6_s422,extra,True,Gaussian+CLAHE,Adaptive mean,0.9178667866786678,0.8482012892493241,23685
+p6_s422,extra,True,Gaussian+CLAHE,Seeded region growing,0.9346788739468938,0.8773681954564938,23044
+p6_s423,extra,True,unenhanced,Adaptive mean,0.9327255210658646,0.8739321884632321,21513
+p6_s423,extra,True,unenhanced,Seeded region growing,0.9654890847522755,0.9332807131581391,20595
+p6_s423,extra,True,diffusion,Adaptive mean,0.9398983115886416,0.8866114655445455,20652
+p6_s423,extra,True,diffusion,Seeded region growing,0.9607281553398058,0.9244243075342146,20156
+p6_s423,extra,True,Gaussian,Adaptive mean,0.9386212505382002,0.8843414766068692,20762
+p6_s423,extra,True,Gaussian,Seeded region growing,0.9609482946694786,0.9248320268756999,20209
+p6_s423,extra,True,HE,Adaptive mean,0.9391075374994122,0.8852052123038737,21490
+p6_s423,extra,True,HE,Seeded region growing,0.9684911171766508,0.9389072002228309,20722
+p6_s423,extra,True,CLAHE,Adaptive mean,0.9189648997134671,0.8500786879814463,23628
+p6_s423,extra,True,CLAHE,Seeded region growing,0.9443609707234895,0.8945870174681907,22882
+p6_s423,extra,True,homomorphic,Adaptive mean,0.9118688195126408,0.8380136842547118,22743
+p6_s423,extra,True,homomorphic,Seeded region growing,0.9386449009878032,0.8843834658743337,22082
+p6_s423,extra,True,diffusion+HE,Adaptive mean,0.9271810639115592,0.8642474817718211,23189
+p6_s423,extra,True,diffusion+HE,Seeded region growing,0.9650471287873446,0.9324551442198501,21499
+p6_s423,extra,True,diffusion+CLAHE,Adaptive mean,0.9196837101861313,0.8513096755623175,23978
+p6_s423,extra,True,diffusion+CLAHE,Seeded region growing,0.9392232702268666,0.8854108917224615,23167
+p6_s423,extra,True,Gaussian+HE,Adaptive mean,0.9258048403941334,0.8618590691972777,23002
+p6_s423,extra,True,Gaussian+HE,Seeded region growing,0.9648584905660378,0.9321029847345637,21356
+p6_s423,extra,True,Gaussian+CLAHE,Adaptive mean,0.9195540156361052,0.8510874480943963,23980
+p6_s423,extra,True,Gaussian+CLAHE,Seeded region growing,0.9392232702268666,0.8854108917224615,23167
+p6_s424,extra,True,unenhanced,Adaptive mean,0.9349519756273402,0.8778495938509914,21589
+p6_s424,extra,True,unenhanced,Seeded region growing,0.9657976221429078,0.9338574758879188,20897
+p6_s424,extra,True,diffusion,Adaptive mean,0.9401677009806244,0.8870910066154121,20808
+p6_s424,extra,True,diffusion,Seeded region growing,0.961196597534168,0.9252921151899899,20442
+p6_s424,extra,True,Gaussian,Adaptive mean,0.9386337868480725,0.8843637334757645,20926
+p6_s424,extra,True,Gaussian,Seeded region growing,0.9612366117220487,0.9253662793367933,20511
+p6_s424,extra,True,HE,Adaptive mean,0.9406730389078816,0.8879912184412734,21589
+p6_s424,extra,True,HE,Seeded region growing,0.9692126355492692,0.9402643735992315,21010
+p6_s424,extra,True,CLAHE,Adaptive mean,0.9260821309655938,0.8623398098387763,23640
+p6_s424,extra,True,CLAHE,Seeded region growing,0.9528372240175363,0.9099227415943718,22841
+p6_s424,extra,True,homomorphic,Adaptive mean,0.9195158303599656,0.8510220290097396,22872
+p6_s424,extra,True,homomorphic,Seeded region growing,0.9437388234215233,0.8934710887306824,22208
+p6_s424,extra,True,diffusion+HE,Adaptive mean,0.9335511738770395,0.875383001049318,23271
+p6_s424,extra,True,diffusion+HE,Seeded region growing,0.9677479276476189,0.9375112470757603,21657
+p6_s424,extra,True,diffusion+CLAHE,Adaptive mean,0.9259625744882028,0.8621325034804684,24067
+p6_s424,extra,True,diffusion+CLAHE,Seeded region growing,0.9449639804912972,0.8956698757368845,23288
+p6_s424,extra,True,Gaussian+HE,Adaptive mean,0.9314158795683486,0.8716355238295193,23163
+p6_s424,extra,True,Gaussian+HE,Seeded region growing,0.9657865377463741,0.9338367493707299,21614
+p6_s424,extra,True,Gaussian+CLAHE,Adaptive mean,0.9255674819637515,0.8614477563052735,24054
+p6_s424,extra,True,Gaussian+CLAHE,Seeded region growing,0.9449639804912972,0.8956698757368845,23288
+p6_s425,extra,True,unenhanced,Adaptive mean,0.933050534857986,0.8745030250648228,21670
+p6_s425,extra,True,unenhanced,Seeded region growing,0.9636789141118652,0.9299037983830902,21024
+p6_s425,extra,True,diffusion,Adaptive mean,0.9375775888318928,0.8824904096300542,20987
+p6_s425,extra,True,diffusion,Seeded region growing,0.9585863119846914,0.9204664035207114,20623
+p6_s425,extra,True,Gaussian,Adaptive mean,0.9362875707006965,0.8802074178238706,21080
+p6_s425,extra,True,Gaussian,Seeded region growing,0.958712782522531,0.9206996556099329,20680
+p6_s425,extra,True,HE,Adaptive mean,0.9390992482240155,0.8851904823820049,21791
+p6_s425,extra,True,HE,Seeded region growing,0.9671630660234449,0.9364140981091205,21203
+p6_s425,extra,True,CLAHE,Adaptive mean,0.9304203905991394,0.8698935380044566,23609
+p6_s425,extra,True,CLAHE,Seeded region growing,0.9548936170212766,0.9136807817589576,22944
+p6_s425,extra,True,homomorphic,Adaptive mean,0.9207248527361842,0.8530955753687193,22772
+p6_s425,extra,True,homomorphic,Seeded region growing,0.9491045967833923,0.9031389745148265,22129
+p6_s425,extra,True,diffusion+HE,Adaptive mean,0.9371025987549018,0.8816491579122895,23431
+p6_s425,extra,True,diffusion+HE,Seeded region growing,0.9662118853584837,0.9346324180690877,21978
+p6_s425,extra,True,diffusion+CLAHE,Adaptive mean,0.9311415205701045,0.8711551047120419,24040
+p6_s425,extra,True,diffusion+CLAHE,Seeded region growing,0.9491608313882405,0.9032408190895245,23279
+p6_s425,extra,True,Gaussian+HE,Adaptive mean,0.934883100720064,0.8777281642532238,23290
+p6_s425,extra,True,Gaussian+HE,Seeded region growing,0.9648225062530118,0.9320358219542472,21873
+p6_s425,extra,True,Gaussian+CLAHE,Adaptive mean,0.9306861416014344,0.870358252903648,24028
+p6_s425,extra,True,Gaussian+CLAHE,Seeded region growing,0.9491608313882405,0.9032408190895245,23279
+p6_s426,extra,True,unenhanced,Adaptive mean,0.9350441425369379,0.8780121128817491,21808
+p6_s426,extra,True,unenhanced,Seeded region growing,0.9641304600506776,0.9307450628366247,21103
+p6_s426,extra,True,diffusion,Adaptive mean,0.9386130316362874,0.8843268851164627,21043
+p6_s426,extra,True,diffusion,Seeded region growing,0.9580956405380661,0.9195619845883466,20683
+p6_s426,extra,True,Gaussian,Adaptive mean,0.937042799749193,0.8815433015817531,21147
+p6_s426,extra,True,Gaussian,Seeded region growing,0.9581456456456456,0.9196541163754278,20710
+p6_s426,extra,True,HE,Adaptive mean,0.9399034080554037,0.8866205355224137,21982
+p6_s426,extra,True,HE,Seeded region growing,0.9671543813420244,0.9363978157729836,21349
+p6_s426,extra,True,CLAHE,Adaptive mean,0.9317882538846458,0.8722879684418146,23650
+p6_s426,extra,True,CLAHE,Seeded region growing,0.9575706227285902,0.91859520041066,22937
+p6_s426,extra,True,homomorphic,Adaptive mean,0.9227301133827337,0.8565449799030374,22890
+p6_s426,extra,True,homomorphic,Seeded region growing,0.9495448163413198,0.9039365325744837,22244
+p6_s426,extra,True,diffusion+HE,Adaptive mean,0.9391469529300024,0.885275256100608,23359
+p6_s426,extra,True,diffusion+HE,Seeded region growing,0.9674193474736866,0.9368947065847079,21885
+p6_s426,extra,True,diffusion+CLAHE,Adaptive mean,0.9323677800974252,0.8733042734346356,24070
+p6_s426,extra,True,diffusion+CLAHE,Seeded region growing,0.9501910631060455,0.9051085675812153,23359
+p6_s426,extra,True,Gaussian+HE,Adaptive mean,0.9365888243895955,0.880740061671806,23220
+p6_s426,extra,True,Gaussian+HE,Seeded region growing,0.9655676985687502,0.9334276368137212,21824
+p6_s426,extra,True,Gaussian+CLAHE,Adaptive mean,0.9320890977116506,0.8728154153257017,24058
+p6_s426,extra,True,Gaussian+CLAHE,Seeded region growing,0.9501910631060455,0.9051085675812153,23359
+p6_s427,extra,True,unenhanced,Adaptive mean,0.9369849405071008,0.881440890361497,22208
+p6_s427,extra,True,unenhanced,Seeded region growing,0.9663128324391536,0.9348213490154148,21346
+p6_s427,extra,True,diffusion,Adaptive mean,0.9423483942210361,0.890981859311785,21385
+p6_s427,extra,True,diffusion,Seeded region growing,0.9604133212315855,0.9238415043653458,20886
+p6_s427,extra,True,Gaussian,Adaptive mean,0.9408202587393338,0.8882536382536382,21513
+p6_s427,extra,True,Gaussian,Seeded region growing,0.9605039867959179,0.9240093031577065,20934
+p6_s427,extra,True,HE,Adaptive mean,0.9405137449301487,0.887707358570821,22297
+p6_s427,extra,True,HE,Seeded region growing,0.9695913406411961,0.9409774770764711,21523
+p6_s427,extra,True,CLAHE,Adaptive mean,0.9287897509267087,0.8670471102476931,24048
+p6_s427,extra,True,CLAHE,Seeded region growing,0.9485028366153374,0.9020498291809016,23570
+p6_s427,extra,True,homomorphic,Adaptive mean,0.9203891205082391,0.852519308569327,23250
+p6_s427,extra,True,homomorphic,Seeded region growing,0.9455530918945553,0.8967289719626168,22566
+p6_s427,extra,True,diffusion+HE,Adaptive mean,0.9358607586643664,0.8794532917419143,23708
+p6_s427,extra,True,diffusion+HE,Seeded region growing,0.9692603918903613,0.9403542701419718,22062
+p6_s427,extra,True,diffusion+CLAHE,Adaptive mean,0.9296380772044585,0.8685268575104536,24391
+p6_s427,extra,True,diffusion+CLAHE,Seeded region growing,0.9450511127095185,0.8958264462809917,23796
+p6_s427,extra,True,Gaussian+HE,Adaptive mean,0.9339819014439404,0.8761407547480062,23556
+p6_s427,extra,True,Gaussian+HE,Seeded region growing,0.9672633226706595,0.9366020825095558,21996
+p6_s427,extra,True,Gaussian+CLAHE,Adaptive mean,0.9293568308480192,0.8680360157568936,24390
+p6_s427,extra,True,Gaussian+CLAHE,Seeded region growing,0.9450511127095185,0.8958264462809917,23796
+p6_s428,extra,True,unenhanced,Adaptive mean,0.9371818161429949,0.8817894070479004,22420
+p6_s428,extra,True,unenhanced,Seeded region growing,0.9676382094214383,0.9373053306042538,21370
+p6_s428,extra,True,diffusion,Adaptive mean,0.9421008153849668,0.8905393151690487,21614
+p6_s428,extra,True,diffusion,Seeded region growing,0.9612924160949379,0.9254697192841522,20975
+p6_s428,extra,True,Gaussian,Adaptive mean,0.940090695713602,0.8869539043687651,21714
+p6_s428,extra,True,Gaussian,Seeded region growing,0.9617655913480466,0.9263472519628837,21012
+p6_s428,extra,True,HE,Adaptive mean,0.941036678324814,0.8886395393149003,22435
+p6_s428,extra,True,HE,Seeded region growing,0.9704739704739704,0.9426415094339623,21589
+p6_s428,extra,True,CLAHE,Adaptive mean,0.9282569282569283,0.8661188980183664,24163
+p6_s428,extra,True,CLAHE,Seeded region growing,0.9493908562944849,0.9036575228595178,23633
+p6_s428,extra,True,homomorphic,Adaptive mean,0.9210924646265218,0.8537269732829084,23416
+p6_s428,extra,True,homomorphic,Seeded region growing,0.9405417406749556,0.8877572404543359,22871
+p6_s428,extra,True,diffusion+HE,Adaptive mean,0.9356088641212068,0.8790085078534031,23769
+p6_s428,extra,True,diffusion+HE,Seeded region growing,0.970681243223708,0.9430326969497477,22103
+p6_s428,extra,True,diffusion+CLAHE,Adaptive mean,0.9295147584494531,0.8683116052147485,24550
+p6_s428,extra,True,diffusion+CLAHE,Seeded region growing,0.9441373479872537,0.8941857600394186,23962
+p6_s428,extra,True,Gaussian+HE,Adaptive mean,0.9335983574330523,0.8754659784523371,23613
+p6_s428,extra,True,Gaussian+HE,Seeded region growing,0.9695597028447183,0.9409178828908036,21983
+p6_s428,extra,True,Gaussian+CLAHE,Adaptive mean,0.9291476749909054,0.8676711562287678,24562
+p6_s428,extra,True,Gaussian+CLAHE,Seeded region growing,0.9441373479872537,0.8941857600394186,23962

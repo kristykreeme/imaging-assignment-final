@@ -1,0 +1,23 @@
+{
+  "member": "kritikaa",
+  "target": "tumour",
+  "edge_params": {
+    "d": 5,
+    "sigma_color": 15,
+    "sigma_space": 3,
+    "passes": 2
+  },
+  "liver_step": {
+    "k": 5,
+    "e": 9,
+    "amin": 1000
+  },
+  "path": "butterworth",
+  "strategy": "Geodesic active contour",
+  "reject": {
+    "amin": 100,
+    "cmin": 2.5,
+    "smin": 0,
+    "imin": 0.5
+  }
+}

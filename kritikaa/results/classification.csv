@@ -1,0 +1,7 @@
+model,set,n,TP,TN,FP,FN,accuracy,recall,specificity,F1
+Random Forest,grouped 5-fold CV (160 train),160,47,80,12,21,0.79375,0.6911764705882353,0.8695652173913043,0.7401574803149606
+Random Forest,"test, pooled (40)",40,15,17,3,5,0.8,0.75,0.85,0.7894736842105263
+Random Forest,"test, kritikaa (10)",10,2,8,0,0,1.0,1.0,1.0,1.0
+Dummy baseline,grouped 5-fold CV (160 train),160,0,92,0,68,0.575,0.0,1.0,0.0
+Dummy baseline,"test, pooled (40)",40,0,20,0,20,0.5,0.0,1.0,0.0
+Dummy baseline,"test, kritikaa (10)",10,0,8,0,2,0.8,0.0,1.0,0.0

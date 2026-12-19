@@ -1,0 +1,17 @@
+{
+  "member": "sama",
+  "target": "liver",
+  "edge_params": {
+    "d": 9,
+    "sigma_color": 30,
+    "sigma_space": 3
+  },
+  "path": "CLAHE",
+  "strategy": "Marker-controlled watershed",
+  "gate": {
+    "t": 0.7,
+    "r": 20,
+    "amin": 200,
+    "zmax": 0
+  }
+}

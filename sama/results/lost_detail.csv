@@ -1,0 +1,6 @@
+id,note
+p0_s060,"p0_s060: Dice 0.988; missed 200 px (200 at the edge, 0 interior, 0 tumour); 4/4 lesions overlapped."
+p0_s059,"p0_s059: Dice 0.986; missed 378 px (378 at the edge, 0 interior, 0 tumour); 2/2 lesions overlapped."
+p0_s069,"p0_s069: Dice 0.985; missed 462 px (457 at the edge, 5 interior, 0 tumour); 2/2 lesions overlapped."
+p0_s064,"p0_s064: Dice 0.981; missed 432 px (397 at the edge, 35 interior, 0 tumour); no lesion in reference."
+p0_s067,"p0_s067: Dice 0.980; missed 770 px (761 at the edge, 9 interior, 0 tumour); 1/1 lesions overlapped."

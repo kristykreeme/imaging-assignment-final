@@ -1,0 +1,30 @@
+# Local Python, editors and configuration
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+.vscode/
+.idea/
+
+# Input volumes, processed images and local coursework files
+/data/raw_volumes/
+*.nii
+*.nii.gz
+*.npy
+*.png
+*.jpg
+*.jpeg
+*.docx
+*.pdf
+/report/reflections/
+/report/workload_matrix.md
+/group_study/sources.json
+/tmp/
+*.zip
+*.tgz

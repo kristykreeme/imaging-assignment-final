@@ -1,0 +1,2 @@
+# Notebook dependencies. The prototype has a separate environment.
+-r evangeline/requirements.txt

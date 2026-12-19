@@ -1,0 +1,1501 @@
+id,set,has_target,path,strategy,Dice,IoU,pred_pixels
+p29_s044,train,False,unenhanced,Sauvola,0.0,0.0,2115
+p29_s044,train,False,unenhanced,Distance-transform watershed,0.0,0.0,471
+p29_s044,train,False,unenhanced,Chan-Vese,0.0,0.0,651
+p29_s044,train,False,diffusion,Sauvola,0.0,0.0,2157
+p29_s044,train,False,diffusion,Distance-transform watershed,0.0,0.0,533
+p29_s044,train,False,diffusion,Chan-Vese,0.0,0.0,678
+p29_s044,train,False,median,Sauvola,0.0,0.0,2192
+p29_s044,train,False,median,Distance-transform watershed,0.0,0.0,513
+p29_s044,train,False,median,Chan-Vese,0.0,0.0,547
+p29_s044,train,False,HE,Sauvola,0.0,0.0,2161
+p29_s044,train,False,HE,Distance-transform watershed,0.0,0.0,523
+p29_s044,train,False,HE,Chan-Vese,0.0,0.0,683
+p29_s044,train,False,CLAHE,Sauvola,0.0,0.0,1887
+p29_s044,train,False,CLAHE,Distance-transform watershed,0.0,0.0,503
+p29_s044,train,False,CLAHE,Chan-Vese,0.0,0.0,731
+p29_s044,train,False,homomorphic,Sauvola,0.0,0.0,1618
+p29_s044,train,False,homomorphic,Distance-transform watershed,0.0,0.0,998
+p29_s044,train,False,homomorphic,Chan-Vese,0.0,0.0,648
+p29_s044,train,False,diffusion+HE,Sauvola,0.0,0.0,2144
+p29_s044,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,1031
+p29_s044,train,False,diffusion+HE,Chan-Vese,0.0,0.0,1083
+p29_s044,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,1874
+p29_s044,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,1893
+p29_s044,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,1834
+p29_s044,train,False,median+HE,Sauvola,0.0,0.0,2228
+p29_s044,train,False,median+HE,Distance-transform watershed,0.0,0.0,679
+p29_s044,train,False,median+HE,Chan-Vese,0.0,0.0,1396
+p29_s044,train,False,median+CLAHE,Sauvola,0.0,0.0,1877
+p29_s044,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,1210
+p29_s044,train,False,median+CLAHE,Chan-Vese,0.0,0.0,649
+p29_s049,train,False,unenhanced,Sauvola,0.0,0.0,2670
+p29_s049,train,False,unenhanced,Distance-transform watershed,0.0,0.0,3279
+p29_s049,train,False,unenhanced,Chan-Vese,0.0,0.0,26779
+p29_s049,train,False,diffusion,Sauvola,0.0,0.0,2647
+p29_s049,train,False,diffusion,Distance-transform watershed,0.0,0.0,3706
+p29_s049,train,False,diffusion,Chan-Vese,0.0,0.0,26746
+p29_s049,train,False,median,Sauvola,0.0,0.0,2619
+p29_s049,train,False,median,Distance-transform watershed,0.0,0.0,4325
+p29_s049,train,False,median,Chan-Vese,0.0,0.0,25547
+p29_s049,train,False,HE,Sauvola,0.0,0.0,3146
+p29_s049,train,False,HE,Distance-transform watershed,0.0,0.0,4306
+p29_s049,train,False,HE,Chan-Vese,0.0,0.0,23865
+p29_s049,train,False,CLAHE,Sauvola,0.0,0.0,3985
+p29_s049,train,False,CLAHE,Distance-transform watershed,0.0,0.0,5760
+p29_s049,train,False,CLAHE,Chan-Vese,0.0,0.0,29159
+p29_s049,train,False,homomorphic,Sauvola,0.0,0.0,2513
+p29_s049,train,False,homomorphic,Distance-transform watershed,0.0,0.0,2451
+p29_s049,train,False,homomorphic,Chan-Vese,0.0,0.0,27285
+p29_s049,train,False,diffusion+HE,Sauvola,0.0,0.0,3047
+p29_s049,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,5089
+p29_s049,train,False,diffusion+HE,Chan-Vese,0.0,0.0,22904
+p29_s049,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,5379
+p29_s049,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,8151
+p29_s049,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,29333
+p29_s049,train,False,median+HE,Sauvola,0.0,0.0,4119
+p29_s049,train,False,median+HE,Distance-transform watershed,0.0,0.0,6366
+p29_s049,train,False,median+HE,Chan-Vese,0.0,0.0,22845
+p29_s049,train,False,median+CLAHE,Sauvola,0.0,0.0,4242
+p29_s049,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,6658
+p29_s049,train,False,median+CLAHE,Chan-Vese,0.0,0.0,29443
+p29_s055,train,False,unenhanced,Sauvola,0.0,0.0,410
+p29_s055,train,False,unenhanced,Distance-transform watershed,0.0,0.0,159
+p29_s055,train,False,unenhanced,Chan-Vese,0.0,0.0,381
+p29_s055,train,False,diffusion,Sauvola,0.0,0.0,426
+p29_s055,train,False,diffusion,Distance-transform watershed,0.0,0.0,159
+p29_s055,train,False,diffusion,Chan-Vese,0.0,0.0,334
+p29_s055,train,False,median,Sauvola,0.0,0.0,443
+p29_s055,train,False,median,Distance-transform watershed,0.0,0.0,192
+p29_s055,train,False,median,Chan-Vese,0.0,0.0,345
+p29_s055,train,False,HE,Sauvola,0.0,0.0,461
+p29_s055,train,False,HE,Distance-transform watershed,0.0,0.0,213
+p29_s055,train,False,HE,Chan-Vese,0.0,0.0,268
+p29_s055,train,False,CLAHE,Sauvola,0.0,0.0,334
+p29_s055,train,False,CLAHE,Distance-transform watershed,0.0,0.0,208
+p29_s055,train,False,CLAHE,Chan-Vese,0.0,0.0,409
+p29_s055,train,False,homomorphic,Sauvola,0.0,0.0,78
+p29_s055,train,False,homomorphic,Distance-transform watershed,,,0
+p29_s055,train,False,homomorphic,Chan-Vese,0.0,0.0,216
+p29_s055,train,False,diffusion+HE,Sauvola,0.0,0.0,486
+p29_s055,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,40
+p29_s055,train,False,diffusion+HE,Chan-Vese,0.0,0.0,315
+p29_s055,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,273
+p29_s055,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,207
+p29_s055,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,408
+p29_s055,train,False,median+HE,Sauvola,0.0,0.0,403
+p29_s055,train,False,median+HE,Distance-transform watershed,0.0,0.0,80
+p29_s055,train,False,median+HE,Chan-Vese,0.0,0.0,82
+p29_s055,train,False,median+CLAHE,Sauvola,0.0,0.0,397
+p29_s055,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,197
+p29_s055,train,False,median+CLAHE,Chan-Vese,0.0,0.0,375
+p29_s056,train,True,unenhanced,Sauvola,0.0,0.0,464
+p29_s056,train,True,unenhanced,Distance-transform watershed,0.0,0.0,14
+p29_s056,train,True,unenhanced,Chan-Vese,0.0,0.0,333
+p29_s056,train,True,diffusion,Sauvola,0.0,0.0,475
+p29_s056,train,True,diffusion,Distance-transform watershed,0.0,0.0,26
+p29_s056,train,True,diffusion,Chan-Vese,0.0,0.0,248
+p29_s056,train,True,median,Sauvola,0.0,0.0,519
+p29_s056,train,True,median,Distance-transform watershed,0.0,0.0,197
+p29_s056,train,True,median,Chan-Vese,0.0,0.0,247
+p29_s056,train,True,HE,Sauvola,0.0,0.0,467
+p29_s056,train,True,HE,Distance-transform watershed,0.0,0.0,11
+p29_s056,train,True,HE,Chan-Vese,0.0,0.0,272
+p29_s056,train,True,CLAHE,Sauvola,0.0,0.0,328
+p29_s056,train,True,CLAHE,Distance-transform watershed,0.0,0.0,5
+p29_s056,train,True,CLAHE,Chan-Vese,0.0,0.0,416
+p29_s056,train,True,homomorphic,Sauvola,0.0,0.0,94
+p29_s056,train,True,homomorphic,Distance-transform watershed,0.0,0.0,41
+p29_s056,train,True,homomorphic,Chan-Vese,0.0,0.0,175
+p29_s056,train,True,diffusion+HE,Sauvola,0.0,0.0,505
+p29_s056,train,True,diffusion+HE,Distance-transform watershed,0.0,0.0,18
+p29_s056,train,True,diffusion+HE,Chan-Vese,0.0,0.0,262
+p29_s056,train,True,diffusion+CLAHE,Sauvola,0.0,0.0,291
+p29_s056,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,3
+p29_s056,train,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,460
+p29_s056,train,True,median+HE,Sauvola,0.0,0.0,492
+p29_s056,train,True,median+HE,Distance-transform watershed,0.0,0.0,12
+p29_s056,train,True,median+HE,Chan-Vese,0.0,0.0,117
+p29_s056,train,True,median+CLAHE,Sauvola,0.0,0.0,380
+p29_s056,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,9
+p29_s056,train,True,median+CLAHE,Chan-Vese,0.0,0.0,457
+p29_s057,train,True,unenhanced,Sauvola,0.0,0.0,448
+p29_s057,train,True,unenhanced,Distance-transform watershed,0.0,0.0,218
+p29_s057,train,True,unenhanced,Chan-Vese,0.0,0.0,386
+p29_s057,train,True,diffusion,Sauvola,0.0,0.0,490
+p29_s057,train,True,diffusion,Distance-transform watershed,0.0,0.0,227
+p29_s057,train,True,diffusion,Chan-Vese,0.0,0.0,373
+p29_s057,train,True,median,Sauvola,0.0,0.0,539
+p29_s057,train,True,median,Distance-transform watershed,0.0,0.0,229
+p29_s057,train,True,median,Chan-Vese,0.0,0.0,363
+p29_s057,train,True,HE,Sauvola,0.0,0.0,541
+p29_s057,train,True,HE,Distance-transform watershed,0.0,0.0,216
+p29_s057,train,True,HE,Chan-Vese,0.0,0.0,353
+p29_s057,train,True,CLAHE,Sauvola,0.0,0.0,384
+p29_s057,train,True,CLAHE,Distance-transform watershed,0.0,0.0,226
+p29_s057,train,True,CLAHE,Chan-Vese,0.0,0.0,453
+p29_s057,train,True,homomorphic,Sauvola,0.0,0.0,107
+p29_s057,train,True,homomorphic,Distance-transform watershed,0.0,0.0,75
+p29_s057,train,True,homomorphic,Chan-Vese,0.0,0.0,274
+p29_s057,train,True,diffusion+HE,Sauvola,0.0,0.0,562
+p29_s057,train,True,diffusion+HE,Distance-transform watershed,0.0,0.0,291
+p29_s057,train,True,diffusion+HE,Chan-Vese,0.0,0.0,318
+p29_s057,train,True,diffusion+CLAHE,Sauvola,0.0,0.0,311
+p29_s057,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,457
+p29_s057,train,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,514
+p29_s057,train,True,median+HE,Sauvola,0.0,0.0,595
+p29_s057,train,True,median+HE,Distance-transform watershed,0.0,0.0,232
+p29_s057,train,True,median+HE,Chan-Vese,0.0,0.0,120
+p29_s057,train,True,median+CLAHE,Sauvola,0.0,0.0,436
+p29_s057,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,231
+p29_s057,train,True,median+CLAHE,Chan-Vese,0.0,0.0,389
+p29_s058,train,True,unenhanced,Sauvola,0.0,0.0,557
+p29_s058,train,True,unenhanced,Distance-transform watershed,0.0,0.0,240
+p29_s058,train,True,unenhanced,Chan-Vese,0.0,0.0,388
+p29_s058,train,True,diffusion,Sauvola,0.0,0.0,578
+p29_s058,train,True,diffusion,Distance-transform watershed,0.0,0.0,244
+p29_s058,train,True,diffusion,Chan-Vese,0.0,0.0,403
+p29_s058,train,True,median,Sauvola,0.0,0.0,600
+p29_s058,train,True,median,Distance-transform watershed,0.0,0.0,254
+p29_s058,train,True,median,Chan-Vese,0.0,0.0,391
+p29_s058,train,True,HE,Sauvola,0.0,0.0,575
+p29_s058,train,True,HE,Distance-transform watershed,0.0,0.0,239
+p29_s058,train,True,HE,Chan-Vese,0.0,0.0,386
+p29_s058,train,True,CLAHE,Sauvola,0.0,0.0,423
+p29_s058,train,True,CLAHE,Distance-transform watershed,0.0,0.0,243
+p29_s058,train,True,CLAHE,Chan-Vese,0.0,0.0,394
+p29_s058,train,True,homomorphic,Sauvola,0.0,0.0,150
+p29_s058,train,True,homomorphic,Distance-transform watershed,0.0,0.0,102
+p29_s058,train,True,homomorphic,Chan-Vese,0.0,0.0,213
+p29_s058,train,True,diffusion+HE,Sauvola,0.0,0.0,607
+p29_s058,train,True,diffusion+HE,Distance-transform watershed,0.0,0.0,237
+p29_s058,train,True,diffusion+HE,Chan-Vese,0.0,0.0,335
+p29_s058,train,True,diffusion+CLAHE,Sauvola,0.0,0.0,356
+p29_s058,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,250
+p29_s058,train,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,454
+p29_s058,train,True,median+HE,Sauvola,0.0,0.0,582
+p29_s058,train,True,median+HE,Distance-transform watershed,0.0,0.0,231
+p29_s058,train,True,median+HE,Chan-Vese,0.0,0.0,294
+p29_s058,train,True,median+CLAHE,Sauvola,0.0,0.0,468
+p29_s058,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,257
+p29_s058,train,True,median+CLAHE,Chan-Vese,0.0,0.0,390
+p29_s059,train,True,unenhanced,Sauvola,0.0,0.0,572
+p29_s059,train,True,unenhanced,Distance-transform watershed,0.0,0.0,273
+p29_s059,train,True,unenhanced,Chan-Vese,0.0,0.0,507
+p29_s059,train,True,diffusion,Sauvola,0.0,0.0,599
+p29_s059,train,True,diffusion,Distance-transform watershed,0.0,0.0,273
+p29_s059,train,True,diffusion,Chan-Vese,0.0,0.0,522
+p29_s059,train,True,median,Sauvola,0.0,0.0,665
+p29_s059,train,True,median,Distance-transform watershed,0.0,0.0,287
+p29_s059,train,True,median,Chan-Vese,0.0,0.0,498
+p29_s059,train,True,HE,Sauvola,0.0,0.0,642
+p29_s059,train,True,HE,Distance-transform watershed,0.0,0.0,133
+p29_s059,train,True,HE,Chan-Vese,0.0,0.0,256
+p29_s059,train,True,CLAHE,Sauvola,0.0,0.0,503
+p29_s059,train,True,CLAHE,Distance-transform watershed,0.0,0.0,281
+p29_s059,train,True,CLAHE,Chan-Vese,0.0,0.0,587
+p29_s059,train,True,homomorphic,Sauvola,0.0,0.0,153
+p29_s059,train,True,homomorphic,Distance-transform watershed,0.0,0.0,42
+p29_s059,train,True,homomorphic,Chan-Vese,0.0,0.0,258
+p29_s059,train,True,diffusion+HE,Sauvola,0.0,0.0,669
+p29_s059,train,True,diffusion+HE,Distance-transform watershed,0.0,0.0,30
+p29_s059,train,True,diffusion+HE,Chan-Vese,0.0,0.0,140
+p29_s059,train,True,diffusion+CLAHE,Sauvola,0.0,0.0,416
+p29_s059,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,269
+p29_s059,train,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,654
+p29_s059,train,True,median+HE,Sauvola,0.0,0.0,670
+p29_s059,train,True,median+HE,Distance-transform watershed,0.0,0.0,285
+p29_s059,train,True,median+HE,Chan-Vese,0.0,0.0,136
+p29_s059,train,True,median+CLAHE,Sauvola,0.0,0.0,539
+p29_s059,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,272
+p29_s059,train,True,median+CLAHE,Chan-Vese,0.0,0.0,485
+p29_s060,train,True,unenhanced,Sauvola,0.0,0.0,528
+p29_s060,train,True,unenhanced,Distance-transform watershed,0.0,0.0,20
+p29_s060,train,True,unenhanced,Chan-Vese,0.0,0.0,530
+p29_s060,train,True,diffusion,Sauvola,0.0,0.0,566
+p29_s060,train,True,diffusion,Distance-transform watershed,0.0,0.0,34
+p29_s060,train,True,diffusion,Chan-Vese,0.0,0.0,484
+p29_s060,train,True,median,Sauvola,0.0,0.0,562
+p29_s060,train,True,median,Distance-transform watershed,0.0,0.0,18
+p29_s060,train,True,median,Chan-Vese,0.0,0.0,311
+p29_s060,train,True,HE,Sauvola,0.0,0.0,626
+p29_s060,train,True,HE,Distance-transform watershed,0.0,0.0,16
+p29_s060,train,True,HE,Chan-Vese,0.0,0.0,381
+p29_s060,train,True,CLAHE,Sauvola,0.0,0.0,409
+p29_s060,train,True,CLAHE,Distance-transform watershed,0.0,0.0,278
+p29_s060,train,True,CLAHE,Chan-Vese,0.0,0.0,658
+p29_s060,train,True,homomorphic,Sauvola,0.0,0.0,113
+p29_s060,train,True,homomorphic,Distance-transform watershed,0.0,0.0,0
+p29_s060,train,True,homomorphic,Chan-Vese,0.0,0.0,430
+p29_s060,train,True,diffusion+HE,Sauvola,0.0,0.0,643
+p29_s060,train,True,diffusion+HE,Distance-transform watershed,0.0,0.0,118
+p29_s060,train,True,diffusion+HE,Chan-Vese,0.0,0.0,109
+p29_s060,train,True,diffusion+CLAHE,Sauvola,0.0,0.0,360
+p29_s060,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,11
+p29_s060,train,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,804
+p29_s060,train,True,median+HE,Sauvola,0.0,0.0,618
+p29_s060,train,True,median+HE,Distance-transform watershed,0.0,0.0,31
+p29_s060,train,True,median+HE,Chan-Vese,0.0,0.0,128
+p29_s060,train,True,median+CLAHE,Sauvola,0.0,0.0,500
+p29_s060,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,16
+p29_s060,train,True,median+CLAHE,Chan-Vese,0.0,0.0,601
+p29_s061,train,True,unenhanced,Sauvola,0.0,0.0,630
+p29_s061,train,True,unenhanced,Distance-transform watershed,0.0,0.0,33
+p29_s061,train,True,unenhanced,Chan-Vese,0.0,0.0,495
+p29_s061,train,True,diffusion,Sauvola,0.0,0.0,680
+p29_s061,train,True,diffusion,Distance-transform watershed,0.0,0.0,64
+p29_s061,train,True,diffusion,Chan-Vese,0.0,0.0,468
+p29_s061,train,True,median,Sauvola,0.0,0.0,733
+p29_s061,train,True,median,Distance-transform watershed,0.0,0.0,90
+p29_s061,train,True,median,Chan-Vese,0.0,0.0,356
+p29_s061,train,True,HE,Sauvola,0.0,0.0,741
+p29_s061,train,True,HE,Distance-transform watershed,0.0,0.0,43
+p29_s061,train,True,HE,Chan-Vese,0.0,0.0,480
+p29_s061,train,True,CLAHE,Sauvola,0.0,0.0,592
+p29_s061,train,True,CLAHE,Distance-transform watershed,0.0,0.0,23
+p29_s061,train,True,CLAHE,Chan-Vese,0.0,0.0,692
+p29_s061,train,True,homomorphic,Sauvola,0.0,0.0,135
+p29_s061,train,True,homomorphic,Distance-transform watershed,0.0,0.0,0
+p29_s061,train,True,homomorphic,Chan-Vese,0.0,0.0,356
+p29_s061,train,True,diffusion+HE,Sauvola,0.0,0.0,750
+p29_s061,train,True,diffusion+HE,Distance-transform watershed,0.0,0.0,39
+p29_s061,train,True,diffusion+HE,Chan-Vese,0.0,0.0,41
+p29_s061,train,True,diffusion+CLAHE,Sauvola,0.0,0.0,440
+p29_s061,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,9
+p29_s061,train,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,785
+p29_s061,train,True,median+HE,Sauvola,0.0,0.0,768
+p29_s061,train,True,median+HE,Distance-transform watershed,0.0,0.0,89
+p29_s061,train,True,median+HE,Chan-Vese,0.0,0.0,97
+p29_s061,train,True,median+CLAHE,Sauvola,0.0,0.0,696
+p29_s061,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,54
+p29_s061,train,True,median+CLAHE,Chan-Vese,0.0,0.0,574
+p29_s062,train,True,unenhanced,Sauvola,0.0,0.0,618
+p29_s062,train,True,unenhanced,Distance-transform watershed,0.0,0.0,31
+p29_s062,train,True,unenhanced,Chan-Vese,0.0,0.0,384
+p29_s062,train,True,diffusion,Sauvola,0.0,0.0,646
+p29_s062,train,True,diffusion,Distance-transform watershed,0.0,0.0,41
+p29_s062,train,True,diffusion,Chan-Vese,0.0,0.0,366
+p29_s062,train,True,median,Sauvola,0.0,0.0,691
+p29_s062,train,True,median,Distance-transform watershed,0.0,0.0,37
+p29_s062,train,True,median,Chan-Vese,0.0,0.0,230
+p29_s062,train,True,HE,Sauvola,0.0,0.0,732
+p29_s062,train,True,HE,Distance-transform watershed,0.0,0.0,41
+p29_s062,train,True,HE,Chan-Vese,0.0,0.0,84
+p29_s062,train,True,CLAHE,Sauvola,0.0,0.0,590
+p29_s062,train,True,CLAHE,Distance-transform watershed,0.0,0.0,22
+p29_s062,train,True,CLAHE,Chan-Vese,0.0,0.0,614
+p29_s062,train,True,homomorphic,Sauvola,0.0,0.0,179
+p29_s062,train,True,homomorphic,Distance-transform watershed,0.0,0.0,0
+p29_s062,train,True,homomorphic,Chan-Vese,0.0,0.0,252
+p29_s062,train,True,diffusion+HE,Sauvola,0.0,0.0,777
+p29_s062,train,True,diffusion+HE,Distance-transform watershed,0.0,0.0,37
+p29_s062,train,True,diffusion+HE,Chan-Vese,0.0,0.0,77
+p29_s062,train,True,diffusion+CLAHE,Sauvola,0.0,0.0,395
+p29_s062,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,10
+p29_s062,train,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,976
+p29_s062,train,True,median+HE,Sauvola,0.0,0.0,799
+p29_s062,train,True,median+HE,Distance-transform watershed,0.0,0.0,43
+p29_s062,train,True,median+HE,Chan-Vese,0.0,0.0,101
+p29_s062,train,True,median+CLAHE,Sauvola,0.0,0.0,613
+p29_s062,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,86
+p29_s062,train,True,median+CLAHE,Chan-Vese,0.0,0.0,602
+p29_s063,train,True,unenhanced,Sauvola,0.0,0.0,768
+p29_s063,train,True,unenhanced,Distance-transform watershed,0.0,0.0,298
+p29_s063,train,True,unenhanced,Chan-Vese,0.0,0.0,616
+p29_s063,train,True,diffusion,Sauvola,0.0,0.0,802
+p29_s063,train,True,diffusion,Distance-transform watershed,0.0,0.0,358
+p29_s063,train,True,diffusion,Chan-Vese,0.0,0.0,241
+p29_s063,train,True,median,Sauvola,0.0,0.0,836
+p29_s063,train,True,median,Distance-transform watershed,0.0,0.0,587
+p29_s063,train,True,median,Chan-Vese,0.0,0.0,266
+p29_s063,train,True,HE,Sauvola,0.0,0.0,846
+p29_s063,train,True,HE,Distance-transform watershed,0.0,0.0,477
+p29_s063,train,True,HE,Chan-Vese,0.0,0.0,109
+p29_s063,train,True,CLAHE,Sauvola,0.0,0.0,668
+p29_s063,train,True,CLAHE,Distance-transform watershed,0.0,0.0,534
+p29_s063,train,True,CLAHE,Chan-Vese,0.0,0.0,809
+p29_s063,train,True,homomorphic,Sauvola,0.0,0.0,224
+p29_s063,train,True,homomorphic,Distance-transform watershed,0.0,0.0,200
+p29_s063,train,True,homomorphic,Chan-Vese,0.0,0.0,529
+p29_s063,train,True,diffusion+HE,Sauvola,0.0,0.0,903
+p29_s063,train,True,diffusion+HE,Distance-transform watershed,0.0,0.0,371
+p29_s063,train,True,diffusion+HE,Chan-Vese,0.0,0.0,142
+p29_s063,train,True,diffusion+CLAHE,Sauvola,0.0,0.0,519
+p29_s063,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,5
+p29_s063,train,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,998
+p29_s063,train,True,median+HE,Sauvola,0.0,0.0,988
+p29_s063,train,True,median+HE,Distance-transform watershed,0.0,0.0,531
+p29_s063,train,True,median+HE,Chan-Vese,0.0,0.0,104
+p29_s063,train,True,median+CLAHE,Sauvola,0.0,0.0,819
+p29_s063,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,468
+p29_s063,train,True,median+CLAHE,Chan-Vese,0.0,0.0,941
+p29_s064,train,True,unenhanced,Sauvola,0.39515455304928987,0.24622592399791776,1670
+p29_s064,train,True,unenhanced,Distance-transform watershed,0.7943037974683544,0.6587926509186351,540
+p29_s064,train,True,unenhanced,Chan-Vese,0.02909647779479326,0.014763014763014764,582
+p29_s064,train,True,diffusion,Sauvola,0.41646090534979424,0.262993762993763,1706
+p29_s064,train,True,diffusion,Distance-transform watershed,0.03768506056527591,0.019204389574759947,19
+p29_s064,train,True,diffusion,Chan-Vese,0.030557677616501147,0.015515903801396431,585
+p29_s064,train,True,median,Sauvola,0.48820666417072256,0.3229321446260525,1947
+p29_s064,train,True,median,Distance-transform watershed,0.6912,0.5281173594132029,1151
+p29_s064,train,True,median,Chan-Vese,0.03069838833461243,0.01558846453624318,579
+p29_s064,train,True,HE,Sauvola,0.37322515212981744,0.22942643391521197,1741
+p29_s064,train,True,HE,Distance-transform watershed,0.6635006784260515,0.4964467005076142,750
+p29_s064,train,True,HE,Chan-Vese,0.037678975131876416,0.019201228878648235,603
+p29_s064,train,True,CLAHE,Sauvola,0.15197841726618705,0.08223844282238443,1500
+p29_s064,train,True,CLAHE,Distance-transform watershed,0.014153511159499184,0.00712719298245614,1113
+p29_s064,train,True,CLAHE,Chan-Vese,0.012539184952978056,0.006309148264984227,552
+p29_s064,train,True,homomorphic,Sauvola,0.2659279778393352,0.15335463258785942,1081
+p29_s064,train,True,homomorphic,Distance-transform watershed,0.5277777777777778,0.3584905660377358,716
+p29_s064,train,True,homomorphic,Chan-Vese,0.010008340283569641,0.005029337803855826,475
+p29_s064,train,True,diffusion+HE,Sauvola,0.3913214990138067,0.2432564982834723,1811
+p29_s064,train,True,diffusion+HE,Distance-transform watershed,0.037037037037037035,0.018867924528301886,32
+p29_s064,train,True,diffusion+HE,Chan-Vese,0.05305821665438467,0.02725208175624527,633
+p29_s064,train,True,diffusion+CLAHE,Sauvola,0.041456016177957536,0.021166752710376872,1254
+p29_s064,train,True,diffusion+CLAHE,Distance-transform watershed,0.028717948717948718,0.014568158168574402,251
+p29_s064,train,True,diffusion+CLAHE,Chan-Vese,0.020161290322580645,0.010183299389002037,764
+p29_s064,train,True,median+HE,Sauvola,0.47378071140447375,0.3104276790004805,2003
+p29_s064,train,True,median+HE,Distance-transform watershed,0.6877005347593583,0.5240423797881011,1146
+p29_s064,train,True,median+HE,Chan-Vese,0.04236006051437216,0.021638330757341576,598
+p29_s064,train,True,median+CLAHE,Sauvola,0.13702022286421792,0.07354895879486044,1699
+p29_s064,train,True,median+CLAHE,Distance-transform watershed,0.0316930775646372,0.016101694915254237,475
+p29_s064,train,True,median+CLAHE,Chan-Vese,0.018764659890539485,0.009471191791633781,555
+p29_s065,train,True,unenhanced,Sauvola,0.4403361344537815,0.2823275862068966,1630
+p29_s065,train,True,unenhanced,Distance-transform watershed,0.04290822407628129,0.02192448233861145,89
+p29_s065,train,True,unenhanced,Chan-Vese,0.0,0.0,355
+p29_s065,train,True,diffusion,Sauvola,0.4551440329218107,0.29461907298881196,1680
+p29_s065,train,True,diffusion,Distance-transform watershed,0.04578313253012048,0.02342786683107275,80
+p29_s065,train,True,diffusion,Chan-Vese,0.0,0.0,357
+p29_s065,train,True,median,Sauvola,0.47573204973926997,0.3121052631578947,1743
+p29_s065,train,True,median,Distance-transform watershed,0.7220693450742983,0.5650301464254953,1067
+p29_s065,train,True,median,Chan-Vese,0.0,0.0,396
+p29_s065,train,True,HE,Sauvola,0.4019370460048426,0.2515151515151515,1728
+p29_s065,train,True,HE,Distance-transform watershed,0.04131455399061033,0.02109300095877277,315
+p29_s065,train,True,HE,Chan-Vese,0.005249343832020997,0.002631578947368421,393
+p29_s065,train,True,CLAHE,Sauvola,0.22541743970315398,0.12702561421850497,1406
+p29_s065,train,True,CLAHE,Distance-transform watershed,0.004008016032064128,0.002008032128514056,248
+p29_s065,train,True,CLAHE,Chan-Vese,0.0,0.0,330
+p29_s065,train,True,homomorphic,Sauvola,0.35990888382687924,0.21944444444444444,1006
+p29_s065,train,True,homomorphic,Distance-transform watershed,0.0061162079510703364,0.003067484662576687,231
+p29_s065,train,True,homomorphic,Chan-Vese,0.010743061772605193,0.0054005400540054005,367
+p29_s065,train,True,diffusion+HE,Sauvola,0.43116081758580793,0.2748279252704032,1843
+p29_s065,train,True,diffusion+HE,Distance-transform watershed,0.04240282685512368,0.021660649819494584,99
+p29_s065,train,True,diffusion+HE,Chan-Vese,0.0051813471502590676,0.0025974025974025974,408
+p29_s065,train,True,diffusion+CLAHE,Sauvola,0.006857142857142857,0.0034403669724770644,1000
+p29_s065,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,7
+p29_s065,train,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,608
+p29_s065,train,True,median+HE,Sauvola,0.45813700616165276,0.29713211095439584,2009
+p29_s065,train,True,median+HE,Distance-transform watershed,0.7682843472317157,0.6237513873473918,713
+p29_s065,train,True,median+HE,Chan-Vese,0.0,0.0,412
+p29_s065,train,True,median+CLAHE,Sauvola,0.19866920152091255,0.11029023746701846,1354
+p29_s065,train,True,median+CLAHE,Distance-transform watershed,0.013972055888223553,0.007035175879396985,252
+p29_s065,train,True,median+CLAHE,Chan-Vese,0.0,0.0,366
+p29_s066,train,True,unenhanced,Sauvola,0.12089201877934272,0.06433479075577764,918
+p29_s066,train,True,unenhanced,Distance-transform watershed,0.01079414032382421,0.005426356589147287,511
+p29_s066,train,True,unenhanced,Chan-Vese,0.0946073793755913,0.04965243296921549,271
+p29_s066,train,True,diffusion,Sauvola,0.12204951065054692,0.06499080318822809,951
+p29_s066,train,True,diffusion,Distance-transform watershed,0.009259259259259259,0.004651162790697674,510
+p29_s066,train,True,diffusion,Chan-Vese,0.09724770642201835,0.05110896817743491,304
+p29_s066,train,True,median,Sauvola,0.12937062937062938,0.0691588785046729,930
+p29_s066,train,True,median,Distance-transform watershed,0.03879310344827586,0.01978021978021978,606
+p29_s066,train,True,median,Chan-Vese,0.08206958073148975,0.04279069767441861,335
+p29_s066,train,True,HE,Sauvola,0.1076923076923077,0.056910569105691054,1034
+p29_s066,train,True,HE,Distance-transform watershed,0.008778346744696415,0.00440852314474651,581
+p29_s066,train,True,HE,Chan-Vese,0.011160714285714286,0.005611672278338945,110
+p29_s066,train,True,CLAHE,Sauvola,0.0660377358490566,0.03414634146341464,698
+p29_s066,train,True,CLAHE,Distance-transform watershed,0.0,0.0,984
+p29_s066,train,True,CLAHE,Chan-Vese,0.06118980169971672,0.031560490940970194,979
+p29_s066,train,True,homomorphic,Sauvola,0.11447811447811448,0.060714285714285714,402
+p29_s066,train,True,homomorphic,Distance-transform watershed,0.0,0.0,130
+p29_s066,train,True,homomorphic,Chan-Vese,0.12537764350453173,0.06688154713940371,538
+p29_s066,train,True,diffusion+HE,Sauvola,0.10480349344978165,0.055299539170506916,1046
+p29_s066,train,True,diffusion+HE,Distance-transform watershed,0.02170767004341534,0.010972933430870519,596
+p29_s066,train,True,diffusion+HE,Chan-Vese,0.011402508551881414,0.005733944954128441,91
+p29_s066,train,True,diffusion+CLAHE,Sauvola,0.004819277108433735,0.0024154589371980675,459
+p29_s066,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,9
+p29_s066,train,True,diffusion+CLAHE,Chan-Vese,0.005022601707684581,0.0025176233635448137,1205
+p29_s066,train,True,median+HE,Sauvola,0.12370062370062371,0.06592797783933518,1138
+p29_s066,train,True,median+HE,Distance-transform watershed,0.03986710963455149,0.020338983050847456,719
+p29_s066,train,True,median+HE,Chan-Vese,0.01107419712070875,0.005567928730512249,117
+p29_s066,train,True,median+CLAHE,Sauvola,0.049484536082474224,0.02536997885835095,669
+p29_s066,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,640
+p29_s066,train,True,median+CLAHE,Chan-Vese,0.05308464849354376,0.027266028002947678,608
+p29_s067,train,True,unenhanced,Sauvola,0.0,0.0,1617
+p29_s067,train,True,unenhanced,Distance-transform watershed,0.0,0.0,521
+p29_s067,train,True,unenhanced,Chan-Vese,0.0,0.0,437
+p29_s067,train,True,diffusion,Sauvola,0.0,0.0,1651
+p29_s067,train,True,diffusion,Distance-transform watershed,0.0,0.0,508
+p29_s067,train,True,diffusion,Chan-Vese,0.0,0.0,457
+p29_s067,train,True,median,Sauvola,0.0,0.0,1762
+p29_s067,train,True,median,Distance-transform watershed,0.0,0.0,636
+p29_s067,train,True,median,Chan-Vese,0.0,0.0,480
+p29_s067,train,True,HE,Sauvola,0.0,0.0,1624
+p29_s067,train,True,HE,Distance-transform watershed,0.0,0.0,518
+p29_s067,train,True,HE,Chan-Vese,0.0,0.0,572
+p29_s067,train,True,CLAHE,Sauvola,0.0,0.0,1553
+p29_s067,train,True,CLAHE,Distance-transform watershed,0.0,0.0,501
+p29_s067,train,True,CLAHE,Chan-Vese,0.0,0.0,529
+p29_s067,train,True,homomorphic,Sauvola,0.0,0.0,1171
+p29_s067,train,True,homomorphic,Distance-transform watershed,0.0,0.0,521
+p29_s067,train,True,homomorphic,Chan-Vese,0.0,0.0,451
+p29_s067,train,True,diffusion+HE,Sauvola,0.0,0.0,1597
+p29_s067,train,True,diffusion+HE,Distance-transform watershed,0.0,0.0,468
+p29_s067,train,True,diffusion+HE,Chan-Vese,0.0,0.0,779
+p29_s067,train,True,diffusion+CLAHE,Sauvola,0.0,0.0,1738
+p29_s067,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,568
+p29_s067,train,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,1100
+p29_s067,train,True,median+HE,Sauvola,0.0,0.0,1773
+p29_s067,train,True,median+HE,Distance-transform watershed,0.0,0.0,673
+p29_s067,train,True,median+HE,Chan-Vese,0.0,0.0,1283
+p29_s067,train,True,median+CLAHE,Sauvola,0.0,0.0,1794
+p29_s067,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,186
+p29_s067,train,True,median+CLAHE,Chan-Vese,0.0,0.0,516
+p29_s068,train,True,unenhanced,Sauvola,0.0,0.0,1593
+p29_s068,train,True,unenhanced,Distance-transform watershed,0.0,0.0,547
+p29_s068,train,True,unenhanced,Chan-Vese,0.0,0.0,433
+p29_s068,train,True,diffusion,Sauvola,0.0,0.0,1601
+p29_s068,train,True,diffusion,Distance-transform watershed,0.0,0.0,613
+p29_s068,train,True,diffusion,Chan-Vese,0.0,0.0,427
+p29_s068,train,True,median,Sauvola,0.0,0.0,1717
+p29_s068,train,True,median,Distance-transform watershed,0.0,0.0,326
+p29_s068,train,True,median,Chan-Vese,0.0,0.0,402
+p29_s068,train,True,HE,Sauvola,0.0,0.0,1527
+p29_s068,train,True,HE,Distance-transform watershed,0.0,0.0,685
+p29_s068,train,True,HE,Chan-Vese,0.0,0.0,529
+p29_s068,train,True,CLAHE,Sauvola,0.0,0.0,1435
+p29_s068,train,True,CLAHE,Distance-transform watershed,0.0,0.0,871
+p29_s068,train,True,CLAHE,Chan-Vese,0.0,0.0,443
+p29_s068,train,True,homomorphic,Sauvola,0.0,0.0,1154
+p29_s068,train,True,homomorphic,Distance-transform watershed,0.0,0.0,608
+p29_s068,train,True,homomorphic,Chan-Vese,0.0,0.0,403
+p29_s068,train,True,diffusion+HE,Sauvola,0.0,0.0,1474
+p29_s068,train,True,diffusion+HE,Distance-transform watershed,0.0,0.0,744
+p29_s068,train,True,diffusion+HE,Chan-Vese,0.0,0.0,598
+p29_s068,train,True,diffusion+CLAHE,Sauvola,0.0,0.0,1595
+p29_s068,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,341
+p29_s068,train,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,758
+p29_s068,train,True,median+HE,Sauvola,0.0,0.0,1612
+p29_s068,train,True,median+HE,Distance-transform watershed,0.0,0.0,825
+p29_s068,train,True,median+HE,Chan-Vese,0.0,0.0,981
+p29_s068,train,True,median+CLAHE,Sauvola,0.0,0.0,1646
+p29_s068,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,271
+p29_s068,train,True,median+CLAHE,Chan-Vese,0.0,0.0,431
+p29_s069,test,True,unenhanced,Sauvola,0.4032531345306676,0.25254668930390495,1745
+p29_s069,test,True,unenhanced,Distance-transform watershed,0.004273504273504274,0.0021413276231263384,198
+p29_s069,test,True,unenhanced,Chan-Vese,0.20767778477029578,0.11587078651685394,383
+p29_s069,test,True,diffusion,Sauvola,0.40641711229946526,0.2550335570469799,1786
+p29_s069,test,True,diffusion,Distance-transform watershed,0.004846526655896607,0.0024291497975708503,32
+p29_s069,test,True,diffusion,Chan-Vese,0.20689655172413793,0.11538461538461539,389
+p29_s069,test,True,median,Sauvola,0.42451907401369415,0.26945364238410596,1861
+p29_s069,test,True,median,Distance-transform watershed,0.006514657980456026,0.0032679738562091504,22
+p29_s069,test,True,median,Chan-Vese,0.229064039408867,0.12934631432545202,418
+p29_s069,test,True,HE,Sauvola,0.40066445182724253,0.25051931865392607,1804
+p29_s069,test,True,HE,Distance-transform watershed,0.0040650406504065045,0.002036659877800407,270
+p29_s069,test,True,HE,Chan-Vese,0.236144578313253,0.13387978142076504,454
+p29_s069,test,True,CLAHE,Sauvola,0.27535037098103876,0.15965583173996176,1220
+p29_s069,test,True,CLAHE,Distance-transform watershed,0.13093709884467267,0.07005494505494506,1131
+p29_s069,test,True,CLAHE,Chan-Vese,0.16580310880829016,0.0903954802259887,338
+p29_s069,test,True,homomorphic,Sauvola,0.4053452115812918,0.2541899441340782,1039
+p29_s069,test,True,homomorphic,Distance-transform watershed,0.23232323232323232,0.13142857142857142,180
+p29_s069,test,True,homomorphic,Chan-Vese,0.20702875399361023,0.11546685673556664,359
+p29_s069,test,True,diffusion+HE,Sauvola,0.4036697247706422,0.25287356321839083,1846
+p29_s069,test,True,diffusion+HE,Distance-transform watershed,0.005513439007580979,0.0027643400138217,245
+p29_s069,test,True,diffusion+HE,Chan-Vese,0.23649459783913565,0.13410483321987746,460
+p29_s069,test,True,diffusion+CLAHE,Sauvola,0.1935197514425211,0.10712530712530713,1047
+p29_s069,test,True,diffusion+CLAHE,Distance-transform watershed,0.22427253371185238,0.12629896083133493,203
+p29_s069,test,True,diffusion+CLAHE,Chan-Vese,0.1724748966331955,0.09437621202327084,487
+p29_s069,test,True,median+HE,Sauvola,0.419205298013245,0.26518642647674906,1814
+p29_s069,test,True,median+HE,Distance-transform watershed,0.007017543859649123,0.0035211267605633804,219
+p29_s069,test,True,median+HE,Chan-Vese,0.2264851485148515,0.12770411723656663,410
+p29_s069,test,True,median+CLAHE,Sauvola,0.22513562386980107,0.12684666327050434,1006
+p29_s069,test,True,median+CLAHE,Distance-transform watershed,0.1978021978021978,0.10975609756097561,250
+p29_s069,test,True,median+CLAHE,Chan-Vese,0.06853146853146853,0.03548153511947864,224
+p29_s070,test,True,unenhanced,Sauvola,0.5014446227929374,0.3346186803770351,1937
+p29_s070,test,True,unenhanced,Distance-transform watershed,0.15070093457943926,0.08149084017687934,534
+p29_s070,test,True,unenhanced,Chan-Vese,0.1679790026246719,0.09169054441260745,346
+p29_s070,test,True,diffusion,Sauvola,0.5091367359798362,0.3415046491969569,1996
+p29_s070,test,True,diffusion,Distance-transform watershed,0.14716106604866744,0.07942464040025016,548
+p29_s070,test,True,diffusion,Chan-Vese,0.16655737704918033,0.09084406294706723,347
+p29_s070,test,True,median,Sauvola,0.5224801645606818,0.3536197295147176,2225
+p29_s070,test,True,median,Distance-transform watershed,0.0027662517289073307,0.0013850415512465374,268
+p29_s070,test,True,median,Chan-Vese,0.18205293737895417,0.10014204545454546,371
+p29_s070,test,True,HE,Sauvola,0.49744572158365263,0.3310667233319167,1954
+p29_s070,test,True,HE,Distance-transform watershed,0.15818516247700798,0.08588548601864181,453
+p29_s070,test,True,HE,Chan-Vese,0.23166974738139248,0.13101045296167246,445
+p29_s070,test,True,CLAHE,Sauvola,0.28618421052631576,0.16698656429942418,1254
+p29_s070,test,True,CLAHE,Distance-transform watershed,0.15811707905853953,0.08584534731323722,479
+p29_s070,test,True,CLAHE,Chan-Vese,0.12808539026017346,0.0684248039914469,321
+p29_s070,test,True,homomorphic,Sauvola,0.43410178338408,0.2772222222222222,1121
+p29_s070,test,True,homomorphic,Distance-transform watershed,0.18361581920903955,0.10108864696734059,238
+p29_s070,test,True,homomorphic,Chan-Vese,0.1834983498349835,0.10101744186046512,337
+p29_s070,test,True,diffusion+HE,Sauvola,0.50375,0.3366750208855472,2022
+p29_s070,test,True,diffusion+HE,Distance-transform watershed,0.16160388821385177,0.08790482485128882,468
+p29_s070,test,True,diffusion+HE,Chan-Vese,0.2510561255280628,0.14354727398205658,479
+p29_s070,test,True,diffusion+CLAHE,Sauvola,0.19414893617021275,0.10751104565537556,1078
+p29_s070,test,True,diffusion+CLAHE,Distance-transform watershed,0.1618084473527662,0.08802588996763754,503
+p29_s070,test,True,diffusion+CLAHE,Chan-Vese,0.16605744125326372,0.09054669703872438,737
+p29_s070,test,True,median+HE,Sauvola,0.5268414481897628,0.3576271186440678,2026
+p29_s070,test,True,median+HE,Distance-transform watershed,0.17236467236467237,0.09431021044427124,226
+p29_s070,test,True,median+HE,Chan-Vese,0.2026599113362888,0.1127554615926709,401
+p29_s070,test,True,median+CLAHE,Sauvola,0.23039215686274508,0.13019390581717452,1270
+p29_s070,test,True,median+CLAHE,Distance-transform watershed,0.14596100278551533,0.07872596153846154,617
+p29_s070,test,True,median+CLAHE,Chan-Vese,0.07280219780219781,0.037776193870277974,278
+p29_s071,test,True,unenhanced,Sauvola,0.0,0.0,801
+p29_s071,test,True,unenhanced,Distance-transform watershed,0.0,0.0,290
+p29_s071,test,True,unenhanced,Chan-Vese,0.0,0.0,82
+p29_s071,test,True,diffusion,Sauvola,0.0,0.0,818
+p29_s071,test,True,diffusion,Distance-transform watershed,0.0,0.0,511
+p29_s071,test,True,diffusion,Chan-Vese,0.0,0.0,81
+p29_s071,test,True,median,Sauvola,0.0,0.0,783
+p29_s071,test,True,median,Distance-transform watershed,0.0,0.0,39
+p29_s071,test,True,median,Chan-Vese,0.0,0.0,81
+p29_s071,test,True,HE,Sauvola,0.0,0.0,775
+p29_s071,test,True,HE,Distance-transform watershed,0.0,0.0,512
+p29_s071,test,True,HE,Chan-Vese,0.0,0.0,79
+p29_s071,test,True,CLAHE,Sauvola,0.0,0.0,819
+p29_s071,test,True,CLAHE,Distance-transform watershed,0.0,0.0,40
+p29_s071,test,True,CLAHE,Chan-Vese,0.0,0.0,85
+p29_s071,test,True,homomorphic,Sauvola,0.0,0.0,426
+p29_s071,test,True,homomorphic,Distance-transform watershed,0.0,0.0,145
+p29_s071,test,True,homomorphic,Chan-Vese,0.0,0.0,71
+p29_s071,test,True,diffusion+HE,Sauvola,0.0,0.0,818
+p29_s071,test,True,diffusion+HE,Distance-transform watershed,0.0,0.0,16
+p29_s071,test,True,diffusion+HE,Chan-Vese,0.0,0.0,79
+p29_s071,test,True,diffusion+CLAHE,Sauvola,0.0,0.0,850
+p29_s071,test,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,32
+p29_s071,test,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,86
+p29_s071,test,True,median+HE,Sauvola,0.0,0.0,855
+p29_s071,test,True,median+HE,Distance-transform watershed,0.0,0.0,52
+p29_s071,test,True,median+HE,Chan-Vese,0.0,0.0,70
+p29_s071,test,True,median+CLAHE,Sauvola,0.0,0.0,846
+p29_s071,test,True,median+CLAHE,Distance-transform watershed,0.0,0.0,44
+p29_s071,test,True,median+CLAHE,Chan-Vese,0.0,0.0,83
+p29_s072,test,True,unenhanced,Sauvola,0.0,0.0,625
+p29_s072,test,True,unenhanced,Distance-transform watershed,0.0,0.0,48
+p29_s072,test,True,unenhanced,Chan-Vese,0.0,0.0,164
+p29_s072,test,True,diffusion,Sauvola,0.0,0.0,628
+p29_s072,test,True,diffusion,Distance-transform watershed,0.0,0.0,42
+p29_s072,test,True,diffusion,Chan-Vese,0.0,0.0,166
+p29_s072,test,True,median,Sauvola,0.0,0.0,666
+p29_s072,test,True,median,Distance-transform watershed,0.0,0.0,60
+p29_s072,test,True,median,Chan-Vese,0.0,0.0,166
+p29_s072,test,True,HE,Sauvola,0.0,0.0,591
+p29_s072,test,True,HE,Distance-transform watershed,0.0,0.0,27
+p29_s072,test,True,HE,Chan-Vese,0.0,0.0,133
+p29_s072,test,True,CLAHE,Sauvola,0.0,0.0,614
+p29_s072,test,True,CLAHE,Distance-transform watershed,0.0,0.0,16
+p29_s072,test,True,CLAHE,Chan-Vese,0.0,0.0,171
+p29_s072,test,True,homomorphic,Sauvola,0.0,0.0,426
+p29_s072,test,True,homomorphic,Distance-transform watershed,0.0,0.0,188
+p29_s072,test,True,homomorphic,Chan-Vese,0.0,0.0,170
+p29_s072,test,True,diffusion+HE,Sauvola,0.0,0.0,582
+p29_s072,test,True,diffusion+HE,Distance-transform watershed,0.0,0.0,18
+p29_s072,test,True,diffusion+HE,Chan-Vese,0.0,0.0,128
+p29_s072,test,True,diffusion+CLAHE,Sauvola,0.0,0.0,638
+p29_s072,test,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,20
+p29_s072,test,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,150
+p29_s072,test,True,median+HE,Sauvola,0.0,0.0,637
+p29_s072,test,True,median+HE,Distance-transform watershed,0.0,0.0,32
+p29_s072,test,True,median+HE,Chan-Vese,0.0,0.0,128
+p29_s072,test,True,median+CLAHE,Sauvola,0.0,0.0,688
+p29_s072,test,True,median+CLAHE,Distance-transform watershed,0.0,0.0,45
+p29_s072,test,True,median+CLAHE,Chan-Vese,0.0,0.0,178
+p29_s073,test,True,unenhanced,Sauvola,0.4583171772004653,0.29728370221327965,1827
+p29_s073,test,True,unenhanced,Distance-transform watershed,0.7217165149544863,0.5645981688708036,786
+p29_s073,test,True,unenhanced,Chan-Vese,0.007804878048780488,0.0039177277179236044,273
+p29_s073,test,True,diffusion,Sauvola,0.4563552833078101,0.29563492063492064,1860
+p29_s073,test,True,diffusion,Distance-transform watershed,0.6471277842907386,0.4783362218370884,954
+p29_s073,test,True,diffusion,Chan-Vese,0.00975609756097561,0.004901960784313725,273
+p29_s073,test,True,median,Sauvola,0.45994633959371406,0.2986560477849676,1857
+p29_s073,test,True,median,Distance-transform watershed,0.7689075630252101,0.6245733788395904,676
+p29_s073,test,True,median,Chan-Vese,0.013539651837524178,0.006815968841285297,282
+p29_s073,test,True,HE,Sauvola,0.43154761904761907,0.27514231499051234,1936
+p29_s073,test,True,HE,Distance-transform watershed,0.665389527458493,0.49856459330143543,814
+p29_s073,test,True,HE,Chan-Vese,0.011549566891241578,0.005808325266214908,287
+p29_s073,test,True,CLAHE,Sauvola,0.1808458920758386,0.09941207910208445,1305
+p29_s073,test,True,CLAHE,Distance-transform watershed,0.0042643923240938165,0.002136752136752137,1124
+p29_s073,test,True,CLAHE,Chan-Vese,0.001949317738791423,0.000975609756097561,274
+p29_s073,test,True,homomorphic,Sauvola,0.43595263724434874,0.27873365450791465,1106
+p29_s073,test,True,homomorphic,Distance-transform watershed,0.776416539050536,0.6345431789737171,554
+p29_s073,test,True,homomorphic,Chan-Vese,0.002026342451874367,0.0010141987829614604,235
+p29_s073,test,True,diffusion+HE,Sauvola,0.4386094674556213,0.280909521553766,1952
+p29_s073,test,True,diffusion+HE,Distance-transform watershed,0.6714944042132982,0.5054509415262636,767
+p29_s073,test,True,diffusion+HE,Chan-Vese,0.019011406844106463,0.009596928982725527,300
+p29_s073,test,True,diffusion+CLAHE,Sauvola,0.017232640648758235,0.008691206543967281,1221
+p29_s073,test,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,965
+p29_s073,test,True,diffusion+CLAHE,Chan-Vese,0.0178491744756805,0.009004952723998198,1489
+p29_s073,test,True,median+HE,Sauvola,0.4314256688113783,0.2750431778929188,2201
+p29_s073,test,True,median+HE,Distance-transform watershed,0.4672413793103448,0.3048368953880765,1568
+p29_s073,test,True,median+HE,Chan-Vese,0.017241379310344827,0.008695652173913044,292
+p29_s073,test,True,median+CLAHE,Sauvola,0.06636948984645864,0.03432377049180328,1267
+p29_s073,test,True,median+CLAHE,Distance-transform watershed,0.0,0.0,329
+p29_s073,test,True,median+CLAHE,Chan-Vese,0.0019474196689386564,0.0009746588693957114,275
+p29_s074,test,True,unenhanced,Sauvola,0.3608961303462322,0.2201789264413519,1710
+p29_s074,test,True,unenhanced,Distance-transform watershed,0.003639672429481347,0.0018231540565177757,354
+p29_s074,test,True,unenhanced,Chan-Vese,0.02404809619238477,0.012170385395537525,253
+p29_s074,test,True,diffusion,Sauvola,0.36297786720321934,0.22173058013765978,1740
+p29_s074,test,True,diffusion,Distance-transform watershed,0.502079002079002,0.33518390006939625,1179
+p29_s074,test,True,diffusion,Chan-Vese,0.028,0.014198782961460446,255
+p29_s074,test,True,median,Sauvola,0.37539184952978055,0.2310660877954655,1807
+p29_s074,test,True,median,Distance-transform watershed,0.48094747682801237,0.31661016949152543,1197
+p29_s074,test,True,median,Chan-Vese,0.035856573705179286,0.018255578093306288,259
+p29_s074,test,True,HE,Sauvola,0.33544303797468356,0.20152091254752852,1783
+p29_s074,test,True,HE,Distance-transform watershed,0.5775266792215945,0.4060017652250662,848
+p29_s074,test,True,HE,Chan-Vese,0.031777557100297914,0.016145307769929364,262
+p29_s074,test,True,CLAHE,Sauvola,0.1193609022556391,0.06346826586706647,1383
+p29_s074,test,True,CLAHE,Distance-transform watershed,0.005259697567389875,0.0026367831245880024,776
+p29_s074,test,True,CLAHE,Chan-Vese,0.012108980827447022,0.006091370558375634,246
+p29_s074,test,True,homomorphic,Sauvola,0.3448275862068966,0.20833333333333334,1024
+p29_s074,test,True,homomorphic,Distance-transform watershed,0.6092384519350812,0.4380610412926391,857
+p29_s074,test,True,homomorphic,Chan-Vese,0.0,0.0,185
+p29_s074,test,True,diffusion+HE,Sauvola,0.34065102195306585,0.20529197080291972,1897
+p29_s074,test,True,diffusion+HE,Distance-transform watershed,0.004294917680744453,0.002152080344332855,652
+p29_s074,test,True,diffusion+HE,Chan-Vese,0.046875,0.024,279
+p29_s074,test,True,diffusion+CLAHE,Sauvola,0.024033437826541274,0.012162876784769964,1169
+p29_s074,test,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,905
+p29_s074,test,True,diffusion+CLAHE,Chan-Vese,0.027408637873754152,0.013894736842105264,1663
+p29_s074,test,True,median+HE,Sauvola,0.35285662953647146,0.21422338568935428,2038
+p29_s074,test,True,median+HE,Distance-transform watershed,0.4727272727272727,0.30952380952380953,1235
+p29_s074,test,True,median+HE,Chan-Vese,0.031936127744510975,0.016227180527383367,257
+p29_s074,test,True,median+CLAHE,Sauvola,0.07482014388489208,0.03886397608370702,1340
+p29_s074,test,True,median+CLAHE,Distance-transform watershed,0.0,0.0,2319
+p29_s074,test,True,median+CLAHE,Chan-Vese,0.010131712259371834,0.0050916496945010185,242
+p29_s075,train,True,unenhanced,Sauvola,0.2599601593625498,0.1493989696622782,1645
+p29_s075,train,True,unenhanced,Distance-transform watershed,0.05358550039401103,0.027530364372469637,906
+p29_s075,train,True,unenhanced,Chan-Vese,0.07749627421758569,0.040310077519379844,308
+p29_s075,train,True,diffusion,Sauvola,0.2633107454017425,0.1516164994425864,1703
+p29_s075,train,True,diffusion,Distance-transform watershed,0.05358550039401103,0.027530364372469637,906
+p29_s075,train,True,diffusion,Chan-Vese,0.0687593423019432,0.03560371517027864,306
+p29_s075,train,True,median,Sauvola,0.28658227848101264,0.16725768321513002,1612
+p29_s075,train,True,median,Distance-transform watershed,0.009943181818181818,0.004996431120628123,1045
+p29_s075,train,True,median,Chan-Vese,0.07602339181286549,0.03951367781155015,321
+p29_s075,train,True,HE,Sauvola,0.24105120072496602,0.13704276146316333,1844
+p29_s075,train,True,HE,Distance-transform watershed,0.05312275664034458,0.02728613569321534,1030
+p29_s075,train,True,HE,Chan-Vese,0.07669616519174041,0.03987730061349693,315
+p29_s075,train,True,CLAHE,Sauvola,0.09154550350026926,0.04796839729119639,1494
+p29_s075,train,True,CLAHE,Distance-transform watershed,0.0,0.0,749
+p29_s075,train,True,CLAHE,Chan-Vese,0.033690658499234305,0.017133956386292833,290
+p29_s075,train,True,homomorphic,Sauvola,0.25821972734562953,0.14825046040515655,884
+p29_s075,train,True,homomorphic,Distance-transform watershed,0.0,0.0,231
+p29_s075,train,True,homomorphic,Chan-Vese,0.032,0.016260162601626018,262
+p29_s075,train,True,diffusion+HE,Sauvola,0.24795640326975477,0.14152410575427682,1839
+p29_s075,train,True,diffusion+HE,Distance-transform watershed,0.0498793242156074,0.02557755775577558,880
+p29_s075,train,True,diffusion+HE,Chan-Vese,0.08223201174743025,0.042879019908116385,318
+p29_s075,train,True,diffusion+CLAHE,Sauvola,0.041273584905660375,0.02107164358819988,1333
+p29_s075,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,1082
+p29_s075,train,True,diffusion+CLAHE,Chan-Vese,0.035864978902953586,0.018259935553168637,1533
+p29_s075,train,True,median+HE,Sauvola,0.2545612510860122,0.14584370333499252,1939
+p29_s075,train,True,median+HE,Distance-transform watershed,0.3307462686567164,0.19814020028612303,1312
+p29_s075,train,True,median+HE,Chan-Vese,0.08092485549132948,0.04216867469879518,329
+p29_s075,train,True,median+CLAHE,Sauvola,0.0783289817232376,0.04076086956521739,1552
+p29_s075,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,2073
+p29_s075,train,True,median+CLAHE,Chan-Vese,0.041979010494752625,0.021439509954058193,304
+p29_s076,train,True,unenhanced,Sauvola,0.1400208986415883,0.07528089887640449,1742
+p29_s076,train,True,unenhanced,Distance-transform watershed,0.05649717514124294,0.029069767441860465,182
+p29_s076,train,True,unenhanced,Chan-Vese,0.052930056710775046,0.027184466019417475,357
+p29_s076,train,True,diffusion,Sauvola,0.14345114345114346,0.07726763717805152,1752
+p29_s076,train,True,diffusion,Distance-transform watershed,0.004307250538406317,0.002158273381294964,1221
+p29_s076,train,True,diffusion,Chan-Vese,0.052830188679245285,0.027131782945736434,358
+p29_s076,train,True,median,Sauvola,0.12250453720508167,0.0652489125181247,2032
+p29_s076,train,True,median,Distance-transform watershed,0.006700167504187605,0.0033613445378151263,1022
+p29_s076,train,True,median,Chan-Vese,0.04823747680890538,0.024714828897338403,367
+p29_s076,train,True,HE,Sauvola,0.13079551000488043,0.06997389033942558,1877
+p29_s076,train,True,HE,Distance-transform watershed,0.04904632152588556,0.025139664804469275,195
+p29_s076,train,True,HE,Chan-Vese,0.05128205128205128,0.02631578947368421,374
+p29_s076,train,True,CLAHE,Sauvola,0.04303646144650329,0.021991447770311544,1501
+p29_s076,train,True,CLAHE,Distance-transform watershed,0.0,0.0,2019
+p29_s076,train,True,CLAHE,Chan-Vese,0.03441682600382409,0.017509727626459144,351
+p29_s076,train,True,homomorphic,Sauvola,0.09236234458259325,0.048417132216014895,954
+p29_s076,train,True,homomorphic,Distance-transform watershed,0.43043478260869567,0.2742382271468144,288
+p29_s076,train,True,homomorphic,Chan-Vese,0.032,0.016260162601626018,328
+p29_s076,train,True,diffusion+HE,Sauvola,0.1318051575931232,0.0705521472392638,1922
+p29_s076,train,True,diffusion+HE,Distance-transform watershed,0.004178272980501393,0.00209351011863224,1264
+p29_s076,train,True,diffusion+HE,Chan-Vese,0.05663716814159292,0.029143897996357013,393
+p29_s076,train,True,diffusion+CLAHE,Sauvola,0.025056947608200455,0.012687427912341407,1584
+p29_s076,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,701
+p29_s076,train,True,diffusion+CLAHE,Chan-Vese,0.022105263157894735,0.011176157530601383,1728
+p29_s076,train,True,median+HE,Sauvola,0.11823899371069183,0.06283422459893048,2213
+p29_s076,train,True,median+HE,Distance-transform watershed,0.005154639175257732,0.002583979328165375,992
+p29_s076,train,True,median+HE,Chan-Vese,0.059336823734729496,0.030575539568345324,401
+p29_s076,train,True,median+CLAHE,Sauvola,0.04370327774583094,0.022339800117577895,1567
+p29_s076,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,16
+p29_s076,train,True,median+CLAHE,Chan-Vese,0.033962264150943396,0.01727447216890595,358
+p29_s077,train,True,unenhanced,Sauvola,0.07651991614255765,0.03978201634877384,1828
+p29_s077,train,True,unenhanced,Distance-transform watershed,0.0,0.0,740
+p29_s077,train,True,unenhanced,Chan-Vese,0.008602150537634409,0.004319654427645789,385
+p29_s077,train,True,diffusion,Sauvola,0.0776495278069255,0.04039301310043668,1826
+p29_s077,train,True,diffusion,Distance-transform watershed,0.0,0.0,1312
+p29_s077,train,True,diffusion,Chan-Vese,0.01276595744680851,0.006423982869379015,390
+p29_s077,train,True,median,Sauvola,0.08125,0.04234527687296417,1840
+p29_s077,train,True,median,Distance-transform watershed,0.0035650623885918,0.0017857142857142857,481
+p29_s077,train,True,median,Chan-Vese,0.02109704641350211,0.010660980810234541,394
+p29_s077,train,True,HE,Sauvola,0.0691975012013455,0.035838725734196115,2001
+p29_s077,train,True,HE,Distance-transform watershed,0.0,0.0,1091
+p29_s077,train,True,HE,Chan-Vese,0.028397565922920892,0.01440329218106996,413
+p29_s077,train,True,CLAHE,Sauvola,0.04310344827586207,0.022026431718061675,1544
+p29_s077,train,True,CLAHE,Distance-transform watershed,0.0,0.0,2612
+p29_s077,train,True,CLAHE,Chan-Vese,0.004273504273504274,0.0021413276231263384,388
+p29_s077,train,True,homomorphic,Sauvola,0.07824427480916031,0.0407149950347567,968
+p29_s077,train,True,homomorphic,Distance-transform watershed,0.0,0.0,31
+p29_s077,train,True,homomorphic,Chan-Vese,0.004464285714285714,0.0022371364653243847,368
+p29_s077,train,True,diffusion+HE,Sauvola,0.071119654012494,0.03687095166915795,2001
+p29_s077,train,True,diffusion+HE,Distance-transform watershed,0.0,0.0,1148
+p29_s077,train,True,diffusion+HE,Chan-Vese,0.04356435643564356,0.022267206477732792,425
+p29_s077,train,True,diffusion+CLAHE,Sauvola,0.026252983293556086,0.013301088270858524,1596
+p29_s077,train,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,861
+p29_s077,train,True,diffusion+CLAHE,Chan-Vese,0.022396416573348264,0.011325028312570781,1706
+p29_s077,train,True,median+HE,Sauvola,0.0664983164983165,0.034392686112320416,2296
+p29_s077,train,True,median+HE,Distance-transform watershed,0.0,0.0,1358
+p29_s077,train,True,median+HE,Chan-Vese,0.046242774566473986,0.023668639053254437,439
+p29_s077,train,True,median+CLAHE,Sauvola,0.038923869490555235,0.0198482194979568,1667
+p29_s077,train,True,median+CLAHE,Distance-transform watershed,0.0,0.0,2561
+p29_s077,train,True,median+CLAHE,Chan-Vese,0.0041841004184100415,0.0020964360587002098,398
+p29_s082,train,False,unenhanced,Sauvola,0.0,0.0,3237
+p29_s082,train,False,unenhanced,Distance-transform watershed,0.0,0.0,1734
+p29_s082,train,False,unenhanced,Chan-Vese,0.0,0.0,1189
+p29_s082,train,False,diffusion,Sauvola,0.0,0.0,3273
+p29_s082,train,False,diffusion,Distance-transform watershed,0.0,0.0,1740
+p29_s082,train,False,diffusion,Chan-Vese,0.0,0.0,1181
+p29_s082,train,False,median,Sauvola,0.0,0.0,3564
+p29_s082,train,False,median,Distance-transform watershed,0.0,0.0,2004
+p29_s082,train,False,median,Chan-Vese,0.0,0.0,1108
+p29_s082,train,False,HE,Sauvola,0.0,0.0,3452
+p29_s082,train,False,HE,Distance-transform watershed,0.0,0.0,1832
+p29_s082,train,False,HE,Chan-Vese,0.0,0.0,1272
+p29_s082,train,False,CLAHE,Sauvola,0.0,0.0,2898
+p29_s082,train,False,CLAHE,Distance-transform watershed,0.0,0.0,2728
+p29_s082,train,False,CLAHE,Chan-Vese,0.0,0.0,1216
+p29_s082,train,False,homomorphic,Sauvola,0.0,0.0,2186
+p29_s082,train,False,homomorphic,Distance-transform watershed,0.0,0.0,1363
+p29_s082,train,False,homomorphic,Chan-Vese,0.0,0.0,1179
+p29_s082,train,False,diffusion+HE,Sauvola,0.0,0.0,3559
+p29_s082,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,1964
+p29_s082,train,False,diffusion+HE,Chan-Vese,0.0,0.0,1297
+p29_s082,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,2977
+p29_s082,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,3571
+p29_s082,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,1886
+p29_s082,train,False,median+HE,Sauvola,0.0,0.0,4109
+p29_s082,train,False,median+HE,Distance-transform watershed,0.0,0.0,1778
+p29_s082,train,False,median+HE,Chan-Vese,0.0,0.0,1229
+p29_s082,train,False,median+CLAHE,Sauvola,0.0,0.0,2878
+p29_s082,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,2430
+p29_s082,train,False,median+CLAHE,Chan-Vese,0.0,0.0,1160
+p29_s087,train,False,unenhanced,Sauvola,0.0,0.0,3968
+p29_s087,train,False,unenhanced,Distance-transform watershed,0.0,0.0,2475
+p29_s087,train,False,unenhanced,Chan-Vese,0.0,0.0,1105
+p29_s087,train,False,diffusion,Sauvola,0.0,0.0,3990
+p29_s087,train,False,diffusion,Distance-transform watershed,0.0,0.0,1869
+p29_s087,train,False,diffusion,Chan-Vese,0.0,0.0,1107
+p29_s087,train,False,median,Sauvola,0.0,0.0,4008
+p29_s087,train,False,median,Distance-transform watershed,0.0,0.0,1939
+p29_s087,train,False,median,Chan-Vese,0.0,0.0,1103
+p29_s087,train,False,HE,Sauvola,0.0,0.0,4182
+p29_s087,train,False,HE,Distance-transform watershed,0.0,0.0,2852
+p29_s087,train,False,HE,Chan-Vese,0.0,0.0,1308
+p29_s087,train,False,CLAHE,Sauvola,0.0,0.0,3450
+p29_s087,train,False,CLAHE,Distance-transform watershed,0.0,0.0,2351
+p29_s087,train,False,CLAHE,Chan-Vese,0.0,0.0,1109
+p29_s087,train,False,homomorphic,Sauvola,0.0,0.0,2786
+p29_s087,train,False,homomorphic,Distance-transform watershed,0.0,0.0,1715
+p29_s087,train,False,homomorphic,Chan-Vese,0.0,0.0,1111
+p29_s087,train,False,diffusion+HE,Sauvola,0.0,0.0,4122
+p29_s087,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,1959
+p29_s087,train,False,diffusion+HE,Chan-Vese,0.0,0.0,1347
+p29_s087,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,3515
+p29_s087,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,3804
+p29_s087,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,1306
+p29_s087,train,False,median+HE,Sauvola,0.0,0.0,4843
+p29_s087,train,False,median+HE,Distance-transform watershed,0.0,0.0,2637
+p29_s087,train,False,median+HE,Chan-Vese,0.0,0.0,1339
+p29_s087,train,False,median+CLAHE,Sauvola,0.0,0.0,3463
+p29_s087,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,3750
+p29_s087,train,False,median+CLAHE,Chan-Vese,0.0,0.0,1086
+p29_s093,train,False,unenhanced,Sauvola,0.0,0.0,4238
+p29_s093,train,False,unenhanced,Distance-transform watershed,0.0,0.0,1343
+p29_s093,train,False,unenhanced,Chan-Vese,0.0,0.0,843
+p29_s093,train,False,diffusion,Sauvola,0.0,0.0,4320
+p29_s093,train,False,diffusion,Distance-transform watershed,0.0,0.0,2180
+p29_s093,train,False,diffusion,Chan-Vese,0.0,0.0,830
+p29_s093,train,False,median,Sauvola,0.0,0.0,4409
+p29_s093,train,False,median,Distance-transform watershed,0.0,0.0,1880
+p29_s093,train,False,median,Chan-Vese,0.0,0.0,815
+p29_s093,train,False,HE,Sauvola,0.0,0.0,4652
+p29_s093,train,False,HE,Distance-transform watershed,0.0,0.0,2010
+p29_s093,train,False,HE,Chan-Vese,0.0,0.0,1330
+p29_s093,train,False,CLAHE,Sauvola,0.0,0.0,3837
+p29_s093,train,False,CLAHE,Distance-transform watershed,0.0,0.0,2892
+p29_s093,train,False,CLAHE,Chan-Vese,0.0,0.0,900
+p29_s093,train,False,homomorphic,Sauvola,0.0,0.0,3003
+p29_s093,train,False,homomorphic,Distance-transform watershed,0.0,0.0,1255
+p29_s093,train,False,homomorphic,Chan-Vese,0.0,0.0,478
+p29_s093,train,False,diffusion+HE,Sauvola,0.0,0.0,4692
+p29_s093,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,2356
+p29_s093,train,False,diffusion+HE,Chan-Vese,0.0,0.0,1476
+p29_s093,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,4073
+p29_s093,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,2895
+p29_s093,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,2772
+p29_s093,train,False,median+HE,Sauvola,0.0,0.0,5300
+p29_s093,train,False,median+HE,Distance-transform watershed,0.0,0.0,2734
+p29_s093,train,False,median+HE,Chan-Vese,0.0,0.0,1489
+p29_s093,train,False,median+CLAHE,Sauvola,0.0,0.0,4330
+p29_s093,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,3904
+p29_s093,train,False,median+CLAHE,Chan-Vese,0.0,0.0,854
+p29_s098,train,False,unenhanced,Sauvola,0.0,0.0,5400
+p29_s098,train,False,unenhanced,Distance-transform watershed,0.0,0.0,2159
+p29_s098,train,False,unenhanced,Chan-Vese,0.0,0.0,812
+p29_s098,train,False,diffusion,Sauvola,0.0,0.0,5456
+p29_s098,train,False,diffusion,Distance-transform watershed,0.0,0.0,2121
+p29_s098,train,False,diffusion,Chan-Vese,0.0,0.0,807
+p29_s098,train,False,median,Sauvola,0.0,0.0,5264
+p29_s098,train,False,median,Distance-transform watershed,0.0,0.0,1958
+p29_s098,train,False,median,Chan-Vese,0.0,0.0,782
+p29_s098,train,False,HE,Sauvola,0.0,0.0,5895
+p29_s098,train,False,HE,Distance-transform watershed,0.0,0.0,2503
+p29_s098,train,False,HE,Chan-Vese,0.0,0.0,1704
+p29_s098,train,False,CLAHE,Sauvola,0.0,0.0,4487
+p29_s098,train,False,CLAHE,Distance-transform watershed,0.0,0.0,2292
+p29_s098,train,False,CLAHE,Chan-Vese,0.0,0.0,838
+p29_s098,train,False,homomorphic,Sauvola,0.0,0.0,3886
+p29_s098,train,False,homomorphic,Distance-transform watershed,0.0,0.0,2376
+p29_s098,train,False,homomorphic,Chan-Vese,0.0,0.0,782
+p29_s098,train,False,diffusion+HE,Sauvola,0.0,0.0,5962
+p29_s098,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,2450
+p29_s098,train,False,diffusion+HE,Chan-Vese,0.0,0.0,1839
+p29_s098,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,4249
+p29_s098,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,4053
+p29_s098,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,1704
+p29_s098,train,False,median+HE,Sauvola,0.0,0.0,6913
+p29_s098,train,False,median+HE,Distance-transform watershed,0.0,0.0,3302
+p29_s098,train,False,median+HE,Chan-Vese,0.0,0.0,2092
+p29_s098,train,False,median+CLAHE,Sauvola,0.0,0.0,4569
+p29_s098,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,3340
+p29_s098,train,False,median+CLAHE,Chan-Vese,0.0,0.0,803
+p29_s103,train,False,unenhanced,Sauvola,0.0,0.0,5419
+p29_s103,train,False,unenhanced,Distance-transform watershed,0.0,0.0,1672
+p29_s103,train,False,unenhanced,Chan-Vese,0.0,0.0,1200
+p29_s103,train,False,diffusion,Sauvola,0.0,0.0,5472
+p29_s103,train,False,diffusion,Distance-transform watershed,0.0,0.0,2871
+p29_s103,train,False,diffusion,Chan-Vese,0.0,0.0,1208
+p29_s103,train,False,median,Sauvola,0.0,0.0,5714
+p29_s103,train,False,median,Distance-transform watershed,0.0,0.0,3917
+p29_s103,train,False,median,Chan-Vese,0.0,0.0,1142
+p29_s103,train,False,HE,Sauvola,0.0,0.0,6202
+p29_s103,train,False,HE,Distance-transform watershed,0.0,0.0,3233
+p29_s103,train,False,HE,Chan-Vese,0.0,0.0,1627
+p29_s103,train,False,CLAHE,Sauvola,0.0,0.0,4673
+p29_s103,train,False,CLAHE,Distance-transform watershed,0.0,0.0,3737
+p29_s103,train,False,CLAHE,Chan-Vese,0.0,0.0,1201
+p29_s103,train,False,homomorphic,Sauvola,0.0,0.0,3726
+p29_s103,train,False,homomorphic,Distance-transform watershed,0.0,0.0,1034
+p29_s103,train,False,homomorphic,Chan-Vese,0.0,0.0,792
+p29_s103,train,False,diffusion+HE,Sauvola,0.0,0.0,6302
+p29_s103,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,3084
+p29_s103,train,False,diffusion+HE,Chan-Vese,0.0,0.0,1909
+p29_s103,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,4963
+p29_s103,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,4558
+p29_s103,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,1559
+p29_s103,train,False,median+HE,Sauvola,0.0,0.0,7340
+p29_s103,train,False,median+HE,Distance-transform watershed,0.0,0.0,4797
+p29_s103,train,False,median+HE,Chan-Vese,0.0,0.0,2436
+p29_s103,train,False,median+CLAHE,Sauvola,0.0,0.0,4748
+p29_s103,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,5317
+p29_s103,train,False,median+CLAHE,Chan-Vese,0.0,0.0,1119
+p29_s109,test,False,unenhanced,Sauvola,0.0,0.0,8393
+p29_s109,test,False,unenhanced,Distance-transform watershed,0.0,0.0,3704
+p29_s109,test,False,unenhanced,Chan-Vese,0.0,0.0,2041
+p29_s109,test,False,diffusion,Sauvola,0.0,0.0,8393
+p29_s109,test,False,diffusion,Distance-transform watershed,0.0,0.0,3941
+p29_s109,test,False,diffusion,Chan-Vese,0.0,0.0,2073
+p29_s109,test,False,median,Sauvola,0.0,0.0,8073
+p29_s109,test,False,median,Distance-transform watershed,0.0,0.0,5312
+p29_s109,test,False,median,Chan-Vese,0.0,0.0,2033
+p29_s109,test,False,HE,Sauvola,0.0,0.0,9242
+p29_s109,test,False,HE,Distance-transform watershed,0.0,0.0,3897
+p29_s109,test,False,HE,Chan-Vese,0.0,0.0,3103
+p29_s109,test,False,CLAHE,Sauvola,0.0,0.0,7340
+p29_s109,test,False,CLAHE,Distance-transform watershed,0.0,0.0,6886
+p29_s109,test,False,CLAHE,Chan-Vese,0.0,0.0,2010
+p29_s109,test,False,homomorphic,Sauvola,0.0,0.0,6210
+p29_s109,test,False,homomorphic,Distance-transform watershed,0.0,0.0,2570
+p29_s109,test,False,homomorphic,Chan-Vese,0.0,0.0,1825
+p29_s109,test,False,diffusion+HE,Sauvola,0.0,0.0,9251
+p29_s109,test,False,diffusion+HE,Distance-transform watershed,0.0,0.0,4357
+p29_s109,test,False,diffusion+HE,Chan-Vese,0.0,0.0,4468
+p29_s109,test,False,diffusion+CLAHE,Sauvola,0.0,0.0,7448
+p29_s109,test,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,6097
+p29_s109,test,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,2591
+p29_s109,test,False,median+HE,Sauvola,0.0,0.0,10558
+p29_s109,test,False,median+HE,Distance-transform watershed,0.0,0.0,5514
+p29_s109,test,False,median+HE,Chan-Vese,0.0,0.0,5304
+p29_s109,test,False,median+CLAHE,Sauvola,0.0,0.0,7351
+p29_s109,test,False,median+CLAHE,Distance-transform watershed,0.0,0.0,6109
+p29_s109,test,False,median+CLAHE,Chan-Vese,0.0,0.0,1872
+p29_s114,test,False,unenhanced,Sauvola,0.0,0.0,7842
+p29_s114,test,False,unenhanced,Distance-transform watershed,0.0,0.0,2645
+p29_s114,test,False,unenhanced,Chan-Vese,0.0,0.0,1815
+p29_s114,test,False,diffusion,Sauvola,0.0,0.0,7888
+p29_s114,test,False,diffusion,Distance-transform watershed,0.0,0.0,3854
+p29_s114,test,False,diffusion,Chan-Vese,0.0,0.0,1813
+p29_s114,test,False,median,Sauvola,0.0,0.0,7740
+p29_s114,test,False,median,Distance-transform watershed,0.0,0.0,6514
+p29_s114,test,False,median,Chan-Vese,0.0,0.0,1694
+p29_s114,test,False,HE,Sauvola,0.0,0.0,8817
+p29_s114,test,False,HE,Distance-transform watershed,0.0,0.0,5264
+p29_s114,test,False,HE,Chan-Vese,0.0,0.0,3206
+p29_s114,test,False,CLAHE,Sauvola,0.0,0.0,6686
+p29_s114,test,False,CLAHE,Distance-transform watershed,0.0,0.0,6594
+p29_s114,test,False,CLAHE,Chan-Vese,0.0,0.0,1976
+p29_s114,test,False,homomorphic,Sauvola,0.0,0.0,5647
+p29_s114,test,False,homomorphic,Distance-transform watershed,0.0,0.0,2827
+p29_s114,test,False,homomorphic,Chan-Vese,0.0,0.0,1467
+p29_s114,test,False,diffusion+HE,Sauvola,0.0,0.0,8927
+p29_s114,test,False,diffusion+HE,Distance-transform watershed,0.0,0.0,5144
+p29_s114,test,False,diffusion+HE,Chan-Vese,0.0,0.0,4378
+p29_s114,test,False,diffusion+CLAHE,Sauvola,0.0,0.0,6308
+p29_s114,test,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,8959
+p29_s114,test,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,2673
+p29_s114,test,False,median+HE,Sauvola,0.0,0.0,10525
+p29_s114,test,False,median+HE,Distance-transform watershed,0.0,0.0,6318
+p29_s114,test,False,median+HE,Chan-Vese,0.0,0.0,5620
+p29_s114,test,False,median+CLAHE,Sauvola,0.0,0.0,6536
+p29_s114,test,False,median+CLAHE,Distance-transform watershed,0.0,0.0,8770
+p29_s114,test,False,median+CLAHE,Chan-Vese,0.0,0.0,1868
+p29_s120,train,False,unenhanced,Sauvola,0.0,0.0,6918
+p29_s120,train,False,unenhanced,Distance-transform watershed,0.0,0.0,3315
+p29_s120,train,False,unenhanced,Chan-Vese,0.0,0.0,1168
+p29_s120,train,False,diffusion,Sauvola,0.0,0.0,6991
+p29_s120,train,False,diffusion,Distance-transform watershed,0.0,0.0,4270
+p29_s120,train,False,diffusion,Chan-Vese,0.0,0.0,1155
+p29_s120,train,False,median,Sauvola,0.0,0.0,6753
+p29_s120,train,False,median,Distance-transform watershed,0.0,0.0,5485
+p29_s120,train,False,median,Chan-Vese,0.0,0.0,1072
+p29_s120,train,False,HE,Sauvola,0.0,0.0,7880
+p29_s120,train,False,HE,Distance-transform watershed,0.0,0.0,5019
+p29_s120,train,False,HE,Chan-Vese,0.0,0.0,1846
+p29_s120,train,False,CLAHE,Sauvola,0.0,0.0,5788
+p29_s120,train,False,CLAHE,Distance-transform watershed,0.0,0.0,6589
+p29_s120,train,False,CLAHE,Chan-Vese,0.0,0.0,1253
+p29_s120,train,False,homomorphic,Sauvola,0.0,0.0,4772
+p29_s120,train,False,homomorphic,Distance-transform watershed,0.0,0.0,1854
+p29_s120,train,False,homomorphic,Chan-Vese,0.0,0.0,1056
+p29_s120,train,False,diffusion+HE,Sauvola,0.0,0.0,7989
+p29_s120,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,5179
+p29_s120,train,False,diffusion+HE,Chan-Vese,0.0,0.0,2885
+p29_s120,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,6745
+p29_s120,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,8823
+p29_s120,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,1907
+p29_s120,train,False,median+HE,Sauvola,0.0,0.0,9037
+p29_s120,train,False,median+HE,Distance-transform watershed,0.0,0.0,7163
+p29_s120,train,False,median+HE,Chan-Vese,0.0,0.0,3983
+p29_s120,train,False,median+CLAHE,Sauvola,0.0,0.0,5813
+p29_s120,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,6577
+p29_s120,train,False,median+CLAHE,Chan-Vese,0.0,0.0,1138
+p29_s125,train,False,unenhanced,Sauvola,0.0,0.0,7384
+p29_s125,train,False,unenhanced,Distance-transform watershed,0.0,0.0,3071
+p29_s125,train,False,unenhanced,Chan-Vese,0.0,0.0,1259
+p29_s125,train,False,diffusion,Sauvola,0.0,0.0,7499
+p29_s125,train,False,diffusion,Distance-transform watershed,0.0,0.0,4274
+p29_s125,train,False,diffusion,Chan-Vese,0.0,0.0,1255
+p29_s125,train,False,median,Sauvola,0.0,0.0,7579
+p29_s125,train,False,median,Distance-transform watershed,0.0,0.0,4816
+p29_s125,train,False,median,Chan-Vese,0.0,0.0,1157
+p29_s125,train,False,HE,Sauvola,0.0,0.0,8599
+p29_s125,train,False,HE,Distance-transform watershed,0.0,0.0,4944
+p29_s125,train,False,HE,Chan-Vese,0.0,0.0,2176
+p29_s125,train,False,CLAHE,Sauvola,0.0,0.0,5955
+p29_s125,train,False,CLAHE,Distance-transform watershed,0.0,0.0,5206
+p29_s125,train,False,CLAHE,Chan-Vese,0.0,0.0,1285
+p29_s125,train,False,homomorphic,Sauvola,0.0,0.0,4852
+p29_s125,train,False,homomorphic,Distance-transform watershed,0.0,0.0,2410
+p29_s125,train,False,homomorphic,Chan-Vese,0.0,0.0,1080
+p29_s125,train,False,diffusion+HE,Sauvola,0.0,0.0,8683
+p29_s125,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,4785
+p29_s125,train,False,diffusion+HE,Chan-Vese,0.0,0.0,3220
+p29_s125,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,6835
+p29_s125,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,8500
+p29_s125,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,1860
+p29_s125,train,False,median+HE,Sauvola,0.0,0.0,9962
+p29_s125,train,False,median+HE,Distance-transform watershed,0.0,0.0,5124
+p29_s125,train,False,median+HE,Chan-Vese,0.0,0.0,5504
+p29_s125,train,False,median+CLAHE,Sauvola,0.0,0.0,5816
+p29_s125,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,6866
+p29_s125,train,False,median+CLAHE,Chan-Vese,0.0,0.0,1157
+p29_s130,test,False,unenhanced,Sauvola,0.0,0.0,9351
+p29_s130,test,False,unenhanced,Distance-transform watershed,0.0,0.0,2318
+p29_s130,test,False,unenhanced,Chan-Vese,0.0,0.0,2098
+p29_s130,test,False,diffusion,Sauvola,0.0,0.0,9400
+p29_s130,test,False,diffusion,Distance-transform watershed,0.0,0.0,3478
+p29_s130,test,False,diffusion,Chan-Vese,0.0,0.0,2078
+p29_s130,test,False,median,Sauvola,0.0,0.0,8565
+p29_s130,test,False,median,Distance-transform watershed,0.0,0.0,5452
+p29_s130,test,False,median,Chan-Vese,0.0,0.0,1872
+p29_s130,test,False,HE,Sauvola,0.0,0.0,10486
+p29_s130,test,False,HE,Distance-transform watershed,0.0,0.0,4252
+p29_s130,test,False,HE,Chan-Vese,0.0,0.0,3178
+p29_s130,test,False,CLAHE,Sauvola,0.0,0.0,7808
+p29_s130,test,False,CLAHE,Distance-transform watershed,0.0,0.0,4764
+p29_s130,test,False,CLAHE,Chan-Vese,0.0,0.0,1971
+p29_s130,test,False,homomorphic,Sauvola,0.0,0.0,6141
+p29_s130,test,False,homomorphic,Distance-transform watershed,0.0,0.0,2336
+p29_s130,test,False,homomorphic,Chan-Vese,0.0,0.0,1636
+p29_s130,test,False,diffusion+HE,Sauvola,0.0,0.0,10448
+p29_s130,test,False,diffusion+HE,Distance-transform watershed,0.0,0.0,4799
+p29_s130,test,False,diffusion+HE,Chan-Vese,0.0,0.0,4059
+p29_s130,test,False,diffusion+CLAHE,Sauvola,0.0,0.0,7754
+p29_s130,test,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,7238
+p29_s130,test,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,2568
+p29_s130,test,False,median+HE,Sauvola,0.0,0.0,11305
+p29_s130,test,False,median+HE,Distance-transform watershed,0.0,0.0,5782
+p29_s130,test,False,median+HE,Chan-Vese,0.0,0.0,5276
+p29_s130,test,False,median+CLAHE,Sauvola,0.0,0.0,8252
+p29_s130,test,False,median+CLAHE,Distance-transform watershed,0.0,0.0,7552
+p29_s130,test,False,median+CLAHE,Chan-Vese,0.0,0.0,1919
+p29_s136,test,False,unenhanced,Sauvola,0.0,0.0,7001
+p29_s136,test,False,unenhanced,Distance-transform watershed,0.0,0.0,3399
+p29_s136,test,False,unenhanced,Chan-Vese,0.0,0.0,1093
+p29_s136,test,False,diffusion,Sauvola,0.0,0.0,7117
+p29_s136,test,False,diffusion,Distance-transform watershed,0.0,0.0,4226
+p29_s136,test,False,diffusion,Chan-Vese,0.0,0.0,1102
+p29_s136,test,False,median,Sauvola,0.0,0.0,7094
+p29_s136,test,False,median,Distance-transform watershed,0.0,0.0,6142
+p29_s136,test,False,median,Chan-Vese,0.0,0.0,1049
+p29_s136,test,False,HE,Sauvola,0.0,0.0,8018
+p29_s136,test,False,HE,Distance-transform watershed,0.0,0.0,4451
+p29_s136,test,False,HE,Chan-Vese,0.0,0.0,1586
+p29_s136,test,False,CLAHE,Sauvola,0.0,0.0,5400
+p29_s136,test,False,CLAHE,Distance-transform watershed,0.0,0.0,4937
+p29_s136,test,False,CLAHE,Chan-Vese,0.0,0.0,936
+p29_s136,test,False,homomorphic,Sauvola,0.0,0.0,4167
+p29_s136,test,False,homomorphic,Distance-transform watershed,0.0,0.0,2174
+p29_s136,test,False,homomorphic,Chan-Vese,0.0,0.0,699
+p29_s136,test,False,diffusion+HE,Sauvola,0.0,0.0,8182
+p29_s136,test,False,diffusion+HE,Distance-transform watershed,0.0,0.0,4512
+p29_s136,test,False,diffusion+HE,Chan-Vese,0.0,0.0,3149
+p29_s136,test,False,diffusion+CLAHE,Sauvola,0.0,0.0,5460
+p29_s136,test,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,6579
+p29_s136,test,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,7148
+p29_s136,test,False,median+HE,Sauvola,0.0,0.0,9380
+p29_s136,test,False,median+HE,Distance-transform watershed,0.0,0.0,7200
+p29_s136,test,False,median+HE,Chan-Vese,0.0,0.0,5763
+p29_s136,test,False,median+CLAHE,Sauvola,0.0,0.0,5999
+p29_s136,test,False,median+CLAHE,Distance-transform watershed,0.0,0.0,5747
+p29_s136,test,False,median+CLAHE,Chan-Vese,0.0,0.0,964
+p29_s141,test,False,unenhanced,Sauvola,0.0,0.0,7550
+p29_s141,test,False,unenhanced,Distance-transform watershed,0.0,0.0,3636
+p29_s141,test,False,unenhanced,Chan-Vese,0.0,0.0,1264
+p29_s141,test,False,diffusion,Sauvola,0.0,0.0,7606
+p29_s141,test,False,diffusion,Distance-transform watershed,0.0,0.0,3764
+p29_s141,test,False,diffusion,Chan-Vese,0.0,0.0,1257
+p29_s141,test,False,median,Sauvola,0.0,0.0,7742
+p29_s141,test,False,median,Distance-transform watershed,0.0,0.0,4331
+p29_s141,test,False,median,Chan-Vese,0.0,0.0,1231
+p29_s141,test,False,HE,Sauvola,0.0,0.0,8298
+p29_s141,test,False,HE,Distance-transform watershed,0.0,0.0,3574
+p29_s141,test,False,HE,Chan-Vese,0.0,0.0,1527
+p29_s141,test,False,CLAHE,Sauvola,0.0,0.0,6811
+p29_s141,test,False,CLAHE,Distance-transform watershed,0.0,0.0,3362
+p29_s141,test,False,CLAHE,Chan-Vese,0.0,0.0,1355
+p29_s141,test,False,homomorphic,Sauvola,0.0,0.0,4436
+p29_s141,test,False,homomorphic,Distance-transform watershed,0.0,0.0,2911
+p29_s141,test,False,homomorphic,Chan-Vese,0.0,0.0,928
+p29_s141,test,False,diffusion+HE,Sauvola,0.0,0.0,8502
+p29_s141,test,False,diffusion+HE,Distance-transform watershed,0.0,0.0,4220
+p29_s141,test,False,diffusion+HE,Chan-Vese,0.0,0.0,1523
+p29_s141,test,False,diffusion+CLAHE,Sauvola,0.0,0.0,6294
+p29_s141,test,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,6644
+p29_s141,test,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,1605
+p29_s141,test,False,median+HE,Sauvola,0.0,0.0,10020
+p29_s141,test,False,median+HE,Distance-transform watershed,0.0,0.0,5143
+p29_s141,test,False,median+HE,Chan-Vese,0.0,0.0,1702
+p29_s141,test,False,median+CLAHE,Sauvola,0.0,0.0,7716
+p29_s141,test,False,median+CLAHE,Distance-transform watershed,0.0,0.0,6374
+p29_s141,test,False,median+CLAHE,Chan-Vese,0.0,0.0,1326
+p29_s146,test,False,unenhanced,Sauvola,0.0,0.0,6949
+p29_s146,test,False,unenhanced,Distance-transform watershed,0.0,0.0,3005
+p29_s146,test,False,unenhanced,Chan-Vese,0.0,0.0,1217
+p29_s146,test,False,diffusion,Sauvola,0.0,0.0,7068
+p29_s146,test,False,diffusion,Distance-transform watershed,0.0,0.0,2429
+p29_s146,test,False,diffusion,Chan-Vese,0.0,0.0,1203
+p29_s146,test,False,median,Sauvola,0.0,0.0,6933
+p29_s146,test,False,median,Distance-transform watershed,0.0,0.0,2064
+p29_s146,test,False,median,Chan-Vese,0.0,0.0,1158
+p29_s146,test,False,HE,Sauvola,0.0,0.0,7665
+p29_s146,test,False,HE,Distance-transform watershed,0.0,0.0,1862
+p29_s146,test,False,HE,Chan-Vese,0.0,0.0,1436
+p29_s146,test,False,CLAHE,Sauvola,0.0,0.0,6252
+p29_s146,test,False,CLAHE,Distance-transform watershed,0.0,0.0,2420
+p29_s146,test,False,CLAHE,Chan-Vese,0.0,0.0,1383
+p29_s146,test,False,homomorphic,Sauvola,0.0,0.0,4636
+p29_s146,test,False,homomorphic,Distance-transform watershed,0.0,0.0,2149
+p29_s146,test,False,homomorphic,Chan-Vese,0.0,0.0,964
+p29_s146,test,False,diffusion+HE,Sauvola,0.0,0.0,7747
+p29_s146,test,False,diffusion+HE,Distance-transform watershed,0.0,0.0,3345
+p29_s146,test,False,diffusion+HE,Chan-Vese,0.0,0.0,1367
+p29_s146,test,False,diffusion+CLAHE,Sauvola,0.0,0.0,5527
+p29_s146,test,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,3735
+p29_s146,test,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,2195
+p29_s146,test,False,median+HE,Sauvola,0.0,0.0,8391
+p29_s146,test,False,median+HE,Distance-transform watershed,0.0,0.0,4363
+p29_s146,test,False,median+HE,Chan-Vese,0.0,0.0,2141
+p29_s146,test,False,median+CLAHE,Sauvola,0.0,0.0,6466
+p29_s146,test,False,median+CLAHE,Distance-transform watershed,0.0,0.0,3940
+p29_s146,test,False,median+CLAHE,Chan-Vese,0.0,0.0,1280
+p29_s152,train,False,unenhanced,Sauvola,0.0,0.0,2085
+p29_s152,train,False,unenhanced,Distance-transform watershed,0.0,0.0,928
+p29_s152,train,False,unenhanced,Chan-Vese,0.0,0.0,195
+p29_s152,train,False,diffusion,Sauvola,0.0,0.0,2148
+p29_s152,train,False,diffusion,Distance-transform watershed,0.0,0.0,1001
+p29_s152,train,False,diffusion,Chan-Vese,0.0,0.0,195
+p29_s152,train,False,median,Sauvola,0.0,0.0,2452
+p29_s152,train,False,median,Distance-transform watershed,0.0,0.0,1154
+p29_s152,train,False,median,Chan-Vese,0.0,0.0,192
+p29_s152,train,False,HE,Sauvola,0.0,0.0,2405
+p29_s152,train,False,HE,Distance-transform watershed,0.0,0.0,688
+p29_s152,train,False,HE,Chan-Vese,0.0,0.0,208
+p29_s152,train,False,CLAHE,Sauvola,0.0,0.0,1926
+p29_s152,train,False,CLAHE,Distance-transform watershed,0.0,0.0,878
+p29_s152,train,False,CLAHE,Chan-Vese,0.0,0.0,196
+p29_s152,train,False,homomorphic,Sauvola,0.0,0.0,924
+p29_s152,train,False,homomorphic,Distance-transform watershed,0.0,0.0,1059
+p29_s152,train,False,homomorphic,Chan-Vese,0.0,0.0,144
+p29_s152,train,False,diffusion+HE,Sauvola,0.0,0.0,2461
+p29_s152,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,1158
+p29_s152,train,False,diffusion+HE,Chan-Vese,0.0,0.0,209
+p29_s152,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,2161
+p29_s152,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,473
+p29_s152,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,252
+p29_s152,train,False,median+HE,Sauvola,0.0,0.0,2658
+p29_s152,train,False,median+HE,Distance-transform watershed,0.0,0.0,613
+p29_s152,train,False,median+HE,Chan-Vese,0.0,0.0,210
+p29_s152,train,False,median+CLAHE,Sauvola,0.0,0.0,2224
+p29_s152,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,1524
+p29_s152,train,False,median+CLAHE,Chan-Vese,0.0,0.0,207
+p29_s157,train,False,unenhanced,Sauvola,0.0,0.0,1292
+p29_s157,train,False,unenhanced,Distance-transform watershed,0.0,0.0,162
+p29_s157,train,False,unenhanced,Chan-Vese,0.0,0.0,1003
+p29_s157,train,False,diffusion,Sauvola,0.0,0.0,1333
+p29_s157,train,False,diffusion,Distance-transform watershed,0.0,0.0,150
+p29_s157,train,False,diffusion,Chan-Vese,0.0,0.0,1013
+p29_s157,train,False,median,Sauvola,0.0,0.0,1388
+p29_s157,train,False,median,Distance-transform watershed,0.0,0.0,128
+p29_s157,train,False,median,Chan-Vese,0.0,0.0,1026
+p29_s157,train,False,HE,Sauvola,0.0,0.0,1394
+p29_s157,train,False,HE,Distance-transform watershed,0.0,0.0,175
+p29_s157,train,False,HE,Chan-Vese,0.0,0.0,642
+p29_s157,train,False,CLAHE,Sauvola,0.0,0.0,1353
+p29_s157,train,False,CLAHE,Distance-transform watershed,0.0,0.0,170
+p29_s157,train,False,CLAHE,Chan-Vese,0.0,0.0,979
+p29_s157,train,False,homomorphic,Sauvola,0.0,0.0,836
+p29_s157,train,False,homomorphic,Distance-transform watershed,0.0,0.0,144
+p29_s157,train,False,homomorphic,Chan-Vese,0.0,0.0,799
+p29_s157,train,False,diffusion+HE,Sauvola,0.0,0.0,1383
+p29_s157,train,False,diffusion+HE,Distance-transform watershed,0.0,0.0,150
+p29_s157,train,False,diffusion+HE,Chan-Vese,0.0,0.0,868
+p29_s157,train,False,diffusion+CLAHE,Sauvola,0.0,0.0,1485
+p29_s157,train,False,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,173
+p29_s157,train,False,diffusion+CLAHE,Chan-Vese,0.0,0.0,969
+p29_s157,train,False,median+HE,Sauvola,0.0,0.0,1489
+p29_s157,train,False,median+HE,Distance-transform watershed,0.0,0.0,174
+p29_s157,train,False,median+HE,Chan-Vese,0.0,0.0,974
+p29_s157,train,False,median+CLAHE,Sauvola,0.0,0.0,1476
+p29_s157,train,False,median+CLAHE,Distance-transform watershed,0.0,0.0,158
+p29_s157,train,False,median+CLAHE,Chan-Vese,0.0,0.0,1005
+p5_s451,extra,True,unenhanced,Sauvola,0.004034291477559254,0.00202122283981809,3955
+p5_s451,extra,True,unenhanced,Distance-transform watershed,0.0068415051311288486,0.003432494279176201,2620
+p5_s451,extra,True,unenhanced,Chan-Vese,0.0,0.0,685
+p5_s451,extra,True,diffusion,Sauvola,0.0034653465346534654,0.0017356806347632037,4029
+p5_s451,extra,True,diffusion,Distance-transform watershed,0.013377926421404682,0.006734006734006734,1484
+p5_s451,extra,True,diffusion,Chan-Vese,0.0,0.0,690
+p5_s451,extra,True,median,Sauvola,0.0009835259404966806,0.0004920049200492004,4056
+p5_s451,extra,True,median,Distance-transform watershed,0.0032912781130005485,0.0016483516483516484,3635
+p5_s451,extra,True,median,Chan-Vese,0.0,0.0,687
+p5_s451,extra,True,HE,Sauvola,0.0042643923240938165,0.002136752136752137,4210
+p5_s451,extra,True,HE,Distance-transform watershed,0.012543554006968641,0.006311360448807854,1424
+p5_s451,extra,True,HE,Chan-Vese,0.0,0.0,678
+p5_s451,extra,True,CLAHE,Sauvola,0.0036639623135304895,0.0018353434714210803,3810
+p5_s451,extra,True,CLAHE,Distance-transform watershed,0.0018495684340320592,0.0009256402344955261,3233
+p5_s451,extra,True,CLAHE,Chan-Vese,0.0,0.0,686
+p5_s451,extra,True,homomorphic,Sauvola,0.007692307692307693,0.003861003861003861,1809
+p5_s451,extra,True,homomorphic,Distance-transform watershed,0.008793356130923302,0.004416094210009814,2036
+p5_s451,extra,True,homomorphic,Chan-Vese,0.0,0.0,556
+p5_s451,extra,True,diffusion+HE,Sauvola,0.004124656278643446,0.0020665901262916187,4353
+p5_s451,extra,True,diffusion+HE,Distance-transform watershed,0.009345794392523364,0.004694835680751174,2129
+p5_s451,extra,True,diffusion+HE,Chan-Vese,0.0,0.0,705
+p5_s451,extra,True,diffusion+CLAHE,Sauvola,0.0025322866548493288,0.0012677484787018255,3938
+p5_s451,extra,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,5151
+p5_s451,extra,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,801
+p5_s451,extra,True,median+HE,Sauvola,0.0024222850222042794,0.0012126111560226355,4943
+p5_s451,extra,True,median+HE,Distance-transform watershed,0.003977272727272727,0.0019925989183034445,3509
+p5_s451,extra,True,median+HE,Chan-Vese,0.0,0.0,767
+p5_s451,extra,True,median+CLAHE,Sauvola,0.0,0.0,4136
+p5_s451,extra,True,median+CLAHE,Distance-transform watershed,0.0,0.0,4148
+p5_s451,extra,True,median+CLAHE,Chan-Vese,0.0,0.0,703
+p5_s452,extra,True,unenhanced,Sauvola,0.01749562609347663,0.008825012607160867,3963
+p5_s452,extra,True,unenhanced,Distance-transform watershed,0.025433526011560695,0.01288056206088993,2557
+p5_s452,extra,True,unenhanced,Chan-Vese,0.0,0.0,668
+p5_s452,extra,True,diffusion,Sauvola,0.0171990171990172,0.008674101610904586,4032
+p5_s452,extra,True,diffusion,Distance-transform watershed,0.023586541796739507,0.011934011934011933,2845
+p5_s452,extra,True,diffusion,Chan-Vese,0.0,0.0,666
+p5_s452,extra,True,median,Sauvola,0.016152716593245228,0.008142116950407105,4048
+p5_s452,extra,True,median,Distance-transform watershed,0.01901565995525727,0.009599096555618294,3538
+p5_s452,extra,True,median,Chan-Vese,0.0,0.0,658
+p5_s452,extra,True,HE,Sauvola,0.016595542911332386,0.008367200573750896,4180
+p5_s452,extra,True,HE,Distance-transform watershed,0.02020820575627679,0.010207237859573151,3228
+p5_s452,extra,True,HE,Chan-Vese,0.0,0.0,671
+p5_s452,extra,True,CLAHE,Sauvola,0.01586433260393873,0.007995588640749932,3618
+p5_s452,extra,True,CLAHE,Distance-transform watershed,0.02183984116479153,0.011040481766477083,2984
+p5_s452,extra,True,CLAHE,Chan-Vese,0.0,0.0,676
+p5_s452,extra,True,homomorphic,Sauvola,0.03530060672917816,0.017967434025828188,1775
+p5_s452,extra,True,homomorphic,Distance-transform watershed,0.034828496042216356,0.017722878625134265,1857
+p5_s452,extra,True,homomorphic,Chan-Vese,0.0,0.0,553
+p5_s452,extra,True,diffusion+HE,Sauvola,0.016605166051660517,0.008372093023255815,4298
+p5_s452,extra,True,diffusion+HE,Distance-transform watershed,0.04356435643564356,0.022267206477732792,1477
+p5_s452,extra,True,diffusion+HE,Chan-Vese,0.0,0.0,690
+p5_s452,extra,True,diffusion+CLAHE,Sauvola,0.014134275618374558,0.0071174377224199285,3641
+p5_s452,extra,True,diffusion+CLAHE,Distance-transform watershed,0.01691121611539418,0.008527715073990468,3983
+p5_s452,extra,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,754
+p5_s452,extra,True,median+HE,Sauvola,0.014848422355124768,0.00747974236442967,4811
+p5_s452,extra,True,median+HE,Distance-transform watershed,0.015332581736189402,0.007725516927970915,4397
+p5_s452,extra,True,median+HE,Chan-Vese,0.0,0.0,717
+p5_s452,extra,True,median+CLAHE,Sauvola,0.009615384615384616,0.004830917874396135,3706
+p5_s452,extra,True,median+CLAHE,Distance-transform watershed,0.019203614798079638,0.009694895922440832,3503
+p5_s452,extra,True,median+CLAHE,Chan-Vese,0.0,0.0,680
+p5_s453,extra,True,unenhanced,Sauvola,0.017665615141955835,0.008911521323997454,4705
+p5_s453,extra,True,unenhanced,Distance-transform watershed,0.04449152542372881,0.02275189599133261,1838
+p5_s453,extra,True,unenhanced,Chan-Vese,0.0,0.0,1026
+p5_s453,extra,True,diffusion,Sauvola,0.017576898932831136,0.008866371120962635,4729
+p5_s453,extra,True,diffusion,Distance-transform watershed,0.029045643153526972,0.014736842105263158,2842
+p5_s453,extra,True,diffusion,Chan-Vese,0.0,0.0,1010
+p5_s453,extra,True,median,Sauvola,0.016204172574437917,0.008168266285480907,4887
+p5_s453,extra,True,median,Distance-transform watershed,0.027839291363492565,0.014116137311517485,3111
+p5_s453,extra,True,median,Chan-Vese,0.0,0.0,1014
+p5_s453,extra,True,HE,Sauvola,0.01712538226299694,0.00863664404688464,4855
+p5_s453,extra,True,HE,Distance-transform watershed,0.03187250996015936,0.016194331983805668,2460
+p5_s453,extra,True,HE,Chan-Vese,0.0,0.0,965
+p5_s453,extra,True,CLAHE,Sauvola,0.01416555998229305,0.007133303611234953,4468
+p5_s453,extra,True,CLAHE,Distance-transform watershed,0.019474196689386564,0.00983284169124877,4058
+p5_s453,extra,True,CLAHE,Chan-Vese,0.0,0.0,1031
+p5_s453,extra,True,homomorphic,Sauvola,0.033514872224549644,0.017043033659991477,2337
+p5_s453,extra,True,homomorphic,Distance-transform watershed,0.07813953488372093,0.04065827686350436,1025
+p5_s453,extra,True,homomorphic,Chan-Vese,0.0,0.0,883
+p5_s453,extra,True,diffusion+HE,Sauvola,0.016921837228041903,0.008533116619260463,4914
+p5_s453,extra,True,diffusion+HE,Distance-transform watershed,0.02734375,0.013861386138613862,3022
+p5_s453,extra,True,diffusion+HE,Chan-Vese,0.0,0.0,1011
+p5_s453,extra,True,diffusion+CLAHE,Sauvola,0.012370223105809586,0.006223605245610136,4477
+p5_s453,extra,True,diffusion+CLAHE,Distance-transform watershed,0.016727428693973836,0.008434256055363323,4613
+p5_s453,extra,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,1209
+p5_s453,extra,True,median+HE,Sauvola,0.014447884416924664,0.007276507276507277,5764
+p5_s453,extra,True,median+HE,Distance-transform watershed,0.023394994559303592,0.011835948252133223,3626
+p5_s453,extra,True,median+HE,Chan-Vese,0.0,0.0,1181
+p5_s453,extra,True,median+CLAHE,Sauvola,0.011444921316165951,0.0057553956834532375,4843
+p5_s453,extra,True,median+CLAHE,Distance-transform watershed,0.020691276745826475,0.010453789498693276,4203
+p5_s453,extra,True,median+CLAHE,Chan-Vese,0.0,0.0,1028
+p5_s454,extra,True,unenhanced,Sauvola,0.023124008161414644,0.011697247706422019,4356
+p5_s454,extra,True,unenhanced,Distance-transform watershed,0.0520775623268698,0.026734926052332197,1750
+p5_s454,extra,True,unenhanced,Chan-Vese,0.0,0.0,738
+p5_s454,extra,True,diffusion,Sauvola,0.022813688212927757,0.011538461538461539,4416
+p5_s454,extra,True,diffusion,Distance-transform watershed,0.03976801988400994,0.02028740490278952,2359
+p5_s454,extra,True,diffusion,Chan-Vese,0.0,0.0,747
+p5_s454,extra,True,median,Sauvola,0.022756547874624302,0.011509229098805645,4603
+p5_s454,extra,True,median,Distance-transform watershed,0.03812316715542522,0.01943198804185351,2673
+p5_s454,extra,True,median,Chan-Vese,0.0,0.0,732
+p5_s454,extra,True,HE,Sauvola,0.02241265655899802,0.011333333333333334,4496
+p5_s454,extra,True,HE,Distance-transform watershed,0.044922788956481045,0.022977501196744854,2082
+p5_s454,extra,True,HE,Chan-Vese,0.0,0.0,696
+p5_s454,extra,True,CLAHE,Sauvola,0.020647583294228063,0.010431484115694643,4207
+p5_s454,extra,True,CLAHE,Distance-transform watershed,0.026213050752928055,0.013280587736648771,3531
+p5_s454,extra,True,CLAHE,Chan-Vese,0.0,0.0,753
+p5_s454,extra,True,homomorphic,Sauvola,0.04275092936802974,0.02184235517568851,2097
+p5_s454,extra,True,homomorphic,Distance-transform watershed,0.054405677114133646,0.02796352583586626,1636
+p5_s454,extra,True,homomorphic,Chan-Vese,0.0,0.0,606
+p5_s454,extra,True,diffusion+HE,Sauvola,0.02193548387096774,0.011089367253750815,4595
+p5_s454,extra,True,diffusion+HE,Distance-transform watershed,0.03485535029627048,0.0177367860943597,2814
+p5_s454,extra,True,diffusion+HE,Chan-Vese,0.0,0.0,735
+p5_s454,extra,True,diffusion+CLAHE,Sauvola,0.017241379310344827,0.008695652173913044,4353
+p5_s454,extra,True,diffusion+CLAHE,Distance-transform watershed,0.026733500417710943,0.013547840812870448,3536
+p5_s454,extra,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,982
+p5_s454,extra,True,median+HE,Sauvola,0.020888720091150777,0.010554596046824027,5211
+p5_s454,extra,True,median+HE,Distance-transform watershed,0.036640165917732455,0.018661971830985915,2838
+p5_s454,extra,True,median+HE,Chan-Vese,0.0,0.0,833
+p5_s454,extra,True,median+CLAHE,Sauvola,0.01875532821824382,0.00946643717728055,4637
+p5_s454,extra,True,median+CLAHE,Distance-transform watershed,0.0384180790960452,0.019585253456221197,2600
+p5_s454,extra,True,median+CLAHE,Chan-Vese,0.0,0.0,764
+p5_s455,extra,True,unenhanced,Sauvola,0.024784244301836688,0.012547613712749272,4461
+p5_s455,extra,True,unenhanced,Distance-transform watershed,0.03549488054607509,0.018068102849200834,2872
+p5_s455,extra,True,unenhanced,Chan-Vese,0.0,0.0,754
+p5_s455,extra,True,diffusion,Sauvola,0.02411194833153929,0.01220309435606886,4587
+p5_s455,extra,True,diffusion,Distance-transform watershed,0.026427560169891458,0.013390722142515544,4180
+p5_s455,extra,True,diffusion,Chan-Vese,0.0,0.0,752
+p5_s455,extra,True,median,Sauvola,0.025454545454545455,0.01289134438305709,4342
+p5_s455,extra,True,median,Distance-transform watershed,0.0266984505363528,0.013529838125151003,4137
+p5_s455,extra,True,median,Chan-Vese,0.0,0.0,751
+p5_s455,extra,True,HE,Sauvola,0.023804463336875664,0.01204560120456012,4647
+p5_s455,extra,True,HE,Distance-transform watershed,0.03492276695768973,0.0177717019822283,2920
+p5_s455,extra,True,HE,Chan-Vese,0.0,0.0,720
+p5_s455,extra,True,CLAHE,Sauvola,0.022920009168003668,0.011592858798979828,4305
+p5_s455,extra,True,CLAHE,Distance-transform watershed,0.03017364076288073,0.015317919075144508,3455
+p5_s455,extra,True,CLAHE,Chan-Vese,0.0,0.0,752
+p5_s455,extra,True,homomorphic,Sauvola,0.04963235294117647,0.02544769085768143,2118
+p5_s455,extra,True,homomorphic,Distance-transform watershed,0.07132667617689016,0.03698224852071006,1344
+p5_s455,extra,True,homomorphic,Chan-Vese,0.0,0.0,630
+p5_s455,extra,True,diffusion+HE,Sauvola,0.022969647251845776,0.011618257261410789,4818
+p5_s455,extra,True,diffusion+HE,Distance-transform watershed,0.027606605866403747,0.013996500874781305,3999
+p5_s455,extra,True,diffusion+HE,Chan-Vese,0.0,0.0,730
+p5_s455,extra,True,diffusion+CLAHE,Sauvola,0.023124115148655026,0.01169730245882072,4180
+p5_s455,extra,True,diffusion+CLAHE,Distance-transform watershed,0.027553938133610605,0.0139694254085398,3789
+p5_s455,extra,True,diffusion+CLAHE,Chan-Vese,0.0019175455417066154,0.0009596928982725527,985
+p5_s455,extra,True,median+HE,Sauvola,0.021797323135755258,0.011018751208196405,5172
+p5_s455,extra,True,median+HE,Distance-transform watershed,0.027305389221556887,0.013841670713938806,4117
+p5_s455,extra,True,median+HE,Chan-Vese,0.0,0.0,840
+p5_s455,extra,True,median+CLAHE,Sauvola,0.022477064220183487,0.011366272326606355,4302
+p5_s455,extra,True,median+CLAHE,Distance-transform watershed,0.01994914922745942,0.010075069142631371,5055
+p5_s455,extra,True,median+CLAHE,Chan-Vese,0.0,0.0,761
+p5_s457,extra,True,unenhanced,Sauvola,0.03306523681858802,0.016810540663334848,4399
+p5_s457,extra,True,unenhanced,Distance-transform watershed,0.03647798742138365,0.018577834721332478,3103
+p5_s457,extra,True,unenhanced,Chan-Vese,0.0,0.0,722
+p5_s457,extra,True,diffusion,Sauvola,0.03217985452942473,0.01635304659498208,4460
+p5_s457,extra,True,diffusion,Distance-transform watershed,0.027472527472527472,0.013927576601671309,3927
+p5_s457,extra,True,diffusion,Chan-Vese,0.0,0.0,727
+p5_s457,extra,True,median,Sauvola,0.0315955766192733,0.016051364365971106,4354
+p5_s457,extra,True,median,Distance-transform watershed,0.03442340791738382,0.017513134851138354,3409
+p5_s457,extra,True,median,Chan-Vese,0.0,0.0,716
+p5_s457,extra,True,HE,Sauvola,0.031144781144781145,0.01581872595126122,4675
+p5_s457,extra,True,HE,Distance-transform watershed,0.03437037037037037,0.017485679831172746,3298
+p5_s457,extra,True,HE,Chan-Vese,0.0,0.0,623
+p5_s457,extra,True,CLAHE,Sauvola,0.026797677534613668,0.013580805794477138,4401
+p5_s457,extra,True,CLAHE,Distance-transform watershed,0.05560882070949185,0.028599605522682446,2009
+p5_s457,extra,True,CLAHE,Chan-Vese,0.0,0.0,724
+p5_s457,extra,True,homomorphic,Sauvola,0.06233303650934995,0.03216911764705882,2169
+p5_s457,extra,True,homomorphic,Distance-transform watershed,0.06572237960339944,0.03397773872290568,1688
+p5_s457,extra,True,homomorphic,Chan-Vese,0.0,0.0,516
+p5_s457,extra,True,diffusion+HE,Sauvola,0.030730372553146704,0.015604959384352288,4674
+p5_s457,extra,True,diffusion+HE,Distance-transform watershed,0.02791577951265673,0.014155470249520154,4150
+p5_s457,extra,True,diffusion+HE,Chan-Vese,0.0,0.0,635
+p5_s457,extra,True,diffusion+CLAHE,Sauvola,0.02526992878474615,0.012796649604467194,4276
+p5_s457,extra,True,diffusion+CLAHE,Distance-transform watershed,0.03618521925789635,0.018425983760149905,3184
+p5_s457,extra,True,diffusion+CLAHE,Chan-Vese,0.007836990595611285,0.003933910306845004,1199
+p5_s457,extra,True,median+HE,Sauvola,0.028883845677738808,0.01465354825204103,4770
+p5_s457,extra,True,median+HE,Distance-transform watershed,0.02849919558722133,0.014455584052226626,4274
+p5_s457,extra,True,median+HE,Chan-Vese,0.0,0.0,684
+p5_s457,extra,True,median+CLAHE,Sauvola,0.023952095808383235,0.012121212121212121,4432
+p5_s457,extra,True,median+CLAHE,Distance-transform watershed,0.03365114974761638,0.017113519680547633,3489
+p5_s457,extra,True,median+CLAHE,Chan-Vese,0.0,0.0,734
+p5_s458,extra,True,unenhanced,Sauvola,0.032196969696969696,0.016361886429258902,4143
+p5_s458,extra,True,unenhanced,Distance-transform watershed,0.0343801652892562,0.017490750084090144,2944
+p5_s458,extra,True,unenhanced,Chan-Vese,0.0,0.0,575
+p5_s458,extra,True,diffusion,Sauvola,0.03226571767497034,0.016397395707740535,4134
+p5_s458,extra,True,diffusion,Distance-transform watershed,0.029756795422031475,0.015103107754864944,3414
+p5_s458,extra,True,diffusion,Chan-Vese,0.0,0.0,572
+p5_s458,extra,True,median,Sauvola,0.033341505270899734,0.016953378209922713,3998
+p5_s458,extra,True,median,Distance-transform watershed,0.03850050658561297,0.01962809917355372,3867
+p5_s458,extra,True,median,Chan-Vese,0.0,0.0,577
+p5_s458,extra,True,HE,Sauvola,0.0324868451155342,0.016511627906976745,4290
+p5_s458,extra,True,HE,Distance-transform watershed,0.030843664953129724,0.015663390663390665,3226
+p5_s458,extra,True,HE,Chan-Vese,0.0,0.0,505
+p5_s458,extra,True,CLAHE,Sauvola,0.02392578125,0.0121077341240425,4015
+p5_s458,extra,True,CLAHE,Distance-transform watershed,0.02966343411294923,0.015055008685581933,3425
+p5_s458,extra,True,CLAHE,Chan-Vese,0.0,0.0,598
+p5_s458,extra,True,homomorphic,Sauvola,0.05440982887231242,0.02796571944068561,2198
+p5_s458,extra,True,homomorphic,Distance-transform watershed,0.04791566842357451,0.024545900834560628,2006
+p5_s458,extra,True,homomorphic,Chan-Vese,0.0,0.0,443
+p5_s458,extra,True,diffusion+HE,Sauvola,0.03243744207599629,0.016486104569006125,4235
+p5_s458,extra,True,diffusion+HE,Distance-transform watershed,0.033825631252977606,0.017203779985461593,4117
+p5_s458,extra,True,diffusion+HE,Chan-Vese,0.0,0.0,540
+p5_s458,extra,True,diffusion+CLAHE,Sauvola,0.02225519287833828,0.011252813203300824,3963
+p5_s458,extra,True,diffusion+CLAHE,Distance-transform watershed,0.022988505747126436,0.011627906976744186,4443
+p5_s458,extra,True,diffusion+CLAHE,Chan-Vese,0.019381875327396544,0.009785770960063476,3737
+p5_s458,extra,True,median+HE,Sauvola,0.03182214472537053,0.016168327796234772,4507
+p5_s458,extra,True,median+HE,Distance-transform watershed,0.03359932801343973,0.01708671507902606,4681
+p5_s458,extra,True,median+HE,Chan-Vese,0.011049723756906077,0.005555555555555556,2091
+p5_s458,extra,True,median+CLAHE,Sauvola,0.022304832713754646,0.011278195488721804,3685
+p5_s458,extra,True,median+CLAHE,Distance-transform watershed,0.02708025603151157,0.013725979535812328,3981
+p5_s458,extra,True,median+CLAHE,Chan-Vese,0.0,0.0,638
+p5_s459,extra,True,unenhanced,Sauvola,0.023923444976076555,0.012106537530266344,3693
+p5_s459,extra,True,unenhanced,Distance-transform watershed,0.02480270574971815,0.012557077625570776,3479
+p5_s459,extra,True,unenhanced,Chan-Vese,0.0,0.0,573
+p5_s459,extra,True,diffusion,Sauvola,0.022013422818791945,0.011129207383279044,3656
+p5_s459,extra,True,diffusion,Distance-transform watershed,0.024911995667479016,0.012613106663010694,3624
+p5_s459,extra,True,diffusion,Chan-Vese,0.0,0.0,603
+p5_s459,extra,True,median,Sauvola,0.01634472511144131,0.008239700374531835,3969
+p5_s459,extra,True,median,Distance-transform watershed,0.02562631478294129,0.012979465323518017,5160
+p5_s459,extra,True,median,Chan-Vese,0.0,0.0,614
+p5_s459,extra,True,HE,Sauvola,0.02247191011235955,0.011363636363636364,3936
+p5_s459,extra,True,HE,Distance-transform watershed,0.024498886414253896,0.012401352874859075,3523
+p5_s459,extra,True,HE,Chan-Vese,0.0,0.0,532
+p5_s459,extra,True,CLAHE,Sauvola,0.010740531373657434,0.005399261153736857,3469
+p5_s459,extra,True,CLAHE,Distance-transform watershed,0.02507462686567164,0.012696493349455865,3281
+p5_s459,extra,True,CLAHE,Chan-Vese,0.0,0.0,612
+p5_s459,extra,True,homomorphic,Sauvola,0.04589495155532891,0.02348643006263048,1892
+p5_s459,extra,True,homomorphic,Distance-transform watershed,0.03248587570621469,0.016511127063890883,2763
+p5_s459,extra,True,homomorphic,Chan-Vese,0.0,0.0,431
+p5_s459,extra,True,diffusion+HE,Sauvola,0.021886399166232414,0.011064278187565859,3769
+p5_s459,extra,True,diffusion+HE,Distance-transform watershed,0.022099447513812154,0.0111731843575419,4094
+p5_s459,extra,True,diffusion+HE,Chan-Vese,0.0,0.0,612
+p5_s459,extra,True,diffusion+CLAHE,Sauvola,0.005477784540474742,0.00274641440341776,3217
+p5_s459,extra,True,diffusion+CLAHE,Distance-transform watershed,0.022623215728521412,0.011441024244075185,3644
+p5_s459,extra,True,diffusion+CLAHE,Chan-Vese,0.006514657980456026,0.0032679738562091504,3615
+p5_s459,extra,True,median+HE,Sauvola,0.018654884634266077,0.009415262636273538,4005
+p5_s459,extra,True,median+HE,Distance-transform watershed,0.024934871604019353,0.012624835123421895,5305
+p5_s459,extra,True,median+HE,Chan-Vese,0.0,0.0,1749
+p5_s459,extra,True,median+CLAHE,Sauvola,0.001889168765743073,0.0009454774661203908,3107
+p5_s459,extra,True,median+CLAHE,Distance-transform watershed,0.01978565539983512,0.009991673605328892,4783
+p5_s459,extra,True,median+CLAHE,Chan-Vese,0.0,0.0,645
+p5_s460,extra,True,unenhanced,Sauvola,0.0,0.0,4120
+p5_s460,extra,True,unenhanced,Distance-transform watershed,0.0,0.0,3910
+p5_s460,extra,True,unenhanced,Chan-Vese,0.0,0.0,888
+p5_s460,extra,True,diffusion,Sauvola,0.0,0.0,4098
+p5_s460,extra,True,diffusion,Distance-transform watershed,0.0,0.0,4439
+p5_s460,extra,True,diffusion,Chan-Vese,0.0,0.0,886
+p5_s460,extra,True,median,Sauvola,0.0,0.0,4016
+p5_s460,extra,True,median,Distance-transform watershed,0.011651945123097163,0.0058601134215500944,5290
+p5_s460,extra,True,median,Chan-Vese,0.0,0.0,874
+p5_s460,extra,True,HE,Sauvola,0.0004617871161394597,0.00023094688221709007,4300
+p5_s460,extra,True,HE,Distance-transform watershed,0.0,0.0,3453
+p5_s460,extra,True,HE,Chan-Vese,0.0,0.0,799
+p5_s460,extra,True,CLAHE,Sauvola,0.0,0.0,3662
+p5_s460,extra,True,CLAHE,Distance-transform watershed,0.0,0.0,1693
+p5_s460,extra,True,CLAHE,Chan-Vese,0.0,0.0,892
+p5_s460,extra,True,homomorphic,Sauvola,0.0009478672985781991,0.000474158368895211,2079
+p5_s460,extra,True,homomorphic,Distance-transform watershed,0.0,0.0,1717
+p5_s460,extra,True,homomorphic,Chan-Vese,0.0,0.0,662
+p5_s460,extra,True,diffusion+HE,Sauvola,0.0004701457451810061,0.00023512814483893723,4223
+p5_s460,extra,True,diffusion+HE,Distance-transform watershed,0.0,0.0,4607
+p5_s460,extra,True,diffusion+HE,Chan-Vese,0.0,0.0,826
+p5_s460,extra,True,diffusion+CLAHE,Sauvola,0.0,0.0,3441
+p5_s460,extra,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,4208
+p5_s460,extra,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,1118
+p5_s460,extra,True,median+HE,Sauvola,0.0,0.0,4430
+p5_s460,extra,True,median+HE,Distance-transform watershed,0.011571481896229937,0.005819410550028158,5327
+p5_s460,extra,True,median+HE,Chan-Vese,0.0,0.0,906
+p5_s460,extra,True,median+CLAHE,Sauvola,0.0,0.0,3527
+p5_s460,extra,True,median+CLAHE,Distance-transform watershed,0.0,0.0,3527
+p5_s460,extra,True,median+CLAHE,Chan-Vese,0.0,0.0,903
+p5_s461,extra,True,unenhanced,Sauvola,0.0,0.0,3998
+p5_s461,extra,True,unenhanced,Distance-transform watershed,0.0014347202295552368,0.0007178750897343862,2786
+p5_s461,extra,True,unenhanced,Chan-Vese,0.0,0.0,837
+p5_s461,extra,True,diffusion,Sauvola,0.0,0.0,4042
+p5_s461,extra,True,diffusion,Distance-transform watershed,0.0009638554216867469,0.00048216007714561236,4148
+p5_s461,extra,True,diffusion,Chan-Vese,0.0,0.0,833
+p5_s461,extra,True,median,Sauvola,0.0,0.0,3896
+p5_s461,extra,True,median,Distance-transform watershed,0.0,0.0,2256
+p5_s461,extra,True,median,Chan-Vese,0.0,0.0,837
+p5_s461,extra,True,HE,Sauvola,0.0,0.0,4197
+p5_s461,extra,True,HE,Distance-transform watershed,0.0,0.0,3051
+p5_s461,extra,True,HE,Chan-Vese,0.0,0.0,623
+p5_s461,extra,True,CLAHE,Sauvola,0.0,0.0,3567
+p5_s461,extra,True,CLAHE,Distance-transform watershed,0.0013545546901456147,0.0006777363605557439,2951
+p5_s461,extra,True,CLAHE,Chan-Vese,0.0,0.0,875
+p5_s461,extra,True,homomorphic,Sauvola,0.0,0.0,1998
+p5_s461,extra,True,homomorphic,Distance-transform watershed,0.0016884761502743773,0.0008449514152936206,2367
+p5_s461,extra,True,homomorphic,Chan-Vese,0.0,0.0,613
+p5_s461,extra,True,diffusion+HE,Sauvola,0.0,0.0,4249
+p5_s461,extra,True,diffusion+HE,Distance-transform watershed,0.0009398496240601503,0.0004701457451810061,4254
+p5_s461,extra,True,diffusion+HE,Chan-Vese,0.0,0.0,600
+p5_s461,extra,True,diffusion+CLAHE,Sauvola,0.0,0.0,3500
+p5_s461,extra,True,diffusion+CLAHE,Distance-transform watershed,0.0,0.0,3327
+p5_s461,extra,True,diffusion+CLAHE,Chan-Vese,0.0,0.0,1091
+p5_s461,extra,True,median+HE,Sauvola,0.0,0.0,4409
+p5_s461,extra,True,median+HE,Distance-transform watershed,0.0,0.0,2344
+p5_s461,extra,True,median+HE,Chan-Vese,0.0,0.0,807
+p5_s461,extra,True,median+CLAHE,Sauvola,0.0,0.0,3480
+p5_s461,extra,True,median+CLAHE,Distance-transform watershed,0.0,0.0,2355
+p5_s461,extra,True,median+CLAHE,Chan-Vese,0.0,0.0,864

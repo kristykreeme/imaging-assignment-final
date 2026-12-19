@@ -1,0 +1,9 @@
+pipeline,mode,used_for_tuning,slices,share_with_tumour,blobs_per_slice
+evangeline,scan context,False,78,0.7948717948717948,1.1538461538461537
+evangeline,scan context,True,12,0.8333333333333334,1.25
+evangeline,single slice,False,78,0.7948717948717948,1.1538461538461537
+evangeline,single slice,True,12,0.8333333333333334,1.25
+kritikaa,scan context,False,72,0.8611111111111112,1.8194444444444444
+kritikaa,scan context,True,18,0.7777777777777778,1.6111111111111112
+kritikaa,single slice,False,72,0.8611111111111112,1.8194444444444444
+kritikaa,single slice,True,18,0.7777777777777778,1.6111111111111112

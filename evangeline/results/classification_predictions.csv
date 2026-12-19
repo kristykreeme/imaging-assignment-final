@@ -1,0 +1,421 @@
+member,patient,slice,fold,model,set,label,prediction
+charvi,1,39,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,40,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,41,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,42,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,43,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,44,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,45,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,46,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,47,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,48,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,51,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,52,3,Decision Tree,grouped 5-fold CV (160 train),0,1
+charvi,1,55,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,56,2,Decision Tree,grouped 5-fold CV (160 train),1,1
+charvi,1,61,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+charvi,1,62,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+charvi,1,63,1,Decision Tree,grouped 5-fold CV (160 train),1,1
+charvi,1,64,1,Decision Tree,grouped 5-fold CV (160 train),1,1
+charvi,1,65,4,Decision Tree,grouped 5-fold CV (160 train),1,1
+charvi,1,66,4,Decision Tree,grouped 5-fold CV (160 train),1,1
+charvi,1,69,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+charvi,1,70,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+charvi,1,71,1,Decision Tree,grouped 5-fold CV (160 train),1,0
+charvi,1,72,1,Decision Tree,grouped 5-fold CV (160 train),1,0
+charvi,1,73,5,Decision Tree,grouped 5-fold CV (160 train),1,0
+charvi,1,74,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,75,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,76,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,77,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,1,78,2,Decision Tree,grouped 5-fold CV (160 train),0,1
+charvi,6,419,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,6,420,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,6,421,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,6,422,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,6,423,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+charvi,6,424,1,Decision Tree,grouped 5-fold CV (160 train),0,1
+charvi,6,425,1,Decision Tree,grouped 5-fold CV (160 train),0,1
+charvi,6,426,1,Decision Tree,grouped 5-fold CV (160 train),0,1
+charvi,6,427,1,Decision Tree,grouped 5-fold CV (160 train),0,1
+charvi,6,428,1,Decision Tree,grouped 5-fold CV (160 train),0,1
+sama,0,35,4,Decision Tree,grouped 5-fold CV (160 train),0,1
+sama,0,36,4,Decision Tree,grouped 5-fold CV (160 train),0,1
+sama,0,37,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,38,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,39,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,40,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,41,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,42,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,43,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,44,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,45,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,46,2,Decision Tree,grouped 5-fold CV (160 train),1,0
+sama,0,49,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,50,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,53,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,54,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,55,4,Decision Tree,grouped 5-fold CV (160 train),0,1
+sama,0,56,4,Decision Tree,grouped 5-fold CV (160 train),1,0
+sama,0,57,1,Decision Tree,grouped 5-fold CV (160 train),1,1
+sama,0,58,1,Decision Tree,grouped 5-fold CV (160 train),1,1
+sama,0,59,4,Decision Tree,grouped 5-fold CV (160 train),1,0
+sama,0,60,4,Decision Tree,grouped 5-fold CV (160 train),1,0
+sama,0,61,2,Decision Tree,grouped 5-fold CV (160 train),1,0
+sama,0,62,2,Decision Tree,grouped 5-fold CV (160 train),1,0
+sama,0,63,3,Decision Tree,grouped 5-fold CV (160 train),0,1
+sama,0,64,3,Decision Tree,grouped 5-fold CV (160 train),0,1
+sama,0,67,3,Decision Tree,grouped 5-fold CV (160 train),1,0
+sama,0,68,3,Decision Tree,grouped 5-fold CV (160 train),1,1
+sama,0,73,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,0,74,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,10,402,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,10,403,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,10,404,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,10,405,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,10,406,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,10,407,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,10,408,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,10,409,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,10,410,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+sama,10,411,4,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,103,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,104,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,105,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,107,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,108,4,Decision Tree,grouped 5-fold CV (160 train),0,1
+kritikaa,22,109,4,Decision Tree,grouped 5-fold CV (160 train),0,1
+kritikaa,22,110,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,112,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,115,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,116,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,120,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,121,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,123,1,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,124,1,Decision Tree,grouped 5-fold CV (160 train),0,1
+kritikaa,22,125,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,126,3,Decision Tree,grouped 5-fold CV (160 train),1,0
+kritikaa,22,127,4,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,22,128,4,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,22,129,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,22,130,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,22,131,1,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,22,132,1,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,22,135,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,22,136,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,22,137,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,22,138,5,Decision Tree,grouped 5-fold CV (160 train),0,1
+kritikaa,22,142,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,143,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,147,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,22,148,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+kritikaa,8,475,3,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,8,476,3,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,8,477,3,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,8,478,3,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,8,479,3,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,8,480,3,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,8,481,3,Decision Tree,grouped 5-fold CV (160 train),1,0
+kritikaa,8,482,3,Decision Tree,grouped 5-fold CV (160 train),1,1
+kritikaa,8,483,3,Decision Tree,grouped 5-fold CV (160 train),1,0
+kritikaa,8,484,3,Decision Tree,grouped 5-fold CV (160 train),1,0
+evangeline,29,44,3,Decision Tree,grouped 5-fold CV (160 train),0,0
+evangeline,29,49,3,Decision Tree,grouped 5-fold CV (160 train),0,1
+evangeline,29,55,4,Decision Tree,grouped 5-fold CV (160 train),0,1
+evangeline,29,56,4,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,57,4,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,58,4,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,59,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,60,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,61,1,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,62,1,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,63,4,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,64,4,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,65,5,Decision Tree,grouped 5-fold CV (160 train),1,0
+evangeline,29,66,5,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,67,1,Decision Tree,grouped 5-fold CV (160 train),1,0
+evangeline,29,68,1,Decision Tree,grouped 5-fold CV (160 train),1,0
+evangeline,29,75,4,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,76,4,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,77,1,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,29,82,1,Decision Tree,grouped 5-fold CV (160 train),0,1
+evangeline,29,87,5,Decision Tree,grouped 5-fold CV (160 train),0,1
+evangeline,29,93,5,Decision Tree,grouped 5-fold CV (160 train),0,1
+evangeline,29,98,3,Decision Tree,grouped 5-fold CV (160 train),0,1
+evangeline,29,103,3,Decision Tree,grouped 5-fold CV (160 train),0,1
+evangeline,29,109,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+evangeline,29,114,2,Decision Tree,grouped 5-fold CV (160 train),0,0
+evangeline,29,120,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+evangeline,29,125,5,Decision Tree,grouped 5-fold CV (160 train),0,0
+evangeline,29,152,2,Decision Tree,grouped 5-fold CV (160 train),0,1
+evangeline,29,157,2,Decision Tree,grouped 5-fold CV (160 train),0,1
+evangeline,5,451,2,Decision Tree,grouped 5-fold CV (160 train),1,0
+evangeline,5,452,2,Decision Tree,grouped 5-fold CV (160 train),1,0
+evangeline,5,453,2,Decision Tree,grouped 5-fold CV (160 train),1,0
+evangeline,5,454,2,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,5,455,2,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,5,457,2,Decision Tree,grouped 5-fold CV (160 train),1,0
+evangeline,5,458,2,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,5,459,2,Decision Tree,grouped 5-fold CV (160 train),1,1
+evangeline,5,460,2,Decision Tree,grouped 5-fold CV (160 train),1,0
+evangeline,5,461,2,Decision Tree,grouped 5-fold CV (160 train),1,0
+charvi,1,49,0,Decision Tree,"test, pooled (40)",0,0
+charvi,1,50,0,Decision Tree,"test, pooled (40)",0,1
+charvi,1,53,0,Decision Tree,"test, pooled (40)",0,0
+charvi,1,54,0,Decision Tree,"test, pooled (40)",0,0
+charvi,1,57,0,Decision Tree,"test, pooled (40)",1,1
+charvi,1,58,0,Decision Tree,"test, pooled (40)",1,1
+charvi,1,59,0,Decision Tree,"test, pooled (40)",1,1
+charvi,1,60,0,Decision Tree,"test, pooled (40)",1,1
+charvi,1,67,0,Decision Tree,"test, pooled (40)",1,1
+charvi,1,68,0,Decision Tree,"test, pooled (40)",1,1
+sama,0,47,0,Decision Tree,"test, pooled (40)",0,0
+sama,0,48,0,Decision Tree,"test, pooled (40)",0,0
+sama,0,51,0,Decision Tree,"test, pooled (40)",0,0
+sama,0,52,0,Decision Tree,"test, pooled (40)",0,0
+sama,0,65,0,Decision Tree,"test, pooled (40)",1,1
+sama,0,66,0,Decision Tree,"test, pooled (40)",1,1
+sama,0,69,0,Decision Tree,"test, pooled (40)",1,1
+sama,0,70,0,Decision Tree,"test, pooled (40)",1,0
+sama,0,71,0,Decision Tree,"test, pooled (40)",1,0
+sama,0,72,0,Decision Tree,"test, pooled (40)",1,0
+kritikaa,22,113,0,Decision Tree,"test, pooled (40)",0,1
+kritikaa,22,114,0,Decision Tree,"test, pooled (40)",0,0
+kritikaa,22,118,0,Decision Tree,"test, pooled (40)",0,0
+kritikaa,22,119,0,Decision Tree,"test, pooled (40)",0,0
+kritikaa,22,133,0,Decision Tree,"test, pooled (40)",1,1
+kritikaa,22,134,0,Decision Tree,"test, pooled (40)",1,1
+kritikaa,22,139,0,Decision Tree,"test, pooled (40)",0,0
+kritikaa,22,141,0,Decision Tree,"test, pooled (40)",0,0
+kritikaa,22,144,0,Decision Tree,"test, pooled (40)",0,0
+kritikaa,22,146,0,Decision Tree,"test, pooled (40)",0,0
+evangeline,29,69,0,Decision Tree,"test, pooled (40)",1,0
+evangeline,29,70,0,Decision Tree,"test, pooled (40)",1,0
+evangeline,29,71,0,Decision Tree,"test, pooled (40)",1,1
+evangeline,29,72,0,Decision Tree,"test, pooled (40)",1,1
+evangeline,29,73,0,Decision Tree,"test, pooled (40)",1,0
+evangeline,29,74,0,Decision Tree,"test, pooled (40)",1,0
+evangeline,29,130,0,Decision Tree,"test, pooled (40)",0,0
+evangeline,29,136,0,Decision Tree,"test, pooled (40)",0,0
+evangeline,29,141,0,Decision Tree,"test, pooled (40)",0,1
+evangeline,29,146,0,Decision Tree,"test, pooled (40)",0,0
+evangeline,29,69,0,Decision Tree,"test, evangeline (10)",1,0
+evangeline,29,70,0,Decision Tree,"test, evangeline (10)",1,0
+evangeline,29,71,0,Decision Tree,"test, evangeline (10)",1,1
+evangeline,29,72,0,Decision Tree,"test, evangeline (10)",1,1
+evangeline,29,73,0,Decision Tree,"test, evangeline (10)",1,0
+evangeline,29,74,0,Decision Tree,"test, evangeline (10)",1,0
+evangeline,29,130,0,Decision Tree,"test, evangeline (10)",0,0
+evangeline,29,136,0,Decision Tree,"test, evangeline (10)",0,0
+evangeline,29,141,0,Decision Tree,"test, evangeline (10)",0,1
+evangeline,29,146,0,Decision Tree,"test, evangeline (10)",0,0
+charvi,1,39,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,40,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,41,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,42,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,43,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,44,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,45,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,46,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,47,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,48,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,51,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,52,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,55,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,56,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,61,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,62,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,63,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,64,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,65,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,66,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,69,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,70,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,71,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,72,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,73,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,74,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,75,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,76,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,77,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,1,78,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,6,419,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,6,420,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,6,421,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,6,422,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,6,423,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,6,424,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,6,425,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,6,426,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,6,427,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+charvi,6,428,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,35,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,36,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,37,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,38,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,39,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,40,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,41,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,42,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,43,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,44,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,45,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,46,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+sama,0,49,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,50,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,53,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,54,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,55,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,56,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+sama,0,57,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+sama,0,58,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+sama,0,59,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+sama,0,60,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+sama,0,61,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+sama,0,62,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+sama,0,63,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,64,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,67,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+sama,0,68,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+sama,0,73,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,0,74,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,10,402,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,10,403,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,10,404,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,10,405,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,10,406,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,10,407,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,10,408,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,10,409,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,10,410,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+sama,10,411,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,103,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,104,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,105,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,107,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,108,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,109,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,110,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,112,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,115,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,116,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,120,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,121,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,123,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,124,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,125,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,126,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,22,127,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,22,128,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,22,129,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,22,130,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,22,131,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,22,132,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,22,135,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,22,136,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,22,137,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,22,138,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,142,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,143,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,147,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,22,148,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+kritikaa,8,475,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,8,476,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,8,477,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,8,478,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,8,479,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,8,480,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,8,481,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,8,482,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,8,483,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+kritikaa,8,484,3,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,44,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,49,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,55,4,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,56,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,57,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,58,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,59,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,60,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,61,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,62,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,63,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,64,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,65,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,66,5,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,67,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,68,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,75,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,76,4,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,77,1,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,29,82,1,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,87,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,93,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,98,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,103,3,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,109,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,114,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,120,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,125,5,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,152,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,29,157,2,Dummy baseline,grouped 5-fold CV (160 train),0,0
+evangeline,5,451,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,5,452,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,5,453,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,5,454,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,5,455,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,5,457,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,5,458,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,5,459,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,5,460,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+evangeline,5,461,2,Dummy baseline,grouped 5-fold CV (160 train),1,0
+charvi,1,49,0,Dummy baseline,"test, pooled (40)",0,0
+charvi,1,50,0,Dummy baseline,"test, pooled (40)",0,0
+charvi,1,53,0,Dummy baseline,"test, pooled (40)",0,0
+charvi,1,54,0,Dummy baseline,"test, pooled (40)",0,0
+charvi,1,57,0,Dummy baseline,"test, pooled (40)",1,0
+charvi,1,58,0,Dummy baseline,"test, pooled (40)",1,0
+charvi,1,59,0,Dummy baseline,"test, pooled (40)",1,0
+charvi,1,60,0,Dummy baseline,"test, pooled (40)",1,0
+charvi,1,67,0,Dummy baseline,"test, pooled (40)",1,0
+charvi,1,68,0,Dummy baseline,"test, pooled (40)",1,0
+sama,0,47,0,Dummy baseline,"test, pooled (40)",0,0
+sama,0,48,0,Dummy baseline,"test, pooled (40)",0,0
+sama,0,51,0,Dummy baseline,"test, pooled (40)",0,0
+sama,0,52,0,Dummy baseline,"test, pooled (40)",0,0
+sama,0,65,0,Dummy baseline,"test, pooled (40)",1,0
+sama,0,66,0,Dummy baseline,"test, pooled (40)",1,0
+sama,0,69,0,Dummy baseline,"test, pooled (40)",1,0
+sama,0,70,0,Dummy baseline,"test, pooled (40)",1,0
+sama,0,71,0,Dummy baseline,"test, pooled (40)",1,0
+sama,0,72,0,Dummy baseline,"test, pooled (40)",1,0
+kritikaa,22,113,0,Dummy baseline,"test, pooled (40)",0,0
+kritikaa,22,114,0,Dummy baseline,"test, pooled (40)",0,0
+kritikaa,22,118,0,Dummy baseline,"test, pooled (40)",0,0
+kritikaa,22,119,0,Dummy baseline,"test, pooled (40)",0,0
+kritikaa,22,133,0,Dummy baseline,"test, pooled (40)",1,0
+kritikaa,22,134,0,Dummy baseline,"test, pooled (40)",1,0
+kritikaa,22,139,0,Dummy baseline,"test, pooled (40)",0,0
+kritikaa,22,141,0,Dummy baseline,"test, pooled (40)",0,0
+kritikaa,22,144,0,Dummy baseline,"test, pooled (40)",0,0
+kritikaa,22,146,0,Dummy baseline,"test, pooled (40)",0,0
+evangeline,29,69,0,Dummy baseline,"test, pooled (40)",1,0
+evangeline,29,70,0,Dummy baseline,"test, pooled (40)",1,0
+evangeline,29,71,0,Dummy baseline,"test, pooled (40)",1,0
+evangeline,29,72,0,Dummy baseline,"test, pooled (40)",1,0
+evangeline,29,73,0,Dummy baseline,"test, pooled (40)",1,0
+evangeline,29,74,0,Dummy baseline,"test, pooled (40)",1,0
+evangeline,29,130,0,Dummy baseline,"test, pooled (40)",0,0
+evangeline,29,136,0,Dummy baseline,"test, pooled (40)",0,0
+evangeline,29,141,0,Dummy baseline,"test, pooled (40)",0,0
+evangeline,29,146,0,Dummy baseline,"test, pooled (40)",0,0
+evangeline,29,69,0,Dummy baseline,"test, evangeline (10)",1,0
+evangeline,29,70,0,Dummy baseline,"test, evangeline (10)",1,0
+evangeline,29,71,0,Dummy baseline,"test, evangeline (10)",1,0
+evangeline,29,72,0,Dummy baseline,"test, evangeline (10)",1,0
+evangeline,29,73,0,Dummy baseline,"test, evangeline (10)",1,0
+evangeline,29,74,0,Dummy baseline,"test, evangeline (10)",1,0
+evangeline,29,130,0,Dummy baseline,"test, evangeline (10)",0,0
+evangeline,29,136,0,Dummy baseline,"test, evangeline (10)",0,0
+evangeline,29,141,0,Dummy baseline,"test, evangeline (10)",0,0
+evangeline,29,146,0,Dummy baseline,"test, evangeline (10)",0,0

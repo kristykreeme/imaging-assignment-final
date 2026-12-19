@@ -1,0 +1,16 @@
+{
+  "member": "charvi",
+  "target": "liver",
+  "edge_params": {
+    "steps": 5,
+    "kappa": 24
+  },
+  "path": "HE",
+  "strategy": "Seeded region growing",
+  "gate": {
+    "t": 0.3,
+    "r": 10,
+    "amin": 200,
+    "zmax": 1
+  }
+}

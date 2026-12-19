@@ -1,0 +1,25 @@
+model,set,n,TP,TN,FP,FN,accuracy,recall,specificity,F1,member
+K-Nearest Neighbours,grouped 5-fold CV (160 train),160,49,65,27,19,0.7125,0.7205882352941176,0.7065217391304348,0.6805555555555556,charvi
+K-Nearest Neighbours,"test, pooled (40)",40,16,17,3,4,0.825,0.8,0.85,0.8205128205128205,charvi
+K-Nearest Neighbours,"test, charvi (10)",10,6,4,0,0,1.0,1.0,1.0,1.0,charvi
+Dummy baseline,grouped 5-fold CV (160 train),160,0,92,0,68,0.575,0.0,1.0,0.0,charvi
+Dummy baseline,"test, pooled (40)",40,0,20,0,20,0.5,0.0,1.0,0.0,charvi
+Dummy baseline,"test, charvi (10)",10,0,4,0,6,0.4,0.0,1.0,0.0,charvi
+Support Vector Machine,grouped 5-fold CV (160 train),160,49,80,12,19,0.80625,0.7205882352941176,0.8695652173913043,0.7596899224806202,sama
+Support Vector Machine,"test, pooled (40)",40,16,16,4,4,0.8,0.8,0.8,0.8,sama
+Support Vector Machine,"test, sama (10)",10,3,4,0,3,0.7,0.5,1.0,0.6666666666666666,sama
+Dummy baseline,grouped 5-fold CV (160 train),160,0,92,0,68,0.575,0.0,1.0,0.0,sama
+Dummy baseline,"test, pooled (40)",40,0,20,0,20,0.5,0.0,1.0,0.0,sama
+Dummy baseline,"test, sama (10)",10,0,4,0,6,0.4,0.0,1.0,0.0,sama
+Random Forest,grouped 5-fold CV (160 train),160,47,80,12,21,0.79375,0.6911764705882353,0.8695652173913043,0.7401574803149606,kritikaa
+Random Forest,"test, pooled (40)",40,15,17,3,5,0.8,0.75,0.85,0.7894736842105263,kritikaa
+Random Forest,"test, kritikaa (10)",10,2,8,0,0,1.0,1.0,1.0,1.0,kritikaa
+Dummy baseline,grouped 5-fold CV (160 train),160,0,92,0,68,0.575,0.0,1.0,0.0,kritikaa
+Dummy baseline,"test, pooled (40)",40,0,20,0,20,0.5,0.0,1.0,0.0,kritikaa
+Dummy baseline,"test, kritikaa (10)",10,0,8,0,2,0.8,0.0,1.0,0.0,kritikaa
+Decision Tree,grouped 5-fold CV (160 train),160,45,67,25,23,0.7,0.6617647058823529,0.7282608695652174,0.6521739130434783,evangeline
+Decision Tree,"test, pooled (40)",40,13,17,3,7,0.75,0.65,0.85,0.7222222222222222,evangeline
+Decision Tree,"test, evangeline (10)",10,2,3,1,4,0.5,0.3333333333333333,0.75,0.4444444444444444,evangeline
+Dummy baseline,grouped 5-fold CV (160 train),160,0,92,0,68,0.575,0.0,1.0,0.0,evangeline
+Dummy baseline,"test, pooled (40)",40,0,20,0,20,0.5,0.0,1.0,0.0,evangeline
+Dummy baseline,"test, evangeline (10)",10,0,4,0,6,0.4,0.0,1.0,0.0,evangeline

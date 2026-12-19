@@ -1,0 +1,23 @@
+{
+  "member": "evangeline",
+  "target": "tumour",
+  "edge_params": {
+    "steps": 4,
+    "kappa": 16,
+    "rate": 0.15
+  },
+  "liver_gate": {
+    "t": 0.3,
+    "r": 20,
+    "amin": 1000,
+    "zmax": 0
+  },
+  "path": "median",
+  "strategy": "Sauvola",
+  "reject": {
+    "amin": 100,
+    "cmin": 3.5,
+    "smin": 0,
+    "imin": 0
+  }
+}
