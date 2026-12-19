@@ -11,7 +11,7 @@ Each member runs a complete classical pipeline in their own notebook. Liver memb
 
 ## Images
 
-With the [image data](../data/README.md) installed, each member has 50 PNGs in `data/<member>_50` (Samaa's folder is `sama`):
+The repository includes [50 slices and their reference masks](../data/README.md) per member in `data/<member>_50`. Samaa's folder is `data/sama_50`.
 
 - `train/` (28) and `test/` (12): 40 slices of one patient (Charvi 1, Samaa 0, Kritikaa 22, Evangeline 29), selected and split by slice pair (`group_id`) with main's protocol in `data/image_dataset/`. The label is 1 when the slice contains any tumour.
 - `extra/` holds 10 slices of a different patient (Charvi 6, Samaa 10, Kritikaa 8, Evangeline 5). These are held out for segmentation and used for training the classifier.

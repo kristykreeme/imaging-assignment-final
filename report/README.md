@@ -18,4 +18,4 @@ Dice is averaged only over slices containing the target. Each extra set has ten 
 - [Kritikaa’s failure analysis](../kritikaa/results/failure_analysis.md)
 - [Evangeline’s failure analysis](../evangeline/results/failure_analysis.md)
 
-Each notebook saves its own figures, predicted masks and overlays under its `results/` folder when run with the local data.
+Each member’s `results/` folder contains the figures, predicted masks and overlays from their notebook.

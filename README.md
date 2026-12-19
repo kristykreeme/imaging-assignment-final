@@ -16,9 +16,9 @@ A classical, non-deep-learning pipeline for abdominal CT slices from LiTS. Each 
 
 ## Running the public version
 
-The four notebooks, app, analysis scripts and numeric results follow the submission folder structure. The public version omits student numbers, the Word report and scan images. The [classifier](group_study/classify.py) can run directly from the included feature tables after [setup](SETUP.md).
+The repository includes [200 CT slices and 400 reference masks](data/README.md), plus the saved results for all four notebooks. Follow [setup](SETUP.md) to run the notebooks, gallery or tests. The original CT volumes, student numbers and Word report stay local.
 
-The gallery, segmentation notebooks and full tests require the local [image data](data/README.md). The course submission ZIP includes these images. If you have the ZIP, extract it and run the project there.
+If you downloaded an earlier copy without the PNGs, run `git pull --ff-only` in your clone or [download and extract the latest ZIP](https://github.com/kristykreeme/imaging-assignment-final/archive/refs/heads/main.zip). Open the folder containing `data/` and `requirements.txt` in VS Code, then rerun the first notebook cell.
 
 ## How to follow one slice
 

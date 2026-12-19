@@ -20,9 +20,9 @@ python3.12 -m venv .venv
 .venv/bin/python -m pip install -r app/requirements.txt
 ```
 
-## What runs without image data
+## Check the data
 
-Use `evangeline/.venv/bin/python group_study/classify.py` to reproduce the classifier tables from the included CSVs. For the full study, follow the [image setup](data/README.md) before running the notebooks, gallery or tests.
+The [images and masks](data/README.md) come with the repository. Open the project folder containing `data/` and `requirements.txt`. To check the files, run `python group_study/check_dataset.py` using the notebook environment. You can skip `prepare.py`, which is only for rebuilding slices from the original volumes.
 
 ## Notebooks
 

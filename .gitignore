@@ -12,12 +12,17 @@ desktop.ini
 .vscode/
 .idea/
 
-# Input volumes, processed images and local coursework files
+# Keep original volumes and local coursework files private
 /data/raw_volumes/
 *.nii
 *.nii.gz
 *.npy
 *.png
+!/data/*_50/*/images/p*_s*.png
+!/data/*_50/*/liver/p*_s*.png
+!/data/*_50/*/tumour/p*_s*.png
+!/*/results/*/p*_s*.png
+!/*/results/figures/phase*.png
 *.jpg
 *.jpeg
 *.docx
